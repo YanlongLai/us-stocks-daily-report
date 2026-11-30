@@ -1,7 +1,7 @@
 {
-  "run_id": "e410b608-b73d-4e96-9f1d-a5a2453a2b22",
-  "started_at": "2026-11-27T21:35:37.442721+00:00",
-  "finished_at": "2026-11-27T21:43:59.885371+00:00",
+  "run_id": "4ec4881a-c060-4852-824b-1f4581b8c837",
+  "started_at": "2026-11-30T15:10:24.205724+00:00",
+  "finished_at": "2026-11-30T15:24:33.365718+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -94,66 +94,85 @@
     "delay_applied_seconds": 0,
     "duration_seconds": 0.0
   },
-  "ai_commentary_count": 14,
+  "ai_commentary_count": 21,
   "ai_quality": {
     "status": "degraded",
-    "lazy_score": 22,
+    "lazy_score": 15,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
-      "self_ref_miss_rate": 0.833,
-      "cross_similarity_rate": 0.002,
+      "self_ref_miss_rate": 0.444,
+      "cross_similarity_rate": 0.035,
       "anchor_miss_rate": 0.0,
       "validation_reject_rate": 0.556,
       "avg_retries": 0.0
     },
     "validation_rejects": 20,
     "grounding_gate": {
-      "status": "fail",
+      "status": "pass",
       "max_self_ref_miss_rate": 0.5,
       "max_anchor_miss_rate": 0.5
     },
-    "quality_failures": [
-      {
-        "code": "self_reference_miss_rate_exceeded",
-        "metric": "self_ref_miss_rate",
-        "actual": 0.833,
-        "maximum": 0.5
-      }
-    ],
-    "terminal_rejects": {},
-    "terminal_validation_rejects": 10,
-    "reject_reason_counts": {},
+    "quality_failures": [],
+    "terminal_rejects": {
+      "GOOG": [
+        "assertion_plan_required"
+      ],
+      "BABA": [
+        "assertion_plan_required"
+      ],
+      "NFLX": [
+        "assertion_plan_required"
+      ],
+      "TLT": [
+        "assertion_plan_required"
+      ],
+      "QQQ": [
+        "assertion_plan_required"
+      ],
+      "SKHY": [
+        "assertion_plan_required"
+      ],
+      "NET": [
+        "assertion_plan_required"
+      ],
+      "QCOM": [
+        "assertion_plan_required"
+      ],
+      "ORCL": [
+        "assertion_plan_required"
+      ],
+      "IREN": [
+        "assertion_plan_required"
+      ]
+    },
+    "terminal_validation_rejects": 20,
+    "reject_reason_counts": {
+      "assertion_plan_required": 10
+    },
     "vip": {
-      "status": "degraded",
-      "lazy_score": 22,
+      "status": "pass",
+      "lazy_score": 15,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
-        "self_ref_miss_rate": 0.833,
-        "cross_similarity_rate": 0.002,
+        "self_ref_miss_rate": 0.444,
+        "cross_similarity_rate": 0.035,
         "anchor_miss_rate": 0.0,
         "validation_reject_rate": 0.556,
         "avg_retries": 0.0
       },
       "validation_rejects": 20,
       "grounding_gate": {
-        "status": "fail",
+        "status": "pass",
         "max_self_ref_miss_rate": 0.5,
         "max_anchor_miss_rate": 0.5
       },
-      "quality_failures": [
-        {
-          "code": "self_reference_miss_rate_exceeded",
-          "metric": "self_ref_miss_rate",
-          "actual": 0.833,
-          "maximum": 0.5
-        }
-      ],
+      "quality_failures": [],
       "market": "us",
       "requested_tickers": [
         "GOOG",
@@ -274,7 +293,7 @@
       "history_min_samples": 3,
       "historical": {
         "status": "stable",
-        "sample_count": 14,
+        "sample_count": 13,
         "min_samples": 3,
         "median_lazy_score": 18.0,
         "p95_lazy_score": 25.0,
@@ -287,33 +306,26 @@
       "aggregation": "worst-requested-language",
       "languages": {
         "zh": {
-          "status": "degraded",
-          "lazy_score": 22,
+          "status": "pass",
+          "lazy_score": 15,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
-            "self_ref_miss_rate": 0.833,
-            "cross_similarity_rate": 0.002,
+            "self_ref_miss_rate": 0.444,
+            "cross_similarity_rate": 0.035,
             "anchor_miss_rate": 0.0,
             "validation_reject_rate": 0.556,
             "avg_retries": 0.0
           },
           "validation_rejects": 20,
           "grounding_gate": {
-            "status": "fail",
+            "status": "pass",
             "max_self_ref_miss_rate": 0.5,
             "max_anchor_miss_rate": 0.5
           },
-          "quality_failures": [
-            {
-              "code": "self_reference_miss_rate_exceeded",
-              "metric": "self_ref_miss_rate",
-              "actual": 0.833,
-              "maximum": 0.5
-            }
-          ],
+          "quality_failures": [],
           "market": "us",
           "requested_tickers": [
             "GOOG",
@@ -434,7 +446,7 @@
           "history_min_samples": 3,
           "historical": {
             "status": "stable",
-            "sample_count": 14,
+            "sample_count": 13,
             "min_samples": 3,
             "median_lazy_score": 18.0,
             "p95_lazy_score": 25.0,
@@ -446,19 +458,19 @@
         },
         "en": {
           "status": "pass",
-          "lazy_score": 7,
+          "lazy_score": 10,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
-            "self_ref_miss_rate": 0.0,
-            "cross_similarity_rate": 0.068,
+            "self_ref_miss_rate": 0.278,
+            "cross_similarity_rate": 0.035,
             "anchor_miss_rate": 0.0,
-            "validation_reject_rate": 0.556,
+            "validation_reject_rate": 0.389,
             "avg_retries": 0.0
           },
-          "validation_rejects": 20,
+          "validation_rejects": 14,
           "grounding_gate": {
             "status": "pass",
             "max_self_ref_miss_rate": 0.5,
@@ -596,14 +608,14 @@
           }
         }
       },
-      "terminal_validation_rejects": 40
+      "terminal_validation_rejects": 34
     },
-    "raw_status": "degraded",
+    "raw_status": "pass",
     "historical": {
       "status": "stable",
-      "sample_count": 13,
+      "sample_count": 12,
       "min_samples": 3,
-      "median_lazy_score": 18.0,
+      "median_lazy_score": 15.0,
       "p95_lazy_score": 25.0,
       "median_coverage": 1.0,
       "previous_repeat_rate": 0.027,
@@ -611,7 +623,7 @@
       "flags": [],
       "vip": {
         "status": "stable",
-        "sample_count": 14,
+        "sample_count": 13,
         "min_samples": 3,
         "median_lazy_score": 18.0,
         "p95_lazy_score": 25.0,
@@ -625,64 +637,83 @@
     "aggregation": "worst-requested-language",
     "languages": {
       "zh": {
-        "status": "degraded",
-        "lazy_score": 22,
+        "status": "pass",
+        "lazy_score": 15,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
         "metrics": {
           "length_short_rate": 0.0,
-          "self_ref_miss_rate": 0.833,
-          "cross_similarity_rate": 0.002,
+          "self_ref_miss_rate": 0.444,
+          "cross_similarity_rate": 0.035,
           "anchor_miss_rate": 0.0,
           "validation_reject_rate": 0.556,
           "avg_retries": 0.0
         },
         "validation_rejects": 20,
         "grounding_gate": {
-          "status": "fail",
+          "status": "pass",
           "max_self_ref_miss_rate": 0.5,
           "max_anchor_miss_rate": 0.5
         },
-        "quality_failures": [
-          {
-            "code": "self_reference_miss_rate_exceeded",
-            "metric": "self_ref_miss_rate",
-            "actual": 0.833,
-            "maximum": 0.5
-          }
-        ],
-        "terminal_rejects": {},
-        "terminal_validation_rejects": 0,
-        "reject_reason_counts": {},
+        "quality_failures": [],
+        "terminal_rejects": {
+          "GOOG": [
+            "assertion_plan_required"
+          ],
+          "BABA": [
+            "assertion_plan_required"
+          ],
+          "NFLX": [
+            "assertion_plan_required"
+          ],
+          "TLT": [
+            "assertion_plan_required"
+          ],
+          "QQQ": [
+            "assertion_plan_required"
+          ],
+          "SKHY": [
+            "assertion_plan_required"
+          ],
+          "NET": [
+            "assertion_plan_required"
+          ],
+          "QCOM": [
+            "assertion_plan_required"
+          ],
+          "ORCL": [
+            "assertion_plan_required"
+          ],
+          "IREN": [
+            "assertion_plan_required"
+          ]
+        },
+        "terminal_validation_rejects": 10,
+        "reject_reason_counts": {
+          "assertion_plan_required": 10
+        },
         "vip": {
-          "status": "degraded",
-          "lazy_score": 22,
+          "status": "pass",
+          "lazy_score": 15,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
-            "self_ref_miss_rate": 0.833,
-            "cross_similarity_rate": 0.002,
+            "self_ref_miss_rate": 0.444,
+            "cross_similarity_rate": 0.035,
             "anchor_miss_rate": 0.0,
             "validation_reject_rate": 0.556,
             "avg_retries": 0.0
           },
           "validation_rejects": 20,
           "grounding_gate": {
-            "status": "fail",
+            "status": "pass",
             "max_self_ref_miss_rate": 0.5,
             "max_anchor_miss_rate": 0.5
           },
-          "quality_failures": [
-            {
-              "code": "self_reference_miss_rate_exceeded",
-              "metric": "self_ref_miss_rate",
-              "actual": 0.833,
-              "maximum": 0.5
-            }
-          ],
+          "quality_failures": [],
           "market": "us",
           "requested_tickers": [
             "GOOG",
@@ -803,7 +834,7 @@
           "history_min_samples": 3,
           "historical": {
             "status": "stable",
-            "sample_count": 14,
+            "sample_count": 13,
             "min_samples": 3,
             "median_lazy_score": 18.0,
             "p95_lazy_score": 25.0,
@@ -813,12 +844,12 @@
             "flags": []
           }
         },
-        "raw_status": "degraded",
+        "raw_status": "pass",
         "historical": {
           "status": "stable",
-          "sample_count": 13,
+          "sample_count": 12,
           "min_samples": 3,
-          "median_lazy_score": 18.0,
+          "median_lazy_score": 15.0,
           "p95_lazy_score": 25.0,
           "median_coverage": 1.0,
           "previous_repeat_rate": 0.027,
@@ -826,7 +857,7 @@
           "flags": [],
           "vip": {
             "status": "stable",
-            "sample_count": 14,
+            "sample_count": 13,
             "min_samples": 3,
             "median_lazy_score": 18.0,
             "p95_lazy_score": 25.0,
@@ -839,19 +870,19 @@
       },
       "en": {
         "status": "pass",
-        "lazy_score": 7,
+        "lazy_score": 10,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
         "metrics": {
           "length_short_rate": 0.0,
-          "self_ref_miss_rate": 0.0,
-          "cross_similarity_rate": 0.068,
+          "self_ref_miss_rate": 0.278,
+          "cross_similarity_rate": 0.035,
           "anchor_miss_rate": 0.0,
-          "validation_reject_rate": 0.556,
+          "validation_reject_rate": 0.389,
           "avg_retries": 0.0
         },
-        "validation_rejects": 20,
+        "validation_rejects": 14,
         "grounding_gate": {
           "status": "pass",
           "max_self_ref_miss_rate": 0.5,
@@ -871,22 +902,22 @@
           "NVDA": [
             "assertion_plan_required"
           ],
-          "AMD": [
+          "QQQ": [
             "assertion_plan_required"
           ],
-          "ARCC": [
+          "SKHY": [
             "assertion_plan_required"
           ],
-          "AAPL": [
+          "NET": [
             "assertion_plan_required"
           ],
-          "ABNB": [
+          "QCOM": [
             "assertion_plan_required"
           ],
-          "META": [
+          "ORCL": [
             "assertion_plan_required"
           ],
-          "INTC": [
+          "IREN": [
             "assertion_plan_required"
           ]
         },
@@ -896,19 +927,19 @@
         },
         "vip": {
           "status": "pass",
-          "lazy_score": 7,
+          "lazy_score": 10,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
-            "self_ref_miss_rate": 0.0,
-            "cross_similarity_rate": 0.068,
+            "self_ref_miss_rate": 0.278,
+            "cross_similarity_rate": 0.035,
             "anchor_miss_rate": 0.0,
-            "validation_reject_rate": 0.556,
+            "validation_reject_rate": 0.389,
             "avg_retries": 0.0
           },
-          "validation_rejects": 20,
+          "validation_rejects": 14,
           "grounding_gate": {
             "status": "pass",
             "max_self_ref_miss_rate": 0.5,
@@ -1073,45 +1104,56 @@
     "batch_size": 10,
     "batch_count": 4,
     "batch_workers": 2,
-    "fallback_batches": 2,
+    "fallback_batches": 1,
     "repair_attempts": 1,
     "rejected_attempt_entries": {
-      "zh": 20,
-      "en": 20
+      "zh": 24,
+      "en": 14
     },
     "grounding_contract": "US-ASSERTION-PLAN-v2",
     "legacy_grounded_fallbacks": {
-      "zh": [],
+      "zh": [
+        "GOOG",
+        "BABA",
+        "NFLX",
+        "TLT",
+        "QQQ",
+        "SKHY",
+        "NET",
+        "QCOM",
+        "ORCL",
+        "IREN"
+      ],
       "en": [
         "VOO",
         "TSM",
         "SPYV",
         "NVDA",
-        "AMD",
-        "ARCC",
-        "AAPL",
-        "ABNB",
-        "META",
-        "INTC"
+        "QQQ",
+        "SKHY",
+        "NET",
+        "QCOM",
+        "ORCL",
+        "IREN"
       ]
     },
     "public_viewpoint_policy": "model-prose-or-legacy-grounded-fallback",
     "ai_calls": {
-      "count": 45,
-      "p50_duration_ms": 10509.672,
-      "p95_duration_ms": 18637.336,
-      "max_duration_ms": 21336.287,
+      "count": 79,
+      "p50_duration_ms": 10052.305,
+      "p95_duration_ms": 18116.216,
+      "max_duration_ms": 23999.684,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_calls": 0,
     "budget_skipped_tickers": 0,
-    "batch_status": "degraded",
+    "batch_status": "pass",
     "optional_news": {
       "contract": "US-NEWS-PLAN-v1",
       "status": "pass",
-      "accepted": 14,
-      "attempted": 14,
+      "accepted": 21,
+      "attempted": 21,
       "coverage": 1.0,
       "terminal_rejects": {},
       "terminal_validation_rejects": 0,
@@ -1163,19 +1205,19 @@
         },
         "AMZN": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false,
+          "attempted": true,
           "reasons": [],
           "source_field_rejected": false
         },
         "TSLA": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false,
+          "attempted": true,
           "reasons": [],
           "source_field_rejected": false
         },
@@ -1190,10 +1232,10 @@
         },
         "SBUX": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false,
+          "attempted": true,
           "reasons": [],
           "source_field_rejected": false
         },
@@ -1235,19 +1277,19 @@
         },
         "NVDA": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false,
+          "attempted": true,
           "reasons": [],
           "source_field_rejected": false
         },
         "AMD": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "accepted",
-          "eligible": true,
+          "status": "not_used",
+          "eligible": false,
           "enabled": true,
-          "attempted": true,
+          "attempted": false,
           "reasons": [],
           "source_field_rejected": false
         },
@@ -1262,10 +1304,10 @@
         },
         "AAPL": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false,
+          "attempted": true,
           "reasons": [],
           "source_field_rejected": false
         },
@@ -1334,6 +1376,15 @@
         },
         "ISRG": {
           "contract": "US-NEWS-PLAN-v1",
+          "status": "not_used",
+          "eligible": false,
+          "enabled": true,
+          "attempted": false,
+          "reasons": [],
+          "source_field_rejected": false
+        },
+        "MRVL": {
+          "contract": "US-NEWS-PLAN-v1",
           "status": "accepted",
           "eligible": true,
           "enabled": true,
@@ -1341,21 +1392,12 @@
           "reasons": [],
           "source_field_rejected": false
         },
-        "MRVL": {
-          "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
-          "enabled": true,
-          "attempted": false,
-          "reasons": [],
-          "source_field_rejected": false
-        },
         "OKLO": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false,
+          "attempted": true,
           "reasons": [],
           "source_field_rejected": false
         },
@@ -1379,10 +1421,10 @@
         },
         "SNDK": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false,
+          "attempted": true,
           "reasons": [],
           "source_field_rejected": false
         },
@@ -1424,10 +1466,10 @@
         },
         "ORCL": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false,
+          "attempted": true,
           "reasons": [],
           "source_field_rejected": false
         },
@@ -1447,18 +1489,18 @@
       "status": "partial",
       "ticker_count": 36,
       "assertion_accepted": 26,
-      "news_accepted": 14,
+      "news_accepted": 21,
       "rejected_assertions": {
         "VOO": "missing_or_invalid_bound_plan",
         "TSM": "missing_or_invalid_bound_plan",
         "SPYV": "missing_or_invalid_bound_plan",
         "NVDA": "missing_or_invalid_bound_plan",
-        "AMD": "missing_or_invalid_bound_plan",
-        "ARCC": "missing_or_invalid_bound_plan",
-        "AAPL": "missing_or_invalid_bound_plan",
-        "ABNB": "missing_or_invalid_bound_plan",
-        "META": "missing_or_invalid_bound_plan",
-        "INTC": "missing_or_invalid_bound_plan"
+        "QQQ": "missing_or_invalid_bound_plan",
+        "SKHY": "missing_or_invalid_bound_plan",
+        "NET": "missing_or_invalid_bound_plan",
+        "QCOM": "missing_or_invalid_bound_plan",
+        "ORCL": "missing_or_invalid_bound_plan",
+        "IREN": "missing_or_invalid_bound_plan"
       },
       "rejected_news": {}
     }
