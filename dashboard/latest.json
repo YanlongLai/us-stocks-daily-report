@@ -1,11 +1,11 @@
 {
-  "hash": "c8583f5815a851aba695f355e5489e2b1237ef1806a02724ad52008593720d72",
+  "hash": "01f912fc6bb897877ffcafec99a7dd38ae910c26ea9a18adc42b7fa76e472dbc",
   "schema_version": "1.2.0",
   "report_date": "2026-11-30",
-  "generated_at_utc": "2026-11-30T15:17:33Z",
-  "publication_slot": "us-20261130t0710",
+  "generated_at_utc": "2026-11-30T16:19:16Z",
+  "publication_slot": "us-20261130t0810",
   "publication_revision": 1,
-  "publication_run_id": "4ec4881a-c060-4852-824b-1f4581b8c837",
-  "data_url_v2": "dashboard/data-c8583f5815a8.json",
+  "publication_run_id": "ec415905-cc93-4c1b-a96b-368c4311b691",
+  "data_url_v2": "dashboard/data-01f912fc6bb8.json",
   "data_url": "https://raw.githubusercontent.com/YanlongLai/us-stocks-daily-report/main/dashboard/data.json"
 }
