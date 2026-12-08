@@ -1,4 +1,4 @@
-{"schema_version":"price-history-v1","market":"us","symbol":"SPCX","as_of":"2026-12-07","bar_count":123,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":123},"bars":[
+{"schema_version":"price-history-v1","market":"us","symbol":"SPCX","as_of":"2026-12-08","bar_count":124,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":124},"bars":[
 ["2026-06-12",150.0,176.52,149.34,160.95,522131790,null,null,null],
 ["2026-06-15",171.74,193.0,168.35,192.5,256226632,null,null,null],
 ["2026-06-16",200.51,225.64,195.13,201.8,322149250,null,null,null],
@@ -121,5 +121,6 @@
 ["2026-12-02",135.25,140.28,135.25,139.87,58239806,136.1,146.13,null],
 ["2026-12-03",138.41,140.76,137.71,138.74,68760778,136.24,145.99,null],
 ["2026-12-04",136.11,137.68,130.69,132.01,71974552,136.66,145.72,null],
-["2026-12-07",131.66,132.72,126.88,128.2,83957413,136.36,145.33,null]
-],"content_hash":"fbb5b6fe47fd095edf117704e78724f91504e11db57a251bad66c4690629bc53"}
+["2026-12-07",131.66,132.72,126.88,128.2,84840117,136.36,145.33,null],
+["2026-12-08",128.47,132.59,127.98,130.48,20618861,135.78,145.04,null]
+],"content_hash":"9a718de2c362f63017edfd51ac7261807164eeb2e05bf50501b8584b6cfc7ba4"}
