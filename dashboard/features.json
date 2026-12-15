@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-15T23:30:00Z",
+  "features": {
+    "redesign_210": { "enabled": true, "min_version": "2.1.0" }
+  }
+}
