@@ -58,7 +58,7 @@
           "symbol":           { "type": "string" },
           "name":             { "type": "string" },
           "sector":           { "type": "string" },
-          "price_change_pct": { "type": "number" },
+          "price_change_pct": { "type": ["number", "null"] },
           "price_history": {
             "type": "array",
             "description": "Last ~250 trading days of OHLCV for chart rendering + client-side MA60/MA200 + timeframe toggles.",
