@@ -1,7 +1,7 @@
 {
-  "run_id": "c93317c1-3aed-47a2-8513-823c38237a52",
-  "started_at": "2026-12-16T18:10:26.186615+00:00",
-  "finished_at": "2026-12-16T18:22:07.985297+00:00",
+  "run_id": "3aad7f89-892b-4eed-990e-10fa969e8012",
+  "started_at": "2026-12-16T19:10:27.156602+00:00",
+  "finished_at": "2026-12-16T19:25:40.619402+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -113,21 +113,21 @@
   "ai_commentary_count": 22,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 4,
+    "lazy_score": 3,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.0,
-      "symbol_absent_rate": 0.25,
+      "symbol_absent_rate": 0.909,
       "wrong_ticker_rate": 0.0,
-      "cross_similarity_rate": 0.081,
+      "cross_similarity_rate": 0.017,
       "anchor_miss_rate": 0.0,
-      "validation_reject_rate": 0.273,
+      "validation_reject_rate": 0.295,
       "avg_retries": 0.0
     },
-    "validation_rejects": 12,
+    "validation_rejects": 13,
     "grounding_gate": {
       "status": "pass",
       "max_self_ref_miss_rate": 0.5,
@@ -148,65 +148,44 @@
       "max_rate": 0.05
     },
     "terminal_rejects": {
-      "VOO": [
-        "quantity_not_bound_to_close"
-      ],
-      "TSM": [
-        "quantity_not_bound_to_close"
-      ],
-      "SPYV": [
-        "quantity_not_bound_to_close"
-      ],
-      "NVDA": [
-        "quantity_not_bound_to_close"
-      ],
-      "AMD": [
-        "quantity_not_bound_to_close"
-      ],
-      "ARCC": [
-        "quantity_not_bound_to_close"
-      ],
-      "AAPL": [
-        "quantity_not_bound_to_close"
-      ],
-      "META": [
-        "quantity_not_bound_to_close"
-      ],
-      "INTC": [
-        "quantity_not_bound_to_close"
-      ],
-      "SKHY": [
-        "quantity_not_bound_to_close"
-      ],
-      "NET": [
-        "quantity_not_bound_to_close"
-      ],
       "ANT": [
         "missing_or_short"
+      ],
+      "NEE": [
+        "quantity_not_bound_to_close"
+      ],
+      "DUK": [
+        "quantity_not_bound_to_close"
+      ],
+      "VST": [
+        "quantity_not_bound_to_close"
+      ],
+      "CEG": [
+        "quantity_not_bound_to_close"
       ]
     },
-    "terminal_validation_rejects": 13,
+    "terminal_validation_rejects": 10,
     "reject_reason_counts": {
-      "quantity_not_bound_to_close": 11,
-      "missing_or_short": 1
+      "missing_or_short": 1,
+      "quantity_not_bound_to_close": 4
     },
     "vip": {
       "status": "pass",
-      "lazy_score": 4,
+      "lazy_score": 3,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.0,
-        "symbol_absent_rate": 0.25,
+        "symbol_absent_rate": 0.909,
         "wrong_ticker_rate": 0.0,
-        "cross_similarity_rate": 0.081,
+        "cross_similarity_rate": 0.017,
         "anchor_miss_rate": 0.0,
-        "validation_reject_rate": 0.273,
+        "validation_reject_rate": 0.295,
         "avg_retries": 0.0
       },
-      "validation_rejects": 12,
+      "validation_rejects": 13,
       "grounding_gate": {
         "status": "pass",
         "max_self_ref_miss_rate": 0.5,
@@ -361,35 +340,35 @@
       "history_min_samples": 3,
       "historical": {
         "status": "stable",
-        "sample_count": 37,
+        "sample_count": 12,
         "min_samples": 3,
-        "median_lazy_score": 3.0,
-        "p95_lazy_score": 10.0,
+        "median_lazy_score": 2.0,
+        "p95_lazy_score": 14.0,
         "median_coverage": 1.0,
         "previous_repeat_rate": 0.0,
         "compared_tickers": 44,
         "flags": []
       },
-      "quality_locale": "en",
+      "quality_locale": "zh",
       "aggregation": "worst-requested-language",
       "languages": {
         "zh": {
           "status": "pass",
-          "lazy_score": 1,
+          "lazy_score": 3,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 1.0,
+            "symbol_absent_rate": 0.909,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.018,
+            "cross_similarity_rate": 0.017,
             "anchor_miss_rate": 0.0,
-            "validation_reject_rate": 0.023,
+            "validation_reject_rate": 0.295,
             "avg_retries": 0.0
           },
-          "validation_rejects": 1,
+          "validation_rejects": 13,
           "grounding_gate": {
             "status": "pass",
             "max_self_ref_miss_rate": 0.5,
@@ -544,7 +523,7 @@
           "history_min_samples": 3,
           "historical": {
             "status": "stable",
-            "sample_count": 11,
+            "sample_count": 12,
             "min_samples": 3,
             "median_lazy_score": 2.0,
             "p95_lazy_score": 14.0,
@@ -556,21 +535,21 @@
         },
         "en": {
           "status": "pass",
-          "lazy_score": 4,
+          "lazy_score": 1,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.25,
+            "symbol_absent_rate": 0.477,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.081,
+            "cross_similarity_rate": 0.003,
             "anchor_miss_rate": 0.0,
-            "validation_reject_rate": 0.273,
+            "validation_reject_rate": 0.114,
             "avg_retries": 0.0
           },
-          "validation_rejects": 12,
+          "validation_rejects": 5,
           "grounding_gate": {
             "status": "pass",
             "max_self_ref_miss_rate": 0.5,
@@ -725,7 +704,7 @@
           "history_min_samples": 3,
           "historical": {
             "status": "stable",
-            "sample_count": 37,
+            "sample_count": 38,
             "min_samples": 3,
             "median_lazy_score": 3.0,
             "p95_lazy_score": 10.0,
@@ -736,51 +715,51 @@
           }
         }
       },
-      "terminal_validation_rejects": 13
+      "terminal_validation_rejects": 18
     },
     "raw_status": "pass",
     "historical": {
       "status": "stable",
-      "sample_count": 45,
+      "sample_count": 40,
       "min_samples": 3,
       "median_lazy_score": 2.0,
-      "p95_lazy_score": 5.0,
+      "p95_lazy_score": 4.0,
       "median_coverage": 1.0,
       "previous_repeat_rate": 0.022,
       "compared_tickers": 45,
       "flags": [],
       "vip": {
         "status": "stable",
-        "sample_count": 37,
+        "sample_count": 12,
         "min_samples": 3,
-        "median_lazy_score": 3.0,
-        "p95_lazy_score": 10.0,
+        "median_lazy_score": 2.0,
+        "p95_lazy_score": 14.0,
         "median_coverage": 1.0,
         "previous_repeat_rate": 0.0,
         "compared_tickers": 44,
         "flags": []
       }
     },
-    "quality_locale": "en",
+    "quality_locale": "zh",
     "aggregation": "worst-requested-language",
     "languages": {
       "zh": {
         "status": "pass",
-        "lazy_score": 1,
+        "lazy_score": 3,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 1.0,
+          "symbol_absent_rate": 0.909,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.018,
+          "cross_similarity_rate": 0.017,
           "anchor_miss_rate": 0.0,
-          "validation_reject_rate": 0.023,
+          "validation_reject_rate": 0.295,
           "avg_retries": 0.0
         },
-        "validation_rejects": 1,
+        "validation_rejects": 13,
         "grounding_gate": {
           "status": "pass",
           "max_self_ref_miss_rate": 0.5,
@@ -803,29 +782,42 @@
         "terminal_rejects": {
           "ANT": [
             "missing_or_short"
+          ],
+          "NEE": [
+            "quantity_not_bound_to_close"
+          ],
+          "DUK": [
+            "quantity_not_bound_to_close"
+          ],
+          "VST": [
+            "quantity_not_bound_to_close"
+          ],
+          "CEG": [
+            "quantity_not_bound_to_close"
           ]
         },
-        "terminal_validation_rejects": 1,
+        "terminal_validation_rejects": 5,
         "reject_reason_counts": {
-          "missing_or_short": 1
+          "missing_or_short": 1,
+          "quantity_not_bound_to_close": 4
         },
         "vip": {
           "status": "pass",
-          "lazy_score": 1,
+          "lazy_score": 3,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 1.0,
+            "symbol_absent_rate": 0.909,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.018,
+            "cross_similarity_rate": 0.017,
             "anchor_miss_rate": 0.0,
-            "validation_reject_rate": 0.023,
+            "validation_reject_rate": 0.295,
             "avg_retries": 0.0
           },
-          "validation_rejects": 1,
+          "validation_rejects": 13,
           "grounding_gate": {
             "status": "pass",
             "max_self_ref_miss_rate": 0.5,
@@ -980,7 +972,7 @@
           "history_min_samples": 3,
           "historical": {
             "status": "stable",
-            "sample_count": 11,
+            "sample_count": 12,
             "min_samples": 3,
             "median_lazy_score": 2.0,
             "p95_lazy_score": 14.0,
@@ -993,17 +985,17 @@
         "raw_status": "pass",
         "historical": {
           "status": "stable",
-          "sample_count": 39,
+          "sample_count": 40,
           "min_samples": 3,
           "median_lazy_score": 2.0,
-          "p95_lazy_score": 5.0,
+          "p95_lazy_score": 4.0,
           "median_coverage": 1.0,
           "previous_repeat_rate": 0.022,
           "compared_tickers": 45,
           "flags": [],
           "vip": {
             "status": "stable",
-            "sample_count": 11,
+            "sample_count": 12,
             "min_samples": 3,
             "median_lazy_score": 2.0,
             "p95_lazy_score": 14.0,
@@ -1016,21 +1008,21 @@
       },
       "en": {
         "status": "pass",
-        "lazy_score": 4,
+        "lazy_score": 1,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 0.25,
+          "symbol_absent_rate": 0.477,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.081,
+          "cross_similarity_rate": 0.003,
           "anchor_miss_rate": 0.0,
-          "validation_reject_rate": 0.273,
+          "validation_reject_rate": 0.114,
           "avg_retries": 0.0
         },
-        "validation_rejects": 12,
+        "validation_rejects": 5,
         "grounding_gate": {
           "status": "pass",
           "max_self_ref_miss_rate": 0.5,
@@ -1051,65 +1043,44 @@
           "max_rate": 0.05
         },
         "terminal_rejects": {
-          "VOO": [
-            "quantity_not_bound_to_close"
-          ],
-          "TSM": [
-            "quantity_not_bound_to_close"
-          ],
-          "SPYV": [
-            "quantity_not_bound_to_close"
-          ],
-          "NVDA": [
-            "quantity_not_bound_to_close"
-          ],
-          "AMD": [
-            "quantity_not_bound_to_close"
-          ],
-          "ARCC": [
-            "quantity_not_bound_to_close"
-          ],
-          "AAPL": [
-            "quantity_not_bound_to_close"
-          ],
-          "META": [
-            "quantity_not_bound_to_close"
-          ],
-          "INTC": [
-            "quantity_not_bound_to_close"
-          ],
-          "SKHY": [
-            "quantity_not_bound_to_close"
-          ],
-          "NET": [
-            "quantity_not_bound_to_close"
-          ],
           "ANT": [
             "missing_or_short"
+          ],
+          "NEE": [
+            "quantity_not_bound_to_close"
+          ],
+          "DUK": [
+            "quantity_not_bound_to_close"
+          ],
+          "VST": [
+            "quantity_not_bound_to_close"
+          ],
+          "CEG": [
+            "quantity_not_bound_to_close"
           ]
         },
-        "terminal_validation_rejects": 12,
+        "terminal_validation_rejects": 5,
         "reject_reason_counts": {
-          "quantity_not_bound_to_close": 11,
-          "missing_or_short": 1
+          "missing_or_short": 1,
+          "quantity_not_bound_to_close": 4
         },
         "vip": {
           "status": "pass",
-          "lazy_score": 4,
+          "lazy_score": 1,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.25,
+            "symbol_absent_rate": 0.477,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.081,
+            "cross_similarity_rate": 0.003,
             "anchor_miss_rate": 0.0,
-            "validation_reject_rate": 0.273,
+            "validation_reject_rate": 0.114,
             "avg_retries": 0.0
           },
-          "validation_rejects": 12,
+          "validation_rejects": 5,
           "grounding_gate": {
             "status": "pass",
             "max_self_ref_miss_rate": 0.5,
@@ -1264,7 +1235,7 @@
           "history_min_samples": 3,
           "historical": {
             "status": "stable",
-            "sample_count": 37,
+            "sample_count": 38,
             "min_samples": 3,
             "median_lazy_score": 3.0,
             "p95_lazy_score": 10.0,
@@ -1287,7 +1258,7 @@
           "flags": [],
           "vip": {
             "status": "stable",
-            "sample_count": 37,
+            "sample_count": 38,
             "min_samples": 3,
             "median_lazy_score": 3.0,
             "p95_lazy_score": 10.0,
@@ -1305,24 +1276,22 @@
     "fallback_batches": 0,
     "repair_attempts": 1,
     "rejected_attempt_entries": {
-      "zh": 2,
-      "en": 13
+      "zh": 14,
+      "en": 6
     },
     "grounding_contract": "US-ASSERTION-PLAN-v2",
     "legacy_grounded_fallbacks": {
-      "zh": [],
+      "zh": [
+        "NEE",
+        "DUK",
+        "VST",
+        "CEG"
+      ],
       "en": [
-        "VOO",
-        "TSM",
-        "SPYV",
-        "NVDA",
-        "AMD",
-        "ARCC",
-        "AAPL",
-        "META",
-        "INTC",
-        "SKHY",
-        "NET"
+        "NEE",
+        "DUK",
+        "VST",
+        "CEG"
       ]
     },
     "advice_guard": {
@@ -1352,10 +1321,10 @@
     },
     "public_viewpoint_policy": "model-prose-or-legacy-grounded-fallback",
     "ai_calls": {
-      "count": 51,
-      "p50_duration_ms": 17643.748,
-      "p95_duration_ms": 42380.723,
-      "max_duration_ms": 49133.827,
+      "count": 59,
+      "p50_duration_ms": 15627.609,
+      "p95_duration_ms": 33419.525,
+      "max_duration_ms": 43695.62,
       "timeouts": 0
     },
     "budget_exhausted": false,
@@ -1563,10 +1532,10 @@
         },
         "AVGO": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "accepted",
-          "eligible": true,
+          "status": "not_used",
+          "eligible": false,
           "enabled": true,
-          "attempted": true,
+          "attempted": false,
           "reasons": [],
           "source_field_rejected": false
         },
@@ -1680,10 +1649,10 @@
         },
         "ORCL": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false,
+          "attempted": true,
           "reasons": [],
           "source_field_rejected": false
         },
@@ -1823,7 +1792,7 @@
     "read_errors": 0
   },
   "history_cache": {
-    "writes": 47,
+    "writes": 45,
     "write_failures": 0,
     "failure_reasons": {}
   },
