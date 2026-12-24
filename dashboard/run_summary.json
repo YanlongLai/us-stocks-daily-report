@@ -1,7 +1,7 @@
 {
-  "run_id": "913df5db-7ffe-49ce-a69f-759e23c4fddd",
-  "started_at": "2026-12-24T19:11:12.778399+00:00",
-  "finished_at": "2026-12-24T19:28:35.317977+00:00",
+  "run_id": "d76b2307-6612-43d6-af5f-643e6db05eb2",
+  "started_at": "2026-12-24T20:16:44.496741+00:00",
+  "finished_at": "2026-12-24T20:33:09.112338+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -110,24 +110,24 @@
     "delay_applied_seconds": 0,
     "duration_seconds": 0.0
   },
-  "ai_commentary_count": 19,
+  "ai_commentary_count": 20,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 2,
+    "lazy_score": 0,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.0,
-      "symbol_absent_rate": 0.318,
+      "symbol_absent_rate": 0.773,
       "wrong_ticker_rate": 0.0,
-      "cross_similarity_rate": 0.023,
+      "cross_similarity_rate": 0.011,
       "anchor_miss_rate": 0.0,
-      "validation_reject_rate": 0.182,
+      "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
-    "validation_rejects": 8,
+    "validation_rejects": 0,
     "grounding_gate": {
       "status": "pass",
       "max_self_ref_miss_rate": 0.5,
@@ -152,21 +152,21 @@
     "reject_reason_counts": {},
     "vip": {
       "status": "pass",
-      "lazy_score": 2,
+      "lazy_score": 0,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.0,
-        "symbol_absent_rate": 0.318,
+        "symbol_absent_rate": 0.773,
         "wrong_ticker_rate": 0.0,
-        "cross_similarity_rate": 0.023,
+        "cross_similarity_rate": 0.011,
         "anchor_miss_rate": 0.0,
-        "validation_reject_rate": 0.182,
+        "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
-      "validation_rejects": 8,
+      "validation_rejects": 0,
       "grounding_gate": {
         "status": "pass",
         "max_self_ref_miss_rate": 0.5,
@@ -330,26 +330,26 @@
         "compared_tickers": 44,
         "flags": []
       },
-      "quality_locale": "en",
+      "quality_locale": "zh",
       "aggregation": "worst-requested-language",
       "languages": {
         "zh": {
           "status": "pass",
-          "lazy_score": 1,
+          "lazy_score": 0,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.909,
+            "symbol_absent_rate": 0.773,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.017,
+            "cross_similarity_rate": 0.011,
             "anchor_miss_rate": 0.0,
-            "validation_reject_rate": 0.091,
+            "validation_reject_rate": 0.0,
             "avg_retries": 0.0
           },
-          "validation_rejects": 4,
+          "validation_rejects": 0,
           "grounding_gate": {
             "status": "pass",
             "max_self_ref_miss_rate": 0.5,
@@ -516,21 +516,21 @@
         },
         "en": {
           "status": "pass",
-          "lazy_score": 2,
+          "lazy_score": 0,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.318,
+            "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.023,
+            "cross_similarity_rate": 0.015,
             "anchor_miss_rate": 0.0,
-            "validation_reject_rate": 0.182,
+            "validation_reject_rate": 0.0,
             "avg_retries": 0.0
           },
-          "validation_rejects": 8,
+          "validation_rejects": 0,
           "grounding_gate": {
             "status": "pass",
             "max_self_ref_miss_rate": 0.5,
@@ -696,7 +696,7 @@
           }
         }
       },
-      "terminal_validation_rejects": 12
+      "terminal_validation_rejects": 0
     },
     "raw_status": "pass",
     "historical": {
@@ -721,26 +721,26 @@
         "flags": []
       }
     },
-    "quality_locale": "en",
+    "quality_locale": "zh",
     "aggregation": "worst-requested-language",
     "languages": {
       "zh": {
         "status": "pass",
-        "lazy_score": 1,
+        "lazy_score": 0,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 0.909,
+          "symbol_absent_rate": 0.773,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.017,
+          "cross_similarity_rate": 0.011,
           "anchor_miss_rate": 0.0,
-          "validation_reject_rate": 0.091,
+          "validation_reject_rate": 0.0,
           "avg_retries": 0.0
         },
-        "validation_rejects": 4,
+        "validation_rejects": 0,
         "grounding_gate": {
           "status": "pass",
           "max_self_ref_miss_rate": 0.5,
@@ -765,21 +765,21 @@
         "reject_reason_counts": {},
         "vip": {
           "status": "pass",
-          "lazy_score": 1,
+          "lazy_score": 0,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.909,
+            "symbol_absent_rate": 0.773,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.017,
+            "cross_similarity_rate": 0.011,
             "anchor_miss_rate": 0.0,
-            "validation_reject_rate": 0.091,
+            "validation_reject_rate": 0.0,
             "avg_retries": 0.0
           },
-          "validation_rejects": 4,
+          "validation_rejects": 0,
           "grounding_gate": {
             "status": "pass",
             "max_self_ref_miss_rate": 0.5,
@@ -970,21 +970,21 @@
       },
       "en": {
         "status": "pass",
-        "lazy_score": 2,
+        "lazy_score": 0,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 0.318,
+          "symbol_absent_rate": 0.0,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.023,
+          "cross_similarity_rate": 0.015,
           "anchor_miss_rate": 0.0,
-          "validation_reject_rate": 0.182,
+          "validation_reject_rate": 0.0,
           "avg_retries": 0.0
         },
-        "validation_rejects": 8,
+        "validation_rejects": 0,
         "grounding_gate": {
           "status": "pass",
           "max_self_ref_miss_rate": 0.5,
@@ -1009,21 +1009,21 @@
         "reject_reason_counts": {},
         "vip": {
           "status": "pass",
-          "lazy_score": 2,
+          "lazy_score": 0,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.318,
+            "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.023,
+            "cross_similarity_rate": 0.015,
             "anchor_miss_rate": 0.0,
-            "validation_reject_rate": 0.182,
+            "validation_reject_rate": 0.0,
             "avg_retries": 0.0
           },
-          "validation_rejects": 8,
+          "validation_rejects": 0,
           "grounding_gate": {
             "status": "pass",
             "max_self_ref_miss_rate": 0.5,
@@ -1219,8 +1219,8 @@
     "fallback_batches": 0,
     "repair_attempts": 1,
     "rejected_attempt_entries": {
-      "zh": 4,
-      "en": 8
+      "zh": 0,
+      "en": 0
     },
     "grounding_contract": "US-ASSERTION-PLAN-v2",
     "legacy_grounded_fallbacks": {
@@ -1229,19 +1229,16 @@
     },
     "advice_guard": {
       "zh": {
-        "dropped": 8,
+        "dropped": 4,
         "labels": {
-          "支撐位": 8
+          "支撐位": 3,
+          "風險存": 1
         },
         "keys": [
-          "NFLX",
-          "SBUX",
-          "UNH",
-          "SPCX",
-          "ISRG",
+          "EWT",
           "NET",
-          "ANT",
-          "PLTR"
+          "QCOM",
+          "XOM"
         ],
         "emptied": []
       },
@@ -1261,10 +1258,10 @@
     },
     "public_viewpoint_policy": "model-prose-or-legacy-grounded-fallback",
     "ai_calls": {
-      "count": 59,
-      "p50_duration_ms": 13282.584,
-      "p95_duration_ms": 26783.984,
-      "max_duration_ms": 29662.803,
+      "count": 54,
+      "p50_duration_ms": 11387.841,
+      "p95_duration_ms": 26433.13,
+      "max_duration_ms": 30863.208,
       "timeouts": 0
     },
     "budget_exhausted": false,
@@ -1274,8 +1271,8 @@
     "optional_news": {
       "contract": "US-NEWS-PLAN-v1",
       "status": "pass",
-      "accepted": 19,
-      "attempted": 19,
+      "accepted": 20,
+      "attempted": 20,
       "coverage": 1.0,
       "terminal_rejects": {},
       "terminal_validation_rejects": 0,
@@ -1400,10 +1397,10 @@
         },
         "NVDA": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false,
+          "attempted": true,
           "reasons": [],
           "source_field_rejected": false
         },
@@ -1703,7 +1700,7 @@
       "status": "rendered",
       "ticker_count": 44,
       "assertion_accepted": 44,
-      "news_accepted": 19,
+      "news_accepted": 20,
       "template_lines": {},
       "rejected_assertions": {},
       "rejected_news": {},
@@ -1722,9 +1719,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 62,
-    "misses": 70,
-    "writes": 70,
+    "hits": 70,
+    "misses": 62,
+    "writes": 62,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
