@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2.0",
-  "generated_at_utc": "2026-12-26T18:39:18Z",
+  "generated_at_utc": "2026-12-26T19:03:06Z",
   "last_updated": "2026-12-24",
   "universe": {
     "id": "us-vip-44",
@@ -502,7 +502,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:28:51Z",
+          "computed_at_utc": "2026-12-26T18:55:12Z",
           "volume_ratio": 0.312,
           "oi_ratio": 0.5342
         },
@@ -612,7 +612,6 @@
           "url": "https://finnhub.io/api/news?id=797307f3fd19af729a83c8950152829fc2863e119be351abd61b3cd915e1854a",
           "published_at_utc": "2026-12-26T06:46:59Z",
           "date": "2026-12-26",
-          "title_zh": "Truist 預估 Google 對外 TPU 銷售將達「約 $120、1300 億美元」 這對 Alphabet 是大利多",
           "summary_zh": "重點摘要 Truist 分析師 Youssef Squali 預期 Google 向外部客戶銷售 TPU 將從約 100 億美元 至 110 億美元 於 2026 成長至約 1200 億美元 至 1300 億美元 於 2027。若達此規模，單是外銷 TPU 營收大致將匹敵 Google Cloud 目前營收步調，使 Alphabet 成為輝達與 AMD 更強勁的對手。"
         },
         {
@@ -1986,7 +1985,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:28:56Z",
+          "computed_at_utc": "2026-12-26T18:55:14Z",
           "volume_ratio": 0.9307,
           "oi_ratio": 0.3341
         },
@@ -2221,8 +2220,8 @@
           "url": "https://finnhub.io/api/news?id=5d17549eff21488c07a1ddadfd7f02dc7e5f5914eb072469d99cf700f71010a5",
           "published_at_utc": "2026-12-15T06:43:05Z",
           "date": "2026-12-15",
-          "title_zh": "阿里巴巴：不確定性增加，但仍為「買入」（評級下調）",
-          "summary_zh": "阿里巴巴雲端營收在 Q2/27 成長 52.8%，而管理層預期明年雲端成長 30%-45%，算力限制下。"
+          "title_zh": "阿里巴巴：不確定性增加，維持「買進」（調降評等）",
+          "summary_zh": "阿里巴巴雲端營收在 Q2/27 成長 52.8%，管理層預期明年雲端成長 30%-45%，但面臨晶片限制。"
         },
         {
           "title": "Alibaba, Tencent and ByteDance Are Pursuing SK Hynix Memory Deals Into 2035, per KeyBanc. China Isn’t Walking Away",
@@ -3612,7 +3611,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:28:47Z",
+          "computed_at_utc": "2026-12-26T18:55:13Z",
           "volume_ratio": 0.3938,
           "oi_ratio": 0.8009
         },
@@ -5145,7 +5144,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:28:19Z",
+          "computed_at_utc": "2026-12-26T18:55:10Z",
           "volume_ratio": 0.2803,
           "oi_ratio": 0.3821
         },
@@ -5208,8 +5207,8 @@
           "url": "https://finnhub.io/api/news?id=ddbf348828bf2b87e13aa99cfc3c9f098bbfd65c68b44660b638d18edd845126",
           "published_at_utc": "2026-12-23T03:45:00Z",
           "date": "2026-12-23",
-          "title_zh": "關於殖利率、聯準會和 AI 債務的 3 個關鍵問題解答",
-          "summary_zh": "公債殖利率是否處於轉折點？聯準會下一步怎麼走？AI 相關債務激增是創造債券市場機會還是風險？這些是我們客戶詢問的 3 個問題"
+          "title_zh": "解答 3 個關於殖利率、聯準會與AI債務的關鍵問題",
+          "summary_zh": "公債殖利率是否處於轉折點？聯準會下一步怎麼走？AI相關債務激增是創造債市機會還是風險？這些是客戶正在詢問的 3 個問題"
         },
         {
           "title": "TLT Sees Surging ETF Inflows as US Debt Nears $41 Trillion and 30-Year Yields Slide",
@@ -5246,7 +5245,8 @@
           "url": "https://finnhub.io/api/news?id=6da0b9b499c366aee7656442615e34ded0dec8757c5faa98a892a832240cf06d",
           "published_at_utc": "2026-12-19T00:30:00Z",
           "date": "2026-12-19",
-          "title_zh": "3大變數塑造2027全球市場走向"
+          "title_zh": "3大變數塑造2027全球市場走向",
+          "summary_zh": "通膨在多數主要經濟體持續高於央行目標，令債券殖利率承受上行壓力。"
         },
         {
           "title": "Two More Fed Hikes in 2027? Bond ETFs Reveal Where Investors Are Placing Their Bets",
@@ -5323,7 +5323,8 @@
           "url": "https://finnhub.io/api/news?id=7bd25c32556c9ca75e63fe3cd9ba8e45520f406826f8241dbb7d0cd96ad8f808",
           "published_at_utc": "2026-12-14T03:52:00Z",
           "date": "2026-12-14",
-          "title_zh": "CIO Weekly：核心債券能否在2027為投資組合分散風險？"
+          "title_zh": "CIO Weekly：核心債券能否在2027為投資組合分散風險？",
+          "summary_zh": "經典股債配置組合在2026迄今表現低迷，報酬率僅約為投資人長期預期的三分之一。"
         },
         {
           "title": "“We Haven’t Done Enough”: Fed’s Lisa Cook Wants More Rate Hikes",
@@ -6626,7 +6627,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:28:45Z",
+          "computed_at_utc": "2026-12-26T18:55:11Z",
           "volume_ratio": 0.5898,
           "oi_ratio": 0.5002
         },
@@ -8217,7 +8218,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:29:00Z",
+          "computed_at_utc": "2026-12-26T18:55:11Z",
           "volume_ratio": 0.4947,
           "oi_ratio": 0.6296
         },
@@ -9355,17 +9356,14 @@
           "explanation": "A validated plan selects this ticker's supplied news references and conditional watchpoints. Source quotations are reported claims, not independently verified facts or a price forecast.",
           "evidence": {
             "facts": {
-              "n_highlights": 3,
+              "n_highlights": 2,
               "highlights": [
                 "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-                "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
+                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
               ],
               "summary": "AMZN 相關報導：Yahoo（2026-12-26T15:20:02Z）「Amazon's Chip Business Is Becoming a Moat of Its Own」。 報導摘要：「This tech giant’s lower-cost hardware could keep its cloud customers loyal for years.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
               "source_refs": [
-                "news:15f64344eba76d82cb155a390ac6a77dfbe7f90760509bdfa5f365e3f7cb215e",
-                "news:5acac112469b315534e8a27d2d6e2ec5633515e48523aa84f22659961bcc019a",
-                "news:3172b56ad78e94742d3e3c15840b7dd25c3d611eb7451a2b3dea96948f2b471e"
+                "news:15f64344eba76d82cb155a390ac6a77dfbe7f90760509bdfa5f365e3f7cb215e"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -9379,24 +9377,20 @@
         }
       ],
       "news_commentary_sources": [
-        "news:15f64344eba76d82cb155a390ac6a77dfbe7f90760509bdfa5f365e3f7cb215e",
-        "news:5acac112469b315534e8a27d2d6e2ec5633515e48523aa84f22659961bcc019a",
-        "news:3172b56ad78e94742d3e3c15840b7dd25c3d611eb7451a2b3dea96948f2b471e"
+        "news:15f64344eba76d82cb155a390ac6a77dfbe7f90760509bdfa5f365e3f7cb215e"
       ],
-      "news_commentary": "AMZN 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Amazon's Chip Business Is Becoming a Moat of Its Own」\nYahoo: 「Amazon Is Seth Klarman’s Biggest Position: $933 Million, 18% of His Stock Portfolio」\nYahoo: 「Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It’s One of the Cheapest Stocks in the Market」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。",
+      "news_commentary": "AMZN 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Amazon's Chip Business Is Becoming a Moat of Its Own」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "AMZN 相關報導：Yahoo（2026-12-26T15:20:02Z）「Amazon's Chip Business Is Becoming a Moat of Its Own」。 報導摘要：「This tech giant’s lower-cost hardware could keep its cloud customers loyal for years.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-        "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
+        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
       ],
-      "news_commentary_en": "AMZN source quotations (original language; reported claims, not independently verified):\nYahoo: 「Amazon's Chip Business Is Becoming a Moat of Its Own」\nYahoo: 「Amazon Is Seth Klarman’s Biggest Position: $933 Million, 18% of His Stock Portfolio」\nYahoo: 「Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It’s One of the Cheapest Stocks in the Market」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation.",
+      "news_commentary_en": "AMZN source quotations (original language; reported claims, not independently verified):\nYahoo: 「Amazon's Chip Business Is Becoming a Moat of Its Own」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
       "news_commentary_summary_en": "AMZN reported context: Yahoo (2026-12-26T15:20:02Z), “Amazon's Chip Business Is Becoming a Moat of Its Own”. Publisher summary: “This tech giant’s lower-cost hardware could keep its cloud customers loyal for years.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
-        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
-        "If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation."
+        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred."
       ],
       "news_ai_quality": {
         "status": "accepted"
@@ -9860,7 +9854,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:28:49Z",
+          "computed_at_utc": "2026-12-26T18:55:14Z",
           "volume_ratio": 1.3033,
           "oi_ratio": 0.6072
         },
@@ -9972,7 +9966,6 @@
           "url": "https://finnhub.io/api/news?id=1f8a4ea7d3ac5b09c5e8f81703cdce86c473afc54f9dd540d0545cd7e6d30a48",
           "published_at_utc": "2026-12-25T14:07:33Z",
           "date": "2026-12-25",
-          "title_zh": "Tesla 擁有 2027 SpaceX 選擇權 Dan Ives 解析盤算邏輯",
           "summary_zh": "Tesla 交易價為 183 times 2027 本益比，但華爾街多頭看好有路徑大幅上漲。Robotaxi、Optimus 及擱置合併案都得配合，龐大支出法案恐使計畫脫軌。"
         },
         {
@@ -10014,7 +10007,8 @@
           "url": "https://finnhub.io/api/news?id=2140ce80d7ab849835fe5a668f05202a9f4862d73df0b8e492502c59116f0d55",
           "published_at_utc": "2026-12-25T03:05:01Z",
           "date": "2026-12-25",
-          "title_zh": "華爾街預期特斯拉在 Q4 交付約 479,600 輛車。這數字會讓 2026 成為紀錄之年"
+          "title_zh": "華爾街預期特斯拉在 Q4 交付約 479,600 輛車。這數字會讓 2026 成為紀錄之年",
+          "summary_zh": "Tesla 逼近電動車交付歷史新高年，即便專注於加速 Robotaxi 推出（含 Cybercab）。"
         },
         {
           "title": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
@@ -10034,7 +10028,8 @@
           "url": "https://finnhub.io/api/news?id=ada54b130956faf51e96211a14f590d73693fc9873f96f7426a1c2032ae90869",
           "published_at_utc": "2026-12-24T21:45:20Z",
           "date": "2026-12-24",
-          "title_zh": "馬斯克估Cybercab可達200 MPGe 擴大Tesla Robotaxi成本優勢"
+          "title_zh": "馬斯克估Cybercab可達200 MPGe 擴大Tesla Robotaxi成本優勢",
+          "summary_zh": "重點整理：Tesla Cybercab EPA 評級 176 MPGe，較 Lucid Air Pure 佳約 20%，Musk 指出 200 MPGe 可望達成。若達 200 MPGe，Cybercab 每英里電費將降約三分之一美分，至約 2。"
         },
         {
           "title": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
@@ -10055,8 +10050,8 @@
           "url": "https://finnhub.io/api/news?id=d7dc66921d8acf0cb63625546b16c16499096fb6084020216c249ba8515a1401",
           "published_at_utc": "2026-12-24T17:55:46Z",
           "date": "2026-12-24",
-          "summary_zh": "市場揣測特斯拉(NASDAQ:TSLA)可能與姊妹火箭公司重啟併購談判 假期前股價獲撐 特斯拉股價過去一週上漲9% 來到$394.87 盤中股價漲0.2% 漲幅雖小但週漲幅維持不變 最新漲勢源自知名[…]",
-          "title_zh": "Gary Black：SpaceX併購案談判新年後可能重啟 Tesla一週漲9%"
+          "title_zh": "Gary Black：SpaceX併購案談判新年後可能重啟 Tesla一週漲9%",
+          "summary_zh": "市場揣測特斯拉(NASDAQ:TSLA)可能與姊妹火箭公司重啟併購談判 假期前股價獲撐 特斯拉股價過去一週上漲9% 來到$394.87 盤中股價漲0.2% 漲幅雖小但週漲幅維持不變 最新漲勢源自知名[…]"
         },
         {
           "title": "Musk Would “Be Disappointed” if Tesla Solar Isn’t in Volume Production Within 12 Months. Its Texas Plant Targets 2029",
@@ -10076,7 +10071,8 @@
           "url": "https://finnhub.io/api/news?id=575151c602b8d5ec16cf7d3066a03587759e26e063f5fae8882810a82585505f",
           "published_at_utc": "2026-12-24T16:49:37Z",
           "date": "2026-12-24",
-          "title_zh": "若 Tesla 太陽能 12 個月內未達量產 Musk 將「失望」 德州廠標的 2029"
+          "title_zh": "若 Tesla 太陽能 12 個月內未達量產 Musk 將「失望」 德州廠標的 2029",
+          "summary_zh": "重點摘要馬斯克表示，若 Tesla 太陽能業務在 12 個月內未啟動量產，他會感到失望。這比 Tesla 早前為其 $10 設定的 -2029 起步時間提早約一年。"
         },
         {
           "title": "Musk: “Many Machines Are Needed to Make the Machines to Make the Machines.” Optimus Means Tesla Buys Machine Tools Too",
@@ -10096,7 +10092,8 @@
           "url": "https://finnhub.io/api/news?id=55db1a73eb46dbef603661432370709bab911a0b4aacaa885e8bf80085501dc9",
           "published_at_utc": "2026-12-24T16:49:34Z",
           "date": "2026-12-24",
-          "title_zh": "Musk：「需要許多機器來製造製造機器的機器」 Optimus 意味著 Tesla 也得買機床"
+          "title_zh": "Musk：「需要許多機器來製造製造機器的機器」 Optimus 意味著 Tesla 也得買機床",
+          "summary_zh": "重點摘要德國反壟斷機構批准 Tesla 收購高精密機床廠 EMAG 部分業務。交易規模對 Tesla 較小，但顯示 Optimus 必須先是一個建廠專案，才能帶來營收。"
         },
         {
           "title": "Should You Pay $400 for a Share of Tesla Before 2027?",
@@ -11021,17 +11018,16 @@
           "explanation": "A validated plan selects this ticker's supplied news references and conditional watchpoints. Source quotations are reported claims, not independently verified facts or a price forecast.",
           "evidence": {
             "facts": {
-              "n_highlights": 3,
+              "n_highlights": 2,
               "highlights": [
                 "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-                "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
+                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
               ],
               "summary": "TSLA 相關報導：Yahoo（2026-12-25T09:55:06Z）「Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?」。 報導摘要：「Key TakeawaysTesla delivered its first privately owned Cybercabs on Dec. 23, at $29,990 upfront plus $299 a month, and its purchase terms leave insurance to the owner.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
               "source_refs": [
                 "news:c4020deb0da81b710ed6b16027ed1a21ec1201ae96cba8bae401e5557b285d4e",
                 "news:f38d4b540299a6acba6c9c1915f186d3672c049f8bfad84b844f9115fca1d8fc",
-                "news:aa20c6825763fdde12ba5b1c78d4a05c7c75385231d7c72d0eb9cd9b501a64c9"
+                "news:a5515f513869e0bdefbc3230c904dfb0114286939f9c252c97c537bfd24084a5"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -11047,22 +11043,20 @@
       "news_commentary_sources": [
         "news:c4020deb0da81b710ed6b16027ed1a21ec1201ae96cba8bae401e5557b285d4e",
         "news:f38d4b540299a6acba6c9c1915f186d3672c049f8bfad84b844f9115fca1d8fc",
-        "news:aa20c6825763fdde12ba5b1c78d4a05c7c75385231d7c72d0eb9cd9b501a64c9"
+        "news:a5515f513869e0bdefbc3230c904dfb0114286939f9c252c97c537bfd24084a5"
       ],
-      "news_commentary": "TSLA 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?」\nYahoo: 「Tesla’s FSD Is “Still Level 2” After Twelve Years, per Jim Chanos. That’s a Problem for Tesla’s Robotaxi Valuation」\nYahoo: 「Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。",
+      "news_commentary": "TSLA 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?」\nYahoo: 「Tesla’s FSD Is “Still Level 2” After Twelve Years, per Jim Chanos. That’s a Problem for Tesla’s Robotaxi Valuation」\nYahoo: 「Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "TSLA 相關報導：Yahoo（2026-12-25T09:55:06Z）「Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?」。 報導摘要：「Key TakeawaysTesla delivered its first privately owned Cybercabs on Dec. 23, at $29,990 upfront plus $299 a month, and its purchase terms leave insurance to the owner.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-        "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
+        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
       ],
-      "news_commentary_en": "TSLA source quotations (original language; reported claims, not independently verified):\nYahoo: 「Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?」\nYahoo: 「Tesla’s FSD Is “Still Level 2” After Twelve Years, per Jim Chanos. That’s a Problem for Tesla’s Robotaxi Valuation」\nYahoo: 「Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation.",
+      "news_commentary_en": "TSLA source quotations (original language; reported claims, not independently verified):\nYahoo: 「Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?」\nYahoo: 「Tesla’s FSD Is “Still Level 2” After Twelve Years, per Jim Chanos. That’s a Problem for Tesla’s Robotaxi Valuation」\nYahoo: 「Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
       "news_commentary_summary_en": "TSLA reported context: Yahoo (2026-12-25T09:55:06Z), “Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?”. Publisher summary: “Key TakeawaysTesla delivered its first privately owned Cybercabs on Dec. 23, at $29,990 upfront plus $299 a month, and its purchase terms leave insurance to the owner.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
-        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
-        "If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation."
+        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred."
       ],
       "news_ai_quality": {
         "status": "accepted"
@@ -11449,7 +11443,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:29:02Z",
+          "computed_at_utc": "2026-12-26T18:55:13Z",
           "volume_ratio": 0.5312,
           "oi_ratio": 0.8533
         },
@@ -11570,7 +11564,8 @@
           "url": "https://finnhub.io/api/news?id=80aac24cb9e04452fb448fd475475a275a8fffa5a3229a5e7f192807dfc1ed75",
           "published_at_utc": "2026-12-23T17:49:23Z",
           "date": "2026-12-23",
-          "title_zh": "Shell 將退出 Silicon Ranch 完成 Sprng Energy 出售"
+          "title_zh": "Shell 將退出 Silicon Ranch 完成 Sprng Energy 出售",
+          "summary_zh": "Shell表示已完成印度再生能源平台Solenergi的資產剝離（含Sprng Energy集團），並同意出售其在美國Silicon Ranch的少數股權。"
         },
         {
           "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
@@ -12964,7 +12959,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:29:17Z",
+          "computed_at_utc": "2026-12-26T18:55:15Z",
           "volume_ratio": 1.3812,
           "oi_ratio": 1.0646
         },
@@ -14625,7 +14620,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:29:51Z",
+          "computed_at_utc": "2026-12-26T18:55:17Z",
           "volume_ratio": 1.4666,
           "oi_ratio": 1.7053
         },
@@ -14896,7 +14891,7 @@
           "url": "https://finnhub.io/api/news?id=301eddd03b08c5b4c3c4d928df863c810441e86026dc280939ea2b48832739ef",
           "published_at_utc": "2026-12-21T07:00:00Z",
           "date": "2026-12-21",
-          "title_zh": "好市多將關稅意外之財回饋會員。參議員希望沃爾瑪和亞馬遜也這樣做"
+          "title_zh": "好市多將關稅退稅紅利回饋會員 參議員籲沃爾瑪、亞馬遜跟進"
         }
       ],
       "news_provenance": {
@@ -15752,11 +15747,10 @@
           "explanation": "A validated plan selects this ticker's supplied news references and conditional watchpoints. Source quotations are reported claims, not independently verified facts or a price forecast.",
           "evidence": {
             "facts": {
-              "n_highlights": 3,
+              "n_highlights": 2,
               "highlights": [
                 "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-                "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
+                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
               ],
               "summary": "COST 相關報導：Yahoo（2026-12-21T13:37:02Z）「Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?」。 報導摘要：「Costco recently paid its shareholders a \"special\" dividend of $30 per share.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
               "source_refs": [
@@ -15780,20 +15774,18 @@
         "news:35cceedad65526d7ceb39b094e34eb9c23d1ba8b155a0ef9979e656b84dc1dc0",
         "news:77373cb4d74faea6d5f60fb2e50e2e00eb726aa802dd6f62352f8f81f386b264"
       ],
-      "news_commentary": "COST 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?」\nYahoo: 「Costco’s Most Valuable Product Isn’t Something It Sells on Its Shelves」\nYahoo: 「Costco's Membership Fee Growth Just Slowed Sharply. Should Investors Worry?」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。",
+      "news_commentary": "COST 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?」\nYahoo: 「Costco’s Most Valuable Product Isn’t Something It Sells on Its Shelves」\nYahoo: 「Costco's Membership Fee Growth Just Slowed Sharply. Should Investors Worry?」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "COST 相關報導：Yahoo（2026-12-21T13:37:02Z）「Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?」。 報導摘要：「Costco recently paid its shareholders a \"special\" dividend of $30 per share.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-        "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
+        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
       ],
-      "news_commentary_en": "COST source quotations (original language; reported claims, not independently verified):\nYahoo: 「Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?」\nYahoo: 「Costco’s Most Valuable Product Isn’t Something It Sells on Its Shelves」\nYahoo: 「Costco's Membership Fee Growth Just Slowed Sharply. Should Investors Worry?」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation.",
+      "news_commentary_en": "COST source quotations (original language; reported claims, not independently verified):\nYahoo: 「Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?」\nYahoo: 「Costco’s Most Valuable Product Isn’t Something It Sells on Its Shelves」\nYahoo: 「Costco's Membership Fee Growth Just Slowed Sharply. Should Investors Worry?」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
       "news_commentary_summary_en": "COST reported context: Yahoo (2026-12-21T13:37:02Z), “Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?”. Publisher summary: “Costco recently paid its shareholders a \"special\" dividend of $30 per share.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
-        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
-        "If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation."
+        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred."
       ],
       "news_ai_quality": {
         "status": "accepted"
@@ -16135,7 +16127,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:29:18Z",
+          "computed_at_utc": "2026-12-26T18:55:16Z",
           "volume_ratio": 0.5408,
           "oi_ratio": 0.5388
         },
@@ -16283,8 +16275,7 @@
           "url": "https://finnhub.io/api/news?id=ea88e2accf1350e1d2c08b535c836185addc1ffb6beaca8a8cc97c2e0da3ae4b",
           "published_at_utc": "2026-12-18T20:58:02Z",
           "date": "2026-12-18",
-          "summary_zh": "我的五年估值模型假設投資人願為基金盈餘支付的價格將低於當前。",
-          "title_zh": "Vanguard成長型ETF跌2026 筆者預估5年將觸及價位"
+          "summary_zh": "我的五年估值模型假設投資人願為基金盈餘支付的價格將低於當前。"
         },
         {
           "title": "VOO Owns More Than 500 Stocks. Vanguard Sells a 0.05% ETF That Keeps Only About 170 of the Biggest",
@@ -17581,7 +17572,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:29:54Z",
+          "computed_at_utc": "2026-12-26T18:55:18Z",
           "volume_ratio": 1.3876,
           "oi_ratio": 0.5768
         },
@@ -17690,7 +17681,8 @@
           "url": "https://finnhub.io/api/news?id=c0f9cca4d437855e7483b47df267e4a16a6dd97fac4222031e27b250b0ab5d80",
           "published_at_utc": "2026-12-24T03:48:58Z",
           "date": "2026-12-24",
-          "title_zh": "TSM 獲 ARK 900 萬美元 信任票 Cathie Wood 削減 Shopify 與 Anthropic 持股"
+          "title_zh": "TSM 獲 ARK 900 萬美元 信任票 Cathie Wood 削減 Shopify 與 Anthropic 持股",
+          "summary_zh": "ARK Investment Management週三進行六筆交易，買進股票價值1050 萬美元，賣出股票價值1180 萬美元。"
         },
         {
           "title": "Cathie Wood’s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
@@ -17733,8 +17725,8 @@
           "url": "https://finnhub.io/api/news?id=ed1717a253c819505d0d958744fc8b3d84c7ab66c8a7d2236ae74b3b05ca0f4d",
           "published_at_utc": "2026-12-23T12:45:41Z",
           "date": "2026-12-23",
-          "summary_zh": "打破紀錄的晶圓代工廠市值蒸發五分之一，執行長卻稱需求遠超供給。唯一一位分析師認為市場嚴重錯判，其背後理由揭示反彈可能面臨的變數。",
-          "title_zh": "台積電跌25%逾3個月 華爾街團隊看好未來漲190%"
+          "title_zh": "台積電跌25%逾3個月 華爾街團隊看好未來漲190%",
+          "summary_zh": "打破紀錄的晶圓代工廠市值蒸發五分之一，執行長卻稱需求遠超供給。唯一一位分析師認為市場嚴重錯判，其背後理由揭示反彈可能面臨的變數。"
         },
         {
           "title": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill",
@@ -17776,8 +17768,8 @@
           "url": "https://finnhub.io/api/news?id=b1a99f3a401879d8660c426dd82413f527b6352c91c4bff1c4ac5af9f7c5d5ab",
           "published_at_utc": "2026-12-22T10:49:22Z",
           "date": "2026-12-22",
-          "summary_zh": "重點摘要川普總統於 Dec. 18 稱在台灣製造的晶片為「中國製造」，儘管美國官員表示美國晶片出口政策未變。",
-          "title_zh": "川普稱台灣晶片是「中國製造」 台積電2880 億美元美廠成因應之道"
+          "title_zh": "川普稱台灣晶片是「中國製造」 台積電2880 億美元美廠成因應之道",
+          "summary_zh": "重點摘要川普總統於 Dec. 18 稱在台灣製造的晶片為「中國製造」，儘管美國官員表示美國晶片出口政策未變。"
         },
         {
           "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
@@ -19072,7 +19064,7 @@
             "2027-02-19",
             "2027-03-19"
           ],
-          "computed_at_utc": "2026-12-26T18:29:10Z",
+          "computed_at_utc": "2026-12-26T18:55:17Z",
           "volume_ratio": null,
           "oi_ratio": 0.0935
         },
@@ -19138,7 +19130,9 @@
           "image_error": "ValueError",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbzN2RDVtOW10UlJsd1Y3bHNKV0t6emFsRzd6WnJwdGJvdTY0ZHRmcTk0dXpKQjJVMVd1bW4xT2E3TkpYTDhNcklYOVcyM21uNUdTOGhIZmN4V0dsOTFOaGlpTUh4YS1fejZFS1ZRWWlYZWRZMXdhNjI0UDlkaTVYRXZzMXpBTHljTmVUNUVJcVVRTXRLRjl6X1F3M0cwcnB6VlNJejBtTFlRa25HSmswNG5hcmk3THQwb1NCWVBEWmdvd2lrU0pud2VSR1dVWVBHTW94NXlXdDJ1bkFuc1picE9aNkFtQTdBUVJlcQ?oc=5",
           "published_at_utc": "2026-12-24T08:22:03Z",
-          "date": "2026-12-24"
+          "date": "2026-12-24",
+          "title_zh": "SPYV守住$61.85支撐 挑戰$63.93壓力",
+          "summary_zh": "SPYV守住$61.85支撐 關注$63.93壓力"
         },
         {
           "title": "State Street Spdr Portfolio S&p 500 Value Etf Live Share Prices and Trades. SPYV.US Live Streaming Share Prices. - London South East",
@@ -20446,7 +20440,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:29:59Z",
+          "computed_at_utc": "2026-12-26T18:55:18Z",
           "volume_ratio": 0.5438,
           "oi_ratio": 0.6051
         },
@@ -22079,7 +22073,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:30:04Z",
+          "computed_at_utc": "2026-12-26T18:55:20Z",
           "volume_ratio": 0.9647,
           "oi_ratio": 1.0445
         },
@@ -22343,8 +22337,8 @@
           "url": "https://finnhub.io/api/news?id=54d6b47f8f27b9fe7f0cf1da889a28e209870bdcd79ee0b09e3552ac26feafff",
           "published_at_utc": "2026-12-23T14:52:58Z",
           "date": "2026-12-23",
-          "summary_zh": "華府給晶片投資人一個現成替罪羊，但Wedbush分析師指責另一個更安靜、早一天落地的因素。同樣威脅硬體訂單的軟體，也可能侵蝕多年來護住輝達的護城河。",
-          "title_zh": "分析師：OpenAI衝擊晶片股重於國會 AMD恐成受惠者"
+          "title_zh": "分析師：OpenAI衝擊晶片股重於國會 AMD恐成受惠者",
+          "summary_zh": "華府給晶片投資人一個現成替罪羊，但Wedbush分析師指責另一個更安靜、早一天落地的因素。同樣威脅硬體訂單的軟體，也可能侵蝕多年來護住輝達的護城河。"
         },
         {
           "title": "Why Is AMD Stock Falling?",
@@ -23245,17 +23239,16 @@
           "explanation": "A validated plan selects this ticker's supplied news references and conditional watchpoints. Source quotations are reported claims, not independently verified facts or a price forecast.",
           "evidence": {
             "facts": {
-              "n_highlights": 3,
+              "n_highlights": 2,
               "highlights": [
                 "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-                "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
+                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
               ],
               "summary": "AMD 相關報導：Yahoo（2026-12-24T12:18:25Z）「AMD Is Up 128% in 2026: Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysAMD stock is up 128% in 2026 on gigawatt-scale GPU deals with Meta and OpenAI, plus a record third quarter with data center sales up 97%. Those deals came with warrants for up to 320 million AMD shares.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
               "source_refs": [
                 "news:bf13caf4169269509cdaabf55f4b6ee1ddd2dc81a9b9cce54976e2df3bc814eb",
                 "news:4ed73fc2e5ca257fa7dc4236a962bbc5d4264997c0874edde26f5a3d077b8b81",
-                "news:1fc78b1c2f179328775e200cc66ea9d9e391e9884c9063ef4877c1a507488d7c"
+                "news:f27e729ab36e372300b2e0a112c0aa6d4200a081744684ad0baac58ce4214a87"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -23271,22 +23264,20 @@
       "news_commentary_sources": [
         "news:bf13caf4169269509cdaabf55f4b6ee1ddd2dc81a9b9cce54976e2df3bc814eb",
         "news:4ed73fc2e5ca257fa7dc4236a962bbc5d4264997c0874edde26f5a3d077b8b81",
-        "news:1fc78b1c2f179328775e200cc66ea9d9e391e9884c9063ef4877c1a507488d7c"
+        "news:f27e729ab36e372300b2e0a112c0aa6d4200a081744684ad0baac58ce4214a87"
       ],
-      "news_commentary": "AMD 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「AMD Is Up 128% in 2026: Take Profits, or Buy More?」\nYahoo: 「AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year」\nYahoo: 「Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。",
+      "news_commentary": "AMD 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「AMD Is Up 128% in 2026: Take Profits, or Buy More?」\nYahoo: 「AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year」\nYahoo: 「AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "AMD 相關報導：Yahoo（2026-12-24T12:18:25Z）「AMD Is Up 128% in 2026: Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysAMD stock is up 128% in 2026 on gigawatt-scale GPU deals with Meta and OpenAI, plus a record third quarter with data center sales up 97%. Those deals came with warrants for up to 320 million AMD shares.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-        "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
+        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
       ],
-      "news_commentary_en": "AMD source quotations (original language; reported claims, not independently verified):\nYahoo: 「AMD Is Up 128% in 2026: Take Profits, or Buy More?」\nYahoo: 「AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year」\nYahoo: 「Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation.",
+      "news_commentary_en": "AMD source quotations (original language; reported claims, not independently verified):\nYahoo: 「AMD Is Up 128% in 2026: Take Profits, or Buy More?」\nYahoo: 「AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year」\nYahoo: 「AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
       "news_commentary_summary_en": "AMD reported context: Yahoo (2026-12-24T12:18:25Z), “AMD Is Up 128% in 2026: Take Profits, or Buy More?”. Publisher summary: “Key TakeawaysAMD stock is up 128% in 2026 on gigawatt-scale GPU deals with Meta and OpenAI, plus a record third quarter with data center sales up 97%. Those deals came with warrants for up to 320 million AMD shares.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
-        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
-        "If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation."
+        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred."
       ],
       "news_ai_quality": {
         "status": "accepted"
@@ -23723,7 +23714,7 @@
             "2027-02-19",
             "2027-03-19"
           ],
-          "computed_at_utc": "2026-12-26T18:29:22Z",
+          "computed_at_utc": "2026-12-26T18:55:19Z",
           "volume_ratio": 0.4102,
           "oi_ratio": 1.946
         },
@@ -25193,7 +25184,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:30:09Z",
+          "computed_at_utc": "2026-12-26T18:55:21Z",
           "volume_ratio": 0.8103,
           "oi_ratio": 0.7268
         },
@@ -25408,7 +25399,8 @@
           "url": "https://finnhub.io/api/news?id=a97c1716ece4b1b1b55e246a29a40e3a058fdc53ea661cca5f47e6845cd9733d",
           "published_at_utc": "2026-12-24T21:57:02Z",
           "date": "2026-12-24",
-          "title_zh": "預測：現在投資$12,000買Apple 到2027底將值多少"
+          "title_zh": "預測：現在投資$12,000買Apple 到2027底將值多少",
+          "summary_zh": "Apple 今年表現亮眼。"
         },
         {
           "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
@@ -25428,7 +25420,8 @@
           "url": "https://finnhub.io/api/news?id=a0a824887eb4a250eef9865f546b1c8f5227c2081daf5e8eed7dd8c6dd535ee1",
           "published_at_utc": "2026-12-24T21:20:02Z",
           "date": "2026-12-24",
-          "title_zh": "Apple付款新方式買iPhone 可望帶動2027換機潮"
+          "title_zh": "Apple付款新方式買iPhone 可望帶動2027換機潮",
+          "summary_zh": "iPhone 今年漲價，但 Apple 新租賃方案或成老用戶持續換機的關鍵因素。"
         },
         {
           "title": "Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less",
@@ -26834,7 +26827,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:29:58Z",
+          "computed_at_utc": "2026-12-26T18:55:21Z",
           "volume_ratio": 0.354,
           "oi_ratio": 1.0283
         },
@@ -26899,7 +26892,8 @@
           "url": "https://finnhub.io/api/news?id=ea70b4c5a79fa57c7434fb862f4085bb1689fab83e50634a44854591676a740b",
           "published_at_utc": "2026-12-25T02:14:55Z",
           "date": "2026-12-25",
-          "summary_zh": "我們剛發布未來 5 年讓你致富的 10 檔股票，Airbnb Inc. (NASDAQ:ABNB) 排名第 6。高盛指出，資料中心支出放緩將導致盈餘增長減速，但該行仍偏好股票優於債券，理由為進一步經濟[…]"
+          "summary_zh": "我們剛發布未來 5 年讓你致富的 10 檔股票，Airbnb Inc. (NASDAQ:ABNB) 排名第 6。高盛指出，資料中心支出放緩將導致盈餘增長減速，但該行仍偏好股票優於債券，理由為進一步經濟[…]",
+          "title_zh": "Airbnb (ABNB) 可能超越訂房平台 華爾街看好上漲空間"
         },
         {
           "title": "Rep. Acquires Shares of Airbnb, Inc. (NASDAQ:ABNB) - MarketBeat",
@@ -28417,7 +28411,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:30:10Z",
+          "computed_at_utc": "2026-12-26T18:55:21Z",
           "volume_ratio": 0.8682,
           "oi_ratio": 0.4686
         },
@@ -28675,8 +28669,8 @@
           "url": "https://finnhub.io/api/news?id=f7be68028c016b1cf50a4bcba065021d5a8668700dd31978c9bd0a6b8ecbdc61",
           "published_at_utc": "2026-12-24T13:03:20Z",
           "date": "2026-12-24",
-          "summary_zh": "本月「美股七巨頭」多數下跌，Meta 靠新 AI 代理人題材逆勢反彈。但成本預估膨脹恐於年底前反轉走勢，最後一周將決定勝負。",
-          "title_zh": "Meta 股價創 2013 以來最強十二月表現"
+          "title_zh": "Meta 股價創 2013 以來最強十二月表現",
+          "summary_zh": "本月「美股七巨頭」多數下跌，Meta 靠新 AI 代理人題材逆勢反彈。但成本預估膨脹恐於年底前反轉走勢，最後一周將決定勝負。"
         },
         {
           "title": "Brad Gerstner and Dan Loeb Each Have 10% or More of Their Stock Portfolios in Meta",
@@ -30106,7 +30100,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:30:13Z",
+          "computed_at_utc": "2026-12-26T18:55:22Z",
           "volume_ratio": 0.365,
           "oi_ratio": 0.6442
         },
@@ -31696,7 +31690,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:30:46Z",
+          "computed_at_utc": "2026-12-26T18:55:23Z",
           "volume_ratio": 1.1081,
           "oi_ratio": 0.8601
         },
@@ -31905,8 +31899,8 @@
           "url": "https://finnhub.io/api/news?id=00ec872b0118551eecbffe5c944e1de42d3259da595bdb79e436dbe247096b83",
           "published_at_utc": "2026-12-18T09:19:58Z",
           "date": "2026-12-18",
-          "summary_zh": "重點摘要 UnitedHealth 較七月高點下跌 22%，美銀重申買進評等及 $512 目標價，較 Dec. 16 收盤價高出 51%。",
-          "title_zh": "UnitedHealth距高點跌22% 美銀看漲51%並解析路徑"
+          "title_zh": "UnitedHealth距高點跌22% 美銀看漲51%並解析路徑",
+          "summary_zh": "重點摘要 UnitedHealth 較七月高點下跌 22%，美銀重申買進評等及 $512 目標價，較 Dec. 16 收盤價高出 51%。"
         },
         {
           "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
@@ -31947,7 +31941,8 @@
           "url": "https://finnhub.io/api/news?id=4e9bc117c91d64805aa1da77af47abe7b1bd1905bd36ef23d2eb4f77ad1d3fd4",
           "published_at_utc": "2026-12-17T14:46:52Z",
           "date": "2026-12-17",
-          "title_zh": "UnitedHealth財長：AI貢獻約80 億美元報酬 佔比36 億美元 毛利復甦可期？"
+          "title_zh": "UnitedHealth財長：AI貢獻約80 億美元報酬 佔比36 億美元 毛利復甦可期？",
+          "summary_zh": "重點整理：UnitedHealth 財長 Wayne DeVeydt 指出，公司在 AI 投入約 $3 60 億，橫跨 2026 與 2027，預期至 2028 及以後可望獲得約 80 億美元 回報。"
         },
         {
           "title": "“I Would Be Disappointed” if UnitedHealth Can’t Beat 13% to 16% Growth, Says Its CEO. Time to Buy?",
@@ -31967,7 +31962,8 @@
           "url": "https://finnhub.io/api/news?id=37c30d1c159b1a8b3a9f32a7cef0317909fdc0fe9a9e7d75d89277cd406e0fda",
           "published_at_utc": "2026-12-17T14:37:02Z",
           "date": "2026-12-17",
-          "title_zh": "UnitedHealth執行長：若增長不及13% 至 16%「我會很失望」 現在該買進？"
+          "title_zh": "UnitedHealth執行長：若增長不及13% 至 16%「我會很失望」 現在該買進？",
+          "summary_zh": "重點整理：UnitedHealth 財測 2027 調整後 EPS 超過 $23 50，執行長表示若無法超越 13% 至 16% 長期成長區間會感到失望。"
         }
       ],
       "news_provenance": {
@@ -32884,7 +32880,7 @@
               "summary": "UNH 相關報導：Yahoo（2026-12-17T14:46:52Z）「UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?」。 報導摘要：「Key TakeawaysUnitedHealth CFO Wayne DeVeydt said the company is investing about $3. 6 billion in AI across 2026 and 2027 and expects about $8 billion of returns through 2028 and beyond.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
               "source_refs": [
                 "news:f87d6a1558a24c29186288369bd9fb0b9d4479b5c3bf9d674cd127f997eb487b",
-                "news:fa50e6a62bd1531a97ae269070dd95987ea6f7e80eb0048f84ced66c23cfb97a"
+                "news:813f9f1074859c0e4894cf92500a3bc68fe87569a1e5471b0c45ad3e00d34090"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -32899,16 +32895,16 @@
       ],
       "news_commentary_sources": [
         "news:f87d6a1558a24c29186288369bd9fb0b9d4479b5c3bf9d674cd127f997eb487b",
-        "news:fa50e6a62bd1531a97ae269070dd95987ea6f7e80eb0048f84ced66c23cfb97a"
+        "news:813f9f1074859c0e4894cf92500a3bc68fe87569a1e5471b0c45ad3e00d34090"
       ],
-      "news_commentary": "UNH 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?」\nYahoo: 「UnitedHealth hit with $2M fine for overcharging MA patients」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+      "news_commentary": "UNH 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?」\nYahoo: 「UnitedHealth’s CFO Says This Is “Exactly What AI Is Built For”」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "UNH 相關報導：Yahoo（2026-12-17T14:46:52Z）「UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?」。 報導摘要：「Key TakeawaysUnitedHealth CFO Wayne DeVeydt said the company is investing about $3. 6 billion in AI across 2026 and 2027 and expects about $8 billion of returns through 2028 and beyond.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
         "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
       ],
-      "news_commentary_en": "UNH source quotations (original language; reported claims, not independently verified):\nYahoo: 「UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?」\nYahoo: 「UnitedHealth hit with $2M fine for overcharging MA patients」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+      "news_commentary_en": "UNH source quotations (original language; reported claims, not independently verified):\nYahoo: 「UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?」\nYahoo: 「UnitedHealth’s CFO Says This Is “Exactly What AI Is Built For”」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
       "news_commentary_summary_en": "UNH reported context: Yahoo (2026-12-17T14:46:52Z), “UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?”. Publisher summary: “Key TakeawaysUnitedHealth CFO Wayne DeVeydt said the company is investing about $3. 6 billion in AI across 2026 and 2027 and expects about $8 billion of returns through 2028 and beyond.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
@@ -33430,7 +33426,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:30:45Z",
+          "computed_at_utc": "2026-12-26T18:55:24Z",
           "volume_ratio": 0.6449,
           "oi_ratio": 0.7365
         },
@@ -33666,7 +33662,8 @@
           "url": "https://finnhub.io/api/news?id=5201abd8df29925727c7e121b718e68a2084cf085b906e7a36e974775394b8e6",
           "published_at_utc": "2026-12-24T22:36:22Z",
           "date": "2026-12-24",
-          "title_zh": "這位分析師點名Bloom Energy為2027「最佳單一投資標的」 博通列「最穩健」押注"
+          "title_zh": "這位分析師點名Bloom Energy為2027「最佳單一投資標的」 博通列「最穩健」押注",
+          "summary_zh": "瑞穗證券分析師 Jordan Klein 看好 Bloom Energy 為 2027 最大潛力標的，同時提醒投資人對主要 AI 晶片廠保持審慎，因市場波動劇烈。"
         },
         {
           "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
@@ -33686,7 +33683,8 @@
           "url": "https://finnhub.io/api/news?id=ede991bfa043123e367fac4a43b58db673102f16199e2333946b161ea8b75f65",
           "published_at_utc": "2026-12-24T21:20:02Z",
           "date": "2026-12-24",
-          "title_zh": "非Nvidia、非博通 這檔股票AI晶片戰誰贏都能賺"
+          "title_zh": "非Nvidia、非博通 這檔股票AI晶片戰誰贏都能賺",
+          "summary_zh": "所有領軍廠商都與這支科技權值股合作"
         },
         {
           "title": "Michael Burry Is Loading Up on Broadcom, “a Natural Winner as Nvidia’s Reign Fades.” Is He Right?",
@@ -34643,17 +34641,15 @@
           "explanation": "A validated plan selects this ticker's supplied news references and conditional watchpoints. Source quotations are reported claims, not independently verified facts or a price forecast.",
           "evidence": {
             "facts": {
-              "n_highlights": 3,
+              "n_highlights": 2,
               "highlights": [
                 "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-                "若有新的公司披露，再與所選報導核對；不推測未提供的日期或催化事件。"
+                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
               ],
               "summary": "AVGO 相關報導：Yahoo（2026-12-25T16:21:06Z）「Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysBroadcom stock is up 32% in the past month. It bounced off its Nov.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
               "source_refs": [
                 "news:f90bea9e25e25c84cc7cef652c05049a7ca8be3c2120e4e2f294241da69be16d",
-                "news:c4953cdd1eba11fa78a105753940c6f8e9c1fb0d3e23b8086ef4d6879c53dc8a",
-                "news:0509e2d64e269303c865fb664714c43784acbedf886b6b54a300a6b0a72fefcd"
+                "news:c4953cdd1eba11fa78a105753940c6f8e9c1fb0d3e23b8086ef4d6879c53dc8a"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -34668,23 +34664,20 @@
       ],
       "news_commentary_sources": [
         "news:f90bea9e25e25c84cc7cef652c05049a7ca8be3c2120e4e2f294241da69be16d",
-        "news:c4953cdd1eba11fa78a105753940c6f8e9c1fb0d3e23b8086ef4d6879c53dc8a",
-        "news:0509e2d64e269303c865fb664714c43784acbedf886b6b54a300a6b0a72fefcd"
+        "news:c4953cdd1eba11fa78a105753940c6f8e9c1fb0d3e23b8086ef4d6879c53dc8a"
       ],
-      "news_commentary": "AVGO 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?」\nYahoo: 「Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?」\nYahoo: 「2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若有新的公司披露，再與所選報導核對；不推測未提供的日期或催化事件。",
+      "news_commentary": "AVGO 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?」\nYahoo: 「Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "AVGO 相關報導：Yahoo（2026-12-25T16:21:06Z）「Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysBroadcom stock is up 32% in the past month. It bounced off its Nov.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-        "若有新的公司披露，再與所選報導核對；不推測未提供的日期或催化事件。"
+        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
       ],
-      "news_commentary_en": "AVGO source quotations (original language; reported claims, not independently verified):\nYahoo: 「Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?」\nYahoo: 「Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?」\nYahoo: 「2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If new company disclosures arrive, compare them with the selected reports; do not infer an unavailable date or catalyst.",
+      "news_commentary_en": "AVGO source quotations (original language; reported claims, not independently verified):\nYahoo: 「Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?」\nYahoo: 「Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
       "news_commentary_summary_en": "AVGO reported context: Yahoo (2026-12-25T16:21:06Z), “Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?”. Publisher summary: “Key TakeawaysBroadcom stock is up 32% in the past month. It bounced off its Nov.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
-        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
-        "If new company disclosures arrive, compare them with the selected reports; do not infer an unavailable date or catalyst."
+        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred."
       ],
       "news_ai_quality": {
         "status": "accepted"
@@ -35138,7 +35131,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:30:47Z",
+          "computed_at_utc": "2026-12-26T18:55:25Z",
           "volume_ratio": 0.684,
           "oi_ratio": 0.9919
         },
@@ -35376,7 +35369,8 @@
           "url": "https://finnhub.io/api/news?id=f5ac310a8ba7cae03f66ac864cc2d7ccde81fd34dacdce3a236ef165d55ebbad",
           "published_at_utc": "2026-12-25T17:05:18Z",
           "date": "2026-12-25",
-          "title_zh": "Bloom Energy今年漲144%，Jefferies點名SpaceX為關鍵電力催化劑，BE股價能否在2027觸及$250？"
+          "title_zh": "Bloom Energy今年漲144%，Jefferies點名SpaceX為關鍵電力催化劑，BE股價能否在2027觸及$250？",
+          "summary_zh": "傳SpaceX電力訂單讓Bloom Energy成AI題材最熱門押注 燃料電池同業卻下滑 漲勢背後藏著驚人估值、劇烈波動 以及能否兌現2027的關鍵里程碑"
         },
         {
           "title": "So Your Kid Owns SpaceX Stock in a Trump Account. Now What?",
@@ -36612,7 +36606,7 @@
             "2027-02-19",
             "2027-03-19"
           ],
-          "computed_at_utc": "2026-12-26T18:30:11Z",
+          "computed_at_utc": "2026-12-26T18:55:24Z",
           "volume_ratio": 11.8177,
           "oi_ratio": 2.7683
         },
@@ -36658,7 +36652,6 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5OGZPVXVJanBiU2VkUXlwR3dickdHQTBzNmhBOUlQdmJ0bnFpZ25ZcTdGUkdUWmR6dE4tcEFuRXRIM0o5X29rVXg3ckkyQXVEeS0yNHFxM01wZnJ5bnhLWHU1WGxMTTY4aFBDbmQxOVBVS3paX1pVOUpB?oc=5",
           "published_at_utc": "2026-12-26T13:08:21Z",
           "date": "2026-12-26",
-          "title_zh": "尼爾森合夥公司 iShares MSCI 台灣 ETF(EWT) 持倉歷史 - GuruFocus",
           "summary_zh": "Nilsine Partners, LLC 持有 iShares MSCI Taiwan ETF(EWT) 歷史持倉 GuruFocus"
         },
         {
@@ -37971,7 +37964,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:30:43Z",
+          "computed_at_utc": "2026-12-26T18:55:26Z",
           "volume_ratio": 1.0242,
           "oi_ratio": 0.8653
         },
@@ -38113,8 +38106,7 @@
           "url": "https://finnhub.io/api/news?id=26623e0b2505d146d10b201d40400d53196f64e40e956218996dfbaab3879078",
           "published_at_utc": "2026-12-21T13:06:00Z",
           "date": "2026-12-21",
-          "title_zh": "ISRG 投資 AI 與數位手術：能否提振營收？",
-          "summary_zh": "直覺外科投資 AI、視覺化與 Ion 計畫以擴展其機器人手術生態系統。採用情況與監管進展將塑造其營收潛力。"
+          "summary_zh": "Intuitive Surgical 投資AI、視覺化與Ion計畫，擴展機器人手術生態系。採用情況與監管進度將決定其營收潛力。"
         },
         {
           "title": "AI in Robot-Assisted Surgeries - Global Strategic Business Report 2026: Capitalize on 44.6% CAGR and $94.2B Revenue Opportunity by 2032 | Intuitive Surgical, Medtronic, CMR Surgical and Stryker Battle for Share",
@@ -38230,7 +38222,8 @@
           "image_height": 564,
           "url": "https://finnhub.io/api/news?id=b4b0ee821c2abfeb59f5a136da15d97866ba0f3c7dcca6c1bbd484f0e164b933",
           "published_at_utc": "2026-12-14T12:53:53Z",
-          "date": "2026-12-14"
+          "date": "2026-12-14",
+          "summary_zh": "該醫療機構導入Intuitive設備，該公司持續主導蓬勃發展的美國手術機器人市場。"
         }
       ],
       "news_provenance": {
@@ -39122,7 +39115,8 @@
               ],
               "summary": "ISRG 相關報導：Yahoo（2026-12-21T13:06:00Z）「ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?」。 報導摘要：「Intuitive Surgical is investing in AI, visualization and Ion programs to expand its robotic surgery ecosystem. Adoption and regulatory progress will shape its revenue potential.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
               "source_refs": [
-                "news:896393bba87ff733acc0cc43e46bf1c5f49facbec4e85475ccb5b4ec7d03b637"
+                "news:896393bba87ff733acc0cc43e46bf1c5f49facbec4e85475ccb5b4ec7d03b637",
+                "news:f39cc0bd42370bc9db1f13aeb648b1b278c0e4b8951f609f70a7360dfcacc417"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -39136,16 +39130,17 @@
         }
       ],
       "news_commentary_sources": [
-        "news:896393bba87ff733acc0cc43e46bf1c5f49facbec4e85475ccb5b4ec7d03b637"
+        "news:896393bba87ff733acc0cc43e46bf1c5f49facbec4e85475ccb5b4ec7d03b637",
+        "news:f39cc0bd42370bc9db1f13aeb648b1b278c0e4b8951f609f70a7360dfcacc417"
       ],
-      "news_commentary": "ISRG 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+      "news_commentary": "ISRG 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?」\nYahoo: 「Intuitive Surgical (ISRG), Why Is It Drawing Fresh Attention Now?」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "ISRG 相關報導：Yahoo（2026-12-21T13:06:00Z）「ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?」。 報導摘要：「Intuitive Surgical is investing in AI, visualization and Ion programs to expand its robotic surgery ecosystem. Adoption and regulatory progress will shape its revenue potential.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
         "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
       ],
-      "news_commentary_en": "ISRG source quotations (original language; reported claims, not independently verified):\nYahoo: 「ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+      "news_commentary_en": "ISRG source quotations (original language; reported claims, not independently verified):\nYahoo: 「ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?」\nYahoo: 「Intuitive Surgical (ISRG), Why Is It Drawing Fresh Attention Now?」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
       "news_commentary_summary_en": "ISRG reported context: Yahoo (2026-12-21T13:06:00Z), “ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?”. Publisher summary: “Intuitive Surgical is investing in AI, visualization and Ion programs to expand its robotic surgery ecosystem. Adoption and regulatory progress will shape its revenue potential.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
@@ -39646,7 +39641,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:31:14Z",
+          "computed_at_utc": "2026-12-26T18:55:26Z",
           "volume_ratio": 0.5642,
           "oi_ratio": 1.01
         },
@@ -40815,7 +40810,7 @@
               "source_refs": [
                 "news:235467124c1c2cf35c2de2f9fce253e271bc42ac744e2e3123b536c0e69fa291",
                 "news:4d0f013962e74fd49903c9148481d075634264139f3c3abcfbde7f9d40688773",
-                "news:3598bd02894d238faaac2607758e921bae529e7691d5fe27dad5547b3424f01c"
+                "news:b33e76a35095c393da6ee6069f2e773bb9295c298fe61c762e18b91db18f0448"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -40831,9 +40826,9 @@
       "news_commentary_sources": [
         "news:235467124c1c2cf35c2de2f9fce253e271bc42ac744e2e3123b536c0e69fa291",
         "news:4d0f013962e74fd49903c9148481d075634264139f3c3abcfbde7f9d40688773",
-        "news:3598bd02894d238faaac2607758e921bae529e7691d5fe27dad5547b3424f01c"
+        "news:b33e76a35095c393da6ee6069f2e773bb9295c298fe61c762e18b91db18f0448"
       ],
-      "news_commentary": "MRVL 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock」\nYahoo: 「Marvell Technology Stock Has Soared 80% in 2026. This Is Where the Stock Will Be at the End of 2027.」\nYahoo: 「Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。",
+      "news_commentary": "MRVL 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock」\nYahoo: 「Marvell Technology Stock Has Soared 80% in 2026. This Is Where the Stock Will Be at the End of 2027.」\nYahoo: 「Marvell Sinks 9% as Congress Sends Trump the “Strongest Package of Export Controls”」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "MRVL 相關報導：Yahoo（2026-12-22T18:03:30Z）「Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock」。 報導摘要：「One export-control vote hit a semiconductor fund far harder than the broad market, and your other funds may be quietly repeating the same bet. Here is how to spot hidden chip overlap before the next policy headline lands.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
       "news_commentary_highlights": [
@@ -40841,7 +40836,7 @@
         "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
         "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
       ],
-      "news_commentary_en": "MRVL source quotations (original language; reported claims, not independently verified):\nYahoo: 「Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock」\nYahoo: 「Marvell Technology Stock Has Soared 80% in 2026. This Is Where the Stock Will Be at the End of 2027.」\nYahoo: 「Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation.",
+      "news_commentary_en": "MRVL source quotations (original language; reported claims, not independently verified):\nYahoo: 「Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock」\nYahoo: 「Marvell Technology Stock Has Soared 80% in 2026. This Is Where the Stock Will Be at the End of 2027.」\nYahoo: 「Marvell Sinks 9% as Congress Sends Trump the “Strongest Package of Export Controls”」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation.",
       "news_commentary_summary_en": "MRVL reported context: Yahoo (2026-12-22T18:03:30Z), “Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock”. Publisher summary: “One export-control vote hit a semiconductor fund far harder than the broad market, and your other funds may be quietly repeating the same bet. Here is how to spot hidden chip overlap before the next policy headline lands.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
@@ -41345,7 +41340,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:31:17Z",
+          "computed_at_utc": "2026-12-26T18:55:26Z",
           "volume_ratio": 0.1892,
           "oi_ratio": 0.3086
         },
@@ -42563,15 +42558,17 @@
           "explanation": "A validated plan selects this ticker's supplied news references and conditional watchpoints. Source quotations are reported claims, not independently verified facts or a price forecast.",
           "evidence": {
             "facts": {
-              "n_highlights": 2,
+              "n_highlights": 3,
               "highlights": [
                 "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
+                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+                "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
               ],
               "summary": "OKLO 相關報導：Yahoo（2026-12-23T22:32:01Z）「Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.」。 報導摘要：「The next-gen nuclear reactor maker still has a lot to prove.」。 此為來源說法，尚未獨立核實。 這是監管進程風險，報導本身不等於裁決；後續應核對主管機關決定及公司應對，再評估業務影響。",
               "source_refs": [
                 "news:42e640762b85d1650b083bd25bf658cb2db538bdb67d4c38161c731bc4923e20",
-                "news:303b1a22e281e6bbdcfdab95adbcc3fe1911287ce542b0d9248d9f90f29d31d3"
+                "news:72c630b4f5c311d95dc3d169e199110b3ebaf30ba56029c855234b52f045d90c",
+                "news:716fbdfe24885453565b4963aa216a73834212cacef27d0bf3c103e24b1f5399"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -42586,20 +42583,23 @@
       ],
       "news_commentary_sources": [
         "news:42e640762b85d1650b083bd25bf658cb2db538bdb67d4c38161c731bc4923e20",
-        "news:303b1a22e281e6bbdcfdab95adbcc3fe1911287ce542b0d9248d9f90f29d31d3"
+        "news:72c630b4f5c311d95dc3d169e199110b3ebaf30ba56029c855234b52f045d90c",
+        "news:716fbdfe24885453565b4963aa216a73834212cacef27d0bf3c103e24b1f5399"
       ],
-      "news_commentary": "OKLO 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.」\nYahoo: 「OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags ‘Bull Trap’ Concerns」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+      "news_commentary": "OKLO 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.」\nYahoo: 「Oklo Is Up 8% Today, Extending a Rebound Sparked by Its Lightbridge Fuel Deal, but Still Down 67% This Year. What Will It Take to Get OKLO Stock Back to $30?」\nYahoo: 「Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "OKLO 相關報導：Yahoo（2026-12-23T22:32:01Z）「Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.」。 報導摘要：「The next-gen nuclear reactor maker still has a lot to prove.」。 此為來源說法，尚未獨立核實。 這是監管進程風險，報導本身不等於裁決；後續應核對主管機關決定及公司應對，再評估業務影響。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
+        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+        "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
       ],
-      "news_commentary_en": "OKLO source quotations (original language; reported claims, not independently verified):\nYahoo: 「Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.」\nYahoo: 「OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags ‘Bull Trap’ Concerns」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+      "news_commentary_en": "OKLO source quotations (original language; reported claims, not independently verified):\nYahoo: 「Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.」\nYahoo: 「Oklo Is Up 8% Today, Extending a Rebound Sparked by Its Lightbridge Fuel Deal, but Still Down 67% This Year. What Will It Take to Get OKLO Stock Back to $30?」\nYahoo: 「Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation.",
       "news_commentary_summary_en": "OKLO reported context: Yahoo (2026-12-23T22:32:01Z), “Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.”. Publisher summary: “The next-gen nuclear reactor maker still has a lot to prove.”. This publisher account is not independently verified. This concerns regulatory process risk, not a final ruling; check the regulator's decision and the company's response before assessing business effects.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
-        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred."
+        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+        "If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation."
       ],
       "news_ai_quality": {
         "status": "accepted"
@@ -43039,7 +43039,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:31:16Z",
+          "computed_at_utc": "2026-12-26T18:55:27Z",
           "volume_ratio": 0.6819,
           "oi_ratio": 0.8155
         },
@@ -43127,7 +43127,8 @@
           "url": "https://finnhub.io/api/news?id=3189ec54fb3b2ce4b1b8cbda45b7ddfd7a57e625629e0a22cd5111ff2390a4dd",
           "published_at_utc": "2026-12-26T08:20:02Z",
           "date": "2026-12-26",
-          "summary_zh": "市場與美光管理層對前景看法分歧。"
+          "summary_zh": "市場與美光管理層對前景看法分歧。",
+          "title_zh": "美光財報後股價下跌 解析為何可能成買進良機"
         },
         {
           "title": "Chips Are “Forecast to Have Somewhere Around 80% Growth” Next Year, Says CIO. Micron Can’t Be the One That Misses",
@@ -43252,7 +43253,8 @@
           "url": "https://finnhub.io/api/news?id=08d110f74b74be5470f6935250c4b73291a2b3d0a6836ce26e83ccda324e839c",
           "published_at_utc": "2026-12-25T10:29:02Z",
           "date": "2026-12-25",
-          "summary_zh": "兩家負責檢測 AI 晶片缺陷的公司，隨著晶片大廠在 2027 擴大支出，可能成為最大贏家之一。"
+          "summary_zh": "兩家負責檢測 AI 晶片缺陷的公司，隨著晶片大廠在 2027 擴大支出，可能成為最大贏家之一。",
+          "title_zh": "輝達與美光缺這些 2 成長股無法產 AI 晶片 解析為何 2027 可能暴漲"
         },
         {
           "title": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
@@ -43314,7 +43316,8 @@
           "url": "https://finnhub.io/api/news?id=4139258fc25d307b44a17497dd359e466fd1db2eb145fcd16cc0823a6c830837",
           "published_at_utc": "2026-12-25T05:37:01Z",
           "date": "2026-12-25",
-          "title_zh": "較長合約讓美光股票變成買進嗎？"
+          "title_zh": "較長合約讓美光股票變成買進嗎？",
+          "summary_zh": "記憶體晶片大廠的長期供貨協議，提供的保護可能不如投資人想像中多。"
         }
       ],
       "news_provenance": {
@@ -44568,7 +44571,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:30:36Z",
+          "computed_at_utc": "2026-12-26T18:55:26Z",
           "volume_ratio": 0.8572,
           "oi_ratio": 1.1145
         },
@@ -45995,7 +45998,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:31:49Z",
+          "computed_at_utc": "2026-12-26T18:55:28Z",
           "volume_ratio": 0.5834,
           "oi_ratio": 0.95
         },
@@ -46105,7 +46108,8 @@
           "url": "https://finnhub.io/api/news?id=7e35434ad17cd2ee3aec3c8683b4aeb4625bb8674bf447211510483e0c916bb4",
           "published_at_utc": "2026-12-25T01:35:02Z",
           "date": "2026-12-25",
-          "title_zh": "Sandisk 股價到 2027 底會在哪裡？"
+          "title_zh": "Sandisk 股價到 2027 底會在哪裡？",
+          "summary_zh": "今年迄今已距高點下跌 70%。"
         },
         {
           "title": "Is It Too Early To Buy Sandisk Stock?",
@@ -47153,11 +47157,10 @@
           "explanation": "A validated plan selects this ticker's supplied news references and conditional watchpoints. Source quotations are reported claims, not independently verified facts or a price forecast.",
           "evidence": {
             "facts": {
-              "n_highlights": 3,
+              "n_highlights": 2,
               "highlights": [
                 "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-                "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
+                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
               ],
               "summary": "SNDK 相關報導：Yahoo（2026-12-24T12:40:11Z）「SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect」。 報導摘要：「SanDisk stock has nearly tripled this year, yet a single week of NAND pricing worries knocked it back. A hidden layer of multiyear customer agreements may decide whether the next leg higher is realistic or wishful.」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
               "source_refs": [
@@ -47181,20 +47184,18 @@
         "news:d8198833eb536097caf8448acf881492c0660b0cfe8a915478a4c7a703e96a66",
         "news:76e59d0ae7bb3af1b01316d7b2243729d78c3cb7c733de9556601e47b129a2cb"
       ],
-      "news_commentary": "SNDK 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect」\nYahoo: 「Sandisk Is Up 194% in 2026, but 70% Below Its June High. Take Profits, or Buy More?」\nYahoo: 「SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。",
+      "news_commentary": "SNDK 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect」\nYahoo: 「Sandisk Is Up 194% in 2026, but 70% Below Its June High. Take Profits, or Buy More?」\nYahoo: 「SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "SNDK 相關報導：Yahoo（2026-12-24T12:40:11Z）「SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect」。 報導摘要：「SanDisk stock has nearly tripled this year, yet a single week of NAND pricing worries knocked it back. A hidden layer of multiyear customer agreements may decide whether the next leg higher is realistic or wishful.」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
-        "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
+        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
       ],
-      "news_commentary_en": "SNDK source quotations (original language; reported claims, not independently verified):\nYahoo: 「SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect」\nYahoo: 「Sandisk Is Up 194% in 2026, but 70% Below Its June High. Take Profits, or Buy More?」\nYahoo: 「SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation.",
+      "news_commentary_en": "SNDK source quotations (original language; reported claims, not independently verified):\nYahoo: 「SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect」\nYahoo: 「Sandisk Is Up 194% in 2026, but 70% Below Its June High. Take Profits, or Buy More?」\nYahoo: 「SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
       "news_commentary_summary_en": "SNDK reported context: Yahoo (2026-12-24T12:40:11Z), “SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect”. Publisher summary: “SanDisk stock has nearly tripled this year, yet a single week of NAND pricing worries knocked it back. A hidden layer of multiyear customer agreements may decide whether the next leg higher is realistic or wishful.”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
-        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
-        "If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation."
+        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred."
       ],
       "news_ai_quality": {
         "status": "accepted"
@@ -47536,7 +47537,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:31:27Z",
+          "computed_at_utc": "2026-12-26T18:55:27Z",
           "volume_ratio": 1.2573,
           "oi_ratio": 1.0911
         },
@@ -47641,7 +47642,8 @@
           "url": "https://finnhub.io/api/news?id=c5dcdb46fb372acbefc14390ba1768fd44d6fae10b2d7209809cba8f23dcc330",
           "published_at_utc": "2026-12-24T16:50:12Z",
           "date": "2026-12-24",
-          "title_zh": "能否靠 Nasdaq-100 基金 QQQ 獨自退休？"
+          "title_zh": "能否靠 Nasdaq-100 基金 QQQ 獨自退休？",
+          "summary_zh": "你可能已屆六十大壽，大部分積蓄投入納斯達克-100基金QQQ。該基金持有納斯達克上市最大型企業。薪水停止後，問題在於它能否負擔你的開銷，以及單一基金是否應承擔你全部退休生活。"
         },
         {
           "title": "QQQ: Time To Bet On The AI Turnaround In 2027 (Rating Upgrade)",
@@ -47661,7 +47663,8 @@
           "url": "https://finnhub.io/api/news?id=2bfcc246aac49f4d1828a0853c743c5f2e85eea8a1621cd7e3210c06f908b8fb",
           "published_at_utc": "2026-12-24T08:34:28Z",
           "date": "2026-12-24",
-          "title_zh": "QQQ：2027 是押注 AI 反轉時機（評等調升）"
+          "title_zh": "QQQ：2027 是押注 AI 反轉時機（評等調升）",
+          "summary_zh": "Invesco QQQ Trust的61.7%科技權重與44.2%前十大持股集中度，提供聚焦超大規模雲端與AI基礎建設的曝光。"
         },
         {
           "title": "Prediction: The Invesco QQQ Trust Will Be the Top-Performing Index ETF in 2027",
@@ -47804,7 +47807,8 @@
           "url": "https://finnhub.io/api/news?id=3260b1f15326d785dcf1ec3ea24db33b1847304b050aa4e137a1bb93d430dff0",
           "published_at_utc": "2026-12-17T15:18:49Z",
           "date": "2026-12-17",
-          "title_zh": "CoreWeave 於六月在 $118 加入 QQQ。該基金必須在週五左右於 $47 賣出。"
+          "title_zh": "CoreWeave 於 $118 加入QQQ 基金須於週五在 $47 左右賣出",
+          "summary_zh": "今日焦點：Google 的 1.2 兆美元 表外負債令人擔憂？"
         }
       ],
       "news_provenance": {
@@ -48928,7 +48932,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:32:06Z",
+          "computed_at_utc": "2026-12-26T18:55:28Z",
           "volume_ratio": 0.8622,
           "oi_ratio": 1.0104
         },
@@ -49120,8 +49124,8 @@
           "url": "https://finnhub.io/api/news?id=b959952666a167c3af909334bed9ef5b2ef4e3165d97bde60ab70ce8ad01e04a",
           "published_at_utc": "2026-12-23T23:34:01Z",
           "date": "2026-12-23",
-          "summary_zh": "其記憶體嵌入多款AI晶片 但客戶已簽約包下至 2029 幾乎所有產能",
-          "title_zh": "SK Hynix稱AI記憶體未來3年供不應求 美投資人如何買進"
+          "title_zh": "SK Hynix稱AI記憶體未來3年供不應求 美投資人如何買進",
+          "summary_zh": "其記憶體嵌入多款AI晶片 但客戶已簽約包下至 2029 幾乎所有產能"
         },
         {
           "title": "SK hynix Sinks 6% on 331-0 China Chip Bill: “China Can’t Buy the Best Chips”",
@@ -49184,8 +49188,8 @@
           "url": "https://finnhub.io/api/news?id=40b6e37878efb5b01a078a0540a89a019138ffd1e6556541a0c75a2cde9aba56",
           "published_at_utc": "2026-12-22T09:58:01Z",
           "date": "2026-12-22",
-          "summary_zh": "即使經歷大幅拋售，投資人仍願支付高額溢價持有這家記憶體大廠的美股股票。",
-          "title_zh": "SK Hynix股價仍低於$149美元發價 筆者最新看法"
+          "title_zh": "SK Hynix股價仍低於$149美元發價 筆者最新看法",
+          "summary_zh": "即使經歷大幅拋售，投資人仍願支付高額溢價持有這家記憶體大廠的美股股票。"
         },
         {
           "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
@@ -50533,7 +50537,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:32:05Z",
+          "computed_at_utc": "2026-12-26T18:55:29Z",
           "volume_ratio": 0.9684,
           "oi_ratio": 0.9688
         },
@@ -51695,15 +51699,17 @@
           "explanation": "A validated plan selects this ticker's supplied news references and conditional watchpoints. Source quotations are reported claims, not independently verified facts or a price forecast.",
           "evidence": {
             "facts": {
-              "n_highlights": 2,
+              "n_highlights": 3,
               "highlights": [
                 "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
+                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+                "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
               ],
               "summary": "NET 相關報導：Yahoo（2026-12-22T14:37:27Z）「Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?」。 報導摘要：「Cloudflare just notched its best run in years, powered by an $8.6 billion AI deal and a warning from Microsoft's CEO. The bigger risk may not be the stock at all, but how much of your portfolio it quietly became.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
               "source_refs": [
                 "news:ce51cbead56478821d43d85eb40d58bc182f0046a621e210d681cb2c8e7d30c3",
-                "news:42c7955834fbcda159ed8bd2934fef4991acb435ed379d9e206eec7ed92cce95"
+                "news:42c7955834fbcda159ed8bd2934fef4991acb435ed379d9e206eec7ed92cce95",
+                "news:28c87b7b0015328908fa13ce3ed0247e3fc5a56be1f5d3a0ef3633ad140a4514"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -51718,20 +51724,23 @@
       ],
       "news_commentary_sources": [
         "news:ce51cbead56478821d43d85eb40d58bc182f0046a621e210d681cb2c8e7d30c3",
-        "news:42c7955834fbcda159ed8bd2934fef4991acb435ed379d9e206eec7ed92cce95"
+        "news:42c7955834fbcda159ed8bd2934fef4991acb435ed379d9e206eec7ed92cce95",
+        "news:28c87b7b0015328908fa13ce3ed0247e3fc5a56be1f5d3a0ef3633ad140a4514"
       ],
-      "news_commentary": "NET 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?」\nYahoo: 「Cloudflare Soars 21% in a Week on $8.6 Billion AI Deal as Its CEO Warns of “Y2K Every Single Day”」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+      "news_commentary": "NET 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?」\nYahoo: 「Cloudflare Soars 21% in a Week on $8.6 Billion AI Deal as Its CEO Warns of “Y2K Every Single Day”」\nYahoo: 「Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "NET 相關報導：Yahoo（2026-12-22T14:37:27Z）「Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?」。 報導摘要：「Cloudflare just notched its best run in years, powered by an $8.6 billion AI deal and a warning from Microsoft's CEO. The bigger risk may not be the stock at all, but how much of your portfolio it quietly became.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
+        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+        "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
       ],
-      "news_commentary_en": "NET source quotations (original language; reported claims, not independently verified):\nYahoo: 「Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?」\nYahoo: 「Cloudflare Soars 21% in a Week on $8.6 Billion AI Deal as Its CEO Warns of “Y2K Every Single Day”」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+      "news_commentary_en": "NET source quotations (original language; reported claims, not independently verified):\nYahoo: 「Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?」\nYahoo: 「Cloudflare Soars 21% in a Week on $8.6 Billion AI Deal as Its CEO Warns of “Y2K Every Single Day”」\nYahoo: 「Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation.",
       "news_commentary_summary_en": "NET reported context: Yahoo (2026-12-22T14:37:27Z), “Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?”. Publisher summary: “Cloudflare just notched its best run in years, powered by an $8.6 billion AI deal and a warning from Microsoft's CEO. The bigger risk may not be the stock at all, but how much of your portfolio it quietly became.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
-        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred."
+        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+        "If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation."
       ],
       "news_ai_quality": {
         "status": "accepted"
@@ -52256,7 +52265,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:32:08Z",
+          "computed_at_utc": "2026-12-26T18:55:29Z",
           "volume_ratio": 0.1693,
           "oi_ratio": 0.7899
         },
@@ -53389,8 +53398,7 @@
               ],
               "summary": "QCOM 相關報導：Yahoo（2026-12-18T11:07:43Z）「Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued」。 報導摘要：「Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
               "source_refs": [
-                "news:1a733856a320af3d63562663fa0a9f8a547973e621e9dc2c85783439c154f7fb",
-                "news:d428216e1cec3e9ea8c21244543cbc07a882b5c22970f013fe7983e1216af6a7"
+                "news:1a733856a320af3d63562663fa0a9f8a547973e621e9dc2c85783439c154f7fb"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -53404,17 +53412,16 @@
         }
       ],
       "news_commentary_sources": [
-        "news:1a733856a320af3d63562663fa0a9f8a547973e621e9dc2c85783439c154f7fb",
-        "news:d428216e1cec3e9ea8c21244543cbc07a882b5c22970f013fe7983e1216af6a7"
+        "news:1a733856a320af3d63562663fa0a9f8a547973e621e9dc2c85783439c154f7fb"
       ],
-      "news_commentary": "QCOM 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued」\nYahoo: 「Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+      "news_commentary": "QCOM 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "QCOM 相關報導：Yahoo（2026-12-18T11:07:43Z）「Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued」。 報導摘要：「Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
         "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
       ],
-      "news_commentary_en": "QCOM source quotations (original language; reported claims, not independently verified):\nYahoo: 「Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued」\nYahoo: 「Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+      "news_commentary_en": "QCOM source quotations (original language; reported claims, not independently verified):\nYahoo: 「Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
       "news_commentary_summary_en": "QCOM reported context: Yahoo (2026-12-18T11:07:43Z), “Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued”. Publisher summary: “Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
@@ -53871,7 +53878,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:32:39Z",
+          "computed_at_utc": "2026-12-26T18:55:30Z",
           "volume_ratio": 0.8087,
           "oi_ratio": 0.6408
         },
@@ -55442,7 +55449,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:32:40Z",
+          "computed_at_utc": "2026-12-26T18:55:30Z",
           "volume_ratio": 0.464,
           "oi_ratio": 0.4598
         },
@@ -55573,8 +55580,8 @@
           "url": "https://finnhub.io/api/news?id=0d0a60b0747e0925188d51b67329a8c5ee14ee196e89484ae49fad24263c0bb7",
           "published_at_utc": "2026-12-22T14:07:34Z",
           "date": "2026-12-22",
-          "summary_zh": "重點摘要：Cantor Fitzgerald將IREN目標價下調至$24，從$47調降，於Dec. 21，維持Overweight評等。",
-          "title_zh": "IREN真能漲86%？Cantor Fitzgerald判斷大錯特錯？"
+          "title_zh": "IREN真能漲86%？Cantor Fitzgerald判斷大錯特錯？",
+          "summary_zh": "重點摘要：Cantor Fitzgerald將IREN目標價下調至$24，從$47調降，於Dec. 21，維持Overweight評等。"
         },
         {
           "title": "‘Big Short’ Investor Steve Eisman Warns CoreWeave May Go Bankrupt. Is IREN the Safer AI Cloud Stock?",
@@ -55722,8 +55729,8 @@
           "url": "https://finnhub.io/api/news?id=ba64edfc0d51c79dc244fbd3d6c0ceb0b0c64e8de5784eb946d5c5a283a6f1ab",
           "published_at_utc": "2026-12-18T12:47:51Z",
           "date": "2026-12-18",
-          "summary_zh": "IREN AI 雲端營收近乎翻三倍，股價今年卻蒸發大半。龐大債務負擔與數十億美元未撥資資本支出夾擊，能否讓這前加密貨幣礦商絕地翻身，取決於一個關鍵問題。",
-          "title_zh": "IREN目標2027年達1.2 GW AI數據中心產能 多頭論點"
+          "title_zh": "IREN目標2027年達1.2 GW AI數據中心產能 多頭論點",
+          "summary_zh": "IREN AI 雲端營收近乎翻三倍，股價今年卻蒸發大半。龐大債務負擔與數十億美元未撥資資本支出夾擊，能否讓這前加密貨幣礦商絕地翻身，取決於一個關鍵問題。"
         }
       ],
       "news_provenance": {
@@ -57012,7 +57019,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:32:31Z",
+          "computed_at_utc": "2026-12-26T18:55:31Z",
           "volume_ratio": 0.7313,
           "oi_ratio": 1.6876
         },
@@ -58286,7 +58293,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:32:50Z",
+          "computed_at_utc": "2026-12-26T18:55:31Z",
           "volume_ratio": 0.4743,
           "oi_ratio": 1.1155
         },
@@ -58456,8 +58463,8 @@
           "url": "https://finnhub.io/api/news?id=5077af943da7cf948abe05cf35deafef1457351df818d6b356a6d86b543f0c6a",
           "published_at_utc": "2026-12-24T18:20:02Z",
           "date": "2026-12-24",
-          "summary_zh": "史丹利·德魯肯米勒再度買入 Palantir 股票，深觀其成長加速與估值軌跡可見端倪",
-          "title_zh": "Stanley Druckenmiller在AI革命早期拋售Palantir 近期反手買回"
+          "title_zh": "Stanley Druckenmiller在AI革命早期拋售Palantir 近期反手買回",
+          "summary_zh": "史丹利·德魯肯米勒再度買入 Palantir 股票，深觀其成長加速與估值軌跡可見端倪"
         },
         {
           "title": "Insider Selling on Palantir Spooks the Crowd; It Hasn’t Slowed My Buying",
@@ -59474,15 +59481,17 @@
           "explanation": "A validated plan selects this ticker's supplied news references and conditional watchpoints. Source quotations are reported claims, not independently verified facts or a price forecast.",
           "evidence": {
             "facts": {
-              "n_highlights": 2,
+              "n_highlights": 3,
               "highlights": [
                 "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
+                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+                "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
               ],
               "summary": "PLTR 相關報導：Yahoo（2026-12-24T19:45:15Z）「Palantir Stock Hinges On Contracts, Not Sales Growth」。 報導摘要：「The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commercial revenue grew 148% from a year earlier and passed its U.S. government revenue for the first time. Yet the value of new U.S. commercial contracts signed in that quarter grew only 11%. We think what could push the stock meaningfully higher from here is Palantir turning its new AI deals into longer,」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
               "source_refs": [
                 "news:c92123412c51df4625d84093b811bf56d2dc62843e0303f469eef3b6b35047f4",
-                "news:8c82dfd58ce51f8af596b270bb42e8b722f70049eb5dab3d9c06ee5ceee9cd76"
+                "news:8c82dfd58ce51f8af596b270bb42e8b722f70049eb5dab3d9c06ee5ceee9cd76",
+                "news:ebae3927ec52d9dfd5dbe8ab1dbc0a7c4d9efcfa5fc413f7e688ccd9b5bc1b34"
               ]
             },
             "method": "typed_news_plan_v1",
@@ -59497,20 +59506,23 @@
       ],
       "news_commentary_sources": [
         "news:c92123412c51df4625d84093b811bf56d2dc62843e0303f469eef3b6b35047f4",
-        "news:8c82dfd58ce51f8af596b270bb42e8b722f70049eb5dab3d9c06ee5ceee9cd76"
+        "news:8c82dfd58ce51f8af596b270bb42e8b722f70049eb5dab3d9c06ee5ceee9cd76",
+        "news:ebae3927ec52d9dfd5dbe8ab1dbc0a7c4d9efcfa5fc413f7e688ccd9b5bc1b34"
       ],
-      "news_commentary": "PLTR 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Palantir Stock Hinges On Contracts, Not Sales Growth」\nYahoo: 「Palantir’s Alex Karp “Refounded His Company,” Lifting Growth to Nearly 100%. Can It Justify the Premium?」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+      "news_commentary": "PLTR 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「Palantir Stock Hinges On Contracts, Not Sales Growth」\nYahoo: 「Palantir’s Alex Karp “Refounded His Company,” Lifting Growth to Nearly 100%. Can It Justify the Premium?」\nYahoo: 「Palantir Soars 16% in a Week as JPMorgan Picks It for 2027. Michael Burry Calls Its Valuation “Laughable.” Who’s Right?」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "PLTR 相關報導：Yahoo（2026-12-24T19:45:15Z）「Palantir Stock Hinges On Contracts, Not Sales Growth」。 報導摘要：「The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commercial revenue grew 148% from a year earlier and passed its U.S. government revenue for the first time. Yet the value of new U.S. commercial contracts signed in that quarter grew only 11%. We think what could push the stock meaningfully higher from here is Palantir turning its new AI deals into longer,」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
+        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+        "若出現相反證據，應重新檢視解讀；重複轉載不等於獨立證實。"
       ],
-      "news_commentary_en": "PLTR source quotations (original language; reported claims, not independently verified):\nYahoo: 「Palantir Stock Hinges On Contracts, Not Sales Growth」\nYahoo: 「Palantir’s Alex Karp “Refounded His Company,” Lifting Growth to Nearly 100%. Can It Justify the Premium?」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+      "news_commentary_en": "PLTR source quotations (original language; reported claims, not independently verified):\nYahoo: 「Palantir Stock Hinges On Contracts, Not Sales Growth」\nYahoo: 「Palantir’s Alex Karp “Refounded His Company,” Lifting Growth to Nearly 100%. Can It Justify the Premium?」\nYahoo: 「Palantir Soars 16% in a Week as JPMorgan Picks It for 2027. Michael Burry Calls Its Valuation “Laughable.” Who’s Right?」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation.",
       "news_commentary_summary_en": "PLTR reported context: Yahoo (2026-12-24T19:45:15Z), “Palantir Stock Hinges On Contracts, Not Sales Growth”. Publisher summary: “The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commercial revenue grew 148% from a year earlier and passed its U.S. government revenue for the first time. Yet the value of new U.S. commercial contracts signed in that quarter grew only 11%. We think what could push the stock meaningfully higher from here is Palantir turning its new AI deals into longer,”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
-        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred."
+        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+        "If contrary evidence emerges, reassess the interpretation; repeated headlines are not independent confirmation."
       ],
       "news_ai_quality": {
         "status": "accepted"
@@ -59915,7 +59927,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:32:51Z",
+          "computed_at_utc": "2026-12-26T18:55:32Z",
           "volume_ratio": 0.2866,
           "oi_ratio": 0.6746
         },
@@ -59961,8 +59973,8 @@
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwTGpYcml3bFRBNTBjWk9nNnRxQkxNbWtCc0s1VUNZcHQzVTJZRXN6WVA1UkhJZlVLODlua05LWmozZjJldGlHRF9PRzdHT00?oc=5",
           "published_at_utc": "2026-12-23T21:15:33Z",
           "date": "2026-12-23",
-          "title_zh": "XOM 股價報價與預測 - CNN",
-          "summary_zh": "XOM 股價報價與預測 CNN"
+          "title_zh": "XOM 股價行情與預測 - CNN",
+          "summary_zh": "XOM股價即時報價與預測 CNN"
         },
         {
           "title": "XOM News | EXXONMOBIL HOLDINGS CORP (NYSE:XOM) - ChartMill",
@@ -60166,7 +60178,8 @@
           "url": "https://finnhub.io/api/news?id=22b07ccc038d49539f009f3f54f7471a7494a0f1956a168ea1ab3d5918a73618",
           "published_at_utc": "2026-12-13T02:47:00Z",
           "date": "2026-12-13",
-          "title_zh": "油價重挫 Exxon Mobil 下跌 5% 一位 68 歲投資人於道瓊指數以 Salesforce 取代其地位當天買入 2,000 股 虧損 $17,000 但仍獲利 $225,000"
+          "title_zh": "油價重挫 Exxon Mobil 下跌 5% 一位 68 歲投資人於道瓊指數以 Salesforce 取代其地位當天買入 2,000 股 虧損 $17,000 但仍獲利 $225,000",
+          "summary_zh": "道瓊指數於 2020 以 Salesforce 取代 Exxon Mobil，前者已在指數中待了 92 年。一名退休族當天買進 2,000 股，週五因油價暴跌虧損約 $17,000，但仍獲利約 $225,000。Salesforce 下跌 40%。"
         },
         {
           "title": "Exxon and Chevron Stock Just Had Their Worst Day Since the Tariff Crash",
@@ -60187,7 +60200,8 @@
           "url": "https://finnhub.io/api/news?id=88de514e6ef169005cb1484d7534f653765bb5705ae63479892d6e6af95571c6",
           "published_at_utc": "2026-12-12T15:27:28Z",
           "date": "2026-12-12",
-          "title_zh": "Exxon 與 Chevron 股價創關稅衝擊以來最慘單日表現"
+          "title_zh": "Exxon 與 Chevron 股價創關稅衝擊以來最慘單日表現",
+          "summary_zh": "原油單日失去戰爭溢價，兩大美油巨頭慘遭重擊。殖利率投資人現在必須判斷股息是否安全、或是建立在逐漸消失的油價之上，以及哪檔股票提供較佳價值。"
         }
       ],
       "news_provenance": {
@@ -61546,7 +61560,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:33:05Z",
+          "computed_at_utc": "2026-12-26T18:55:33Z",
           "volume_ratio": 0.4993,
           "oi_ratio": 0.7273
         },
@@ -61822,8 +61836,8 @@
           "url": "https://finnhub.io/api/news?id=4302e706c9d5a438ee6030f3cda82f9eb4e34a69d5c36292fc08712b917b7c3f",
           "published_at_utc": "2026-12-17T17:50:02Z",
           "date": "2026-12-17",
-          "title_zh": "雪佛龍對決恩布里奇：哪家能源巨頭的營收趨勢更佳？",
-          "summary_zh": "雪佛龍的營收在大多數季度同比上漲，而恩布里奇在七個季度中有四個上漲，這項比較值得在下一份報告前權衡。"
+          "title_zh": "雪佛龍對決恩布里奇：哪家能源巨頭營收趨勢較佳？",
+          "summary_zh": "雪佛龍大多數季度營收年增，恩布里奇則是七季中有四季年增，財報前值得參考這項比較。"
         }
       ],
       "news_provenance": {
@@ -63204,7 +63218,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:32:57Z",
+          "computed_at_utc": "2026-12-26T18:55:34Z",
           "volume_ratio": 0.5116,
           "oi_ratio": 0.931
         },
@@ -63330,7 +63344,8 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZHVFS2kxbnZneDM0NmdtUjlaVDJEZzQ0bWlvV3pfUXV3WEgtMDAtZXZ0OEEzMDc4OEsybGNrekFNSGVGNUxfcU9LSW5NdzdtS3V1ZGFEcXZHS0ZzUVpzeGQtNS1KOWZBZ09YV3pkMDZCS0FTaVJNaGRIQVlVbkdwSUZFdE10djA0?oc=5",
           "published_at_utc": "2026-12-25T00:00:34Z",
           "date": "2026-12-25",
-          "title_zh": "NextEra Energy (NEE) 漲 0.5%，GF 分數 84/100 - GuruFocus"
+          "title_zh": "NextEra Energy (NEE) 漲 0.5%，GF 分數 84/100 - GuruFocus",
+          "summary_zh": "NextEra Energy (NEE) 漲幅 0.5%，GF 分數 84/100 GuruFocus"
         },
         {
           "title": "NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal",
@@ -63348,7 +63363,8 @@
           "url": "https://finnhub.io/api/news?id=7e87b206f6013aeb7110ccbe51d8ee6b3b488322f6acf15d40584d7c62ff7914",
           "published_at_utc": "2026-12-24T20:17:37Z",
           "date": "2026-12-24",
-          "title_zh": "NextEra Energy (NEE) 10.4 億美元交易後 將保留30% XPLR Infrastructure"
+          "title_zh": "NextEra Energy (NEE) 10.4 億美元交易後 將保留30% XPLR Infrastructure",
+          "summary_zh": "NextEra Energy (NYSE:NEE)同意在10.4 億美元私有化交易後，保留XPLR Infrastructure 30%股權。Ares Management旗下基金將主導收購剩餘XPLR Infrastructure股份。此交易重塑XPLR Infrastructure在NextEra Energy更廣泛基礎建設投資組合中的所有權與合作夥伴角色。決定在Ares主導的10.4 億美元私有化後保留30% XPLR Infrastructure股權..."
         },
         {
           "title": "Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin",
@@ -64303,14 +64319,16 @@
           "explanation": "A validated plan selects this ticker's supplied news references and conditional watchpoints. Source quotations are reported claims, not independently verified facts or a price forecast.",
           "evidence": {
             "facts": {
-              "n_highlights": 2,
+              "n_highlights": 3,
               "highlights": [
                 "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
+                "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+                "若有新的公司披露，再與所選報導核對；不推測未提供的日期或催化事件。"
               ],
               "summary": "NEE 相關報導：Yahoo（2026-12-24T20:17:37Z）「NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal」。 報導摘要：「NextEra Energy (NYSE:NEE) agreed to retain a 30% equity interest in XPLR Infrastructure after a US$1.04b take-private deal. An Ares Management fund will lead the acquisition of the remaining XPLR Infrastructure stake under the transaction terms. The deal reshapes ownership and partnership roles for XPLR Infrastructure within NextEra Energy's wider infrastructure investment portfolio. The decision to keep a 30% XPLR Infrastructure stake following the Ares led US$1.04b take private warrants...」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
               "source_refs": [
                 "news:a71507daf03b113ecf309168b2e63bc3d6dfb26c54e5c46f5f28880a7a6e5e85",
+                "news:8201cabfab1fb29e4d39d7637c8a484af4092657d00761fc5e68d6791917d7b9",
                 "news:b9833e98d533f3844614dde74dfa6c216bd3c6e5bee3fcab15a4f0b0ebfdc18a"
               ]
             },
@@ -64326,20 +64344,23 @@
       ],
       "news_commentary_sources": [
         "news:a71507daf03b113ecf309168b2e63bc3d6dfb26c54e5c46f5f28880a7a6e5e85",
+        "news:8201cabfab1fb29e4d39d7637c8a484af4092657d00761fc5e68d6791917d7b9",
         "news:b9833e98d533f3844614dde74dfa6c216bd3c6e5bee3fcab15a4f0b0ebfdc18a"
       ],
-      "news_commentary": "NEE 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal」\nGuruFocus: 「NextEra Energy (NEE) Jumps 0.5%, GF Score 84/100 - GuruFocus」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+      "news_commentary": "NEE 新聞來源摘錄（保留原文；僅為報導，未獨立核實）：\nYahoo: 「NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal」\nYahoo: 「NextEra Is the Quiet Winner in Ares’ $11-a-Unit XPLR Buyout」\nGuruFocus: 「NextEra Energy (NEE) Jumps 0.5%, GF Score 84/100 - GuruFocus」\n條件式觀察: 應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。 若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。 若有新的公司披露，再與所選報導核對；不推測未提供的日期或催化事件。",
       "news_commentary_primary_url": "",
       "news_commentary_summary": "NEE 相關報導：Yahoo（2026-12-24T20:17:37Z）「NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal」。 報導摘要：「NextEra Energy (NYSE:NEE) agreed to retain a 30% equity interest in XPLR Infrastructure after a US$1.04b take-private deal. An Ares Management fund will lead the acquisition of the remaining XPLR Infrastructure stake under the transaction terms. The deal reshapes ownership and partnership roles for XPLR Infrastructure within NextEra Energy's wider infrastructure investment portfolio. The decision to keep a 30% XPLR Infrastructure stake following the Ares led US$1.04b take private warrants...」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
       "news_commentary_highlights": [
         "應先對照公司或監管原始披露，再將所選報導的說法視為已確認事實。",
-        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。"
+        "若所報事件獲得確認，再依後續披露評估需求、成本與競爭影響，不推算影響幅度或目標價。",
+        "若有新的公司披露，再與所選報導核對；不推測未提供的日期或催化事件。"
       ],
-      "news_commentary_en": "NEE source quotations (original language; reported claims, not independently verified):\nYahoo: 「NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal」\nGuruFocus: 「NextEra Energy (NEE) Jumps 0.5%, GF Score 84/100 - GuruFocus」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+      "news_commentary_en": "NEE source quotations (original language; reported claims, not independently verified):\nYahoo: 「NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal」\nYahoo: 「NextEra Is the Quiet Winner in Ares’ $11-a-Unit XPLR Buyout」\nGuruFocus: 「NextEra Energy (NEE) Jumps 0.5%, GF Score 84/100 - GuruFocus」\nConditional watchpoints: Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts. If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred. If new company disclosures arrive, compare them with the selected reports; do not infer an unavailable date or catalyst.",
       "news_commentary_summary_en": "NEE reported context: Yahoo (2026-12-24T20:17:37Z), “NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal”. Publisher summary: “NextEra Energy (NYSE:NEE) agreed to retain a 30% equity interest in XPLR Infrastructure after a US$1.04b take-private deal. An Ares Management fund will lead the acquisition of the remaining XPLR Infrastructure stake under the transaction terms. The deal reshapes ownership and partnership roles for XPLR Infrastructure within NextEra Energy's wider infrastructure investment portfolio. The decision to keep a 30% XPLR Infrastructure stake following the Ares led US$1.04b take private warrants...”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
       "news_commentary_highlights_en": [
         "Cross-check the selected reports with original company or regulatory disclosures before treating their claims as established facts.",
-        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred."
+        "If the reported events are confirmed, reassess demand, cost and competition implications using later disclosures; no impact magnitude or price target is inferred.",
+        "If new company disclosures arrive, compare them with the selected reports; do not infer an unavailable date or catalyst."
       ],
       "news_ai_quality": {
         "status": "accepted"
@@ -64862,7 +64883,7 @@
             "2027-02-19",
             "2027-03-19"
           ],
-          "computed_at_utc": "2026-12-26T18:33:01Z",
+          "computed_at_utc": "2026-12-26T18:55:35Z",
           "volume_ratio": 0.2738,
           "oi_ratio": 0.4861
         },
@@ -64962,7 +64983,9 @@
           "image_error": "ValueError",
           "url": "https://finnhub.io/api/news?id=6d4615459b22cc3d552e57aad8b16b0fbe57858bbba7a5fbf40f97a493c9d604",
           "published_at_utc": "2026-12-24T21:50:04Z",
-          "date": "2026-12-24"
+          "date": "2026-12-24",
+          "title_zh": "Duke Energy (DUK) 跑贏大盤",
+          "summary_zh": "Duke Energy (DUK) 最新收盤價 $129.14，較前一交易日 +1.21%。"
         },
         {
           "title": "How Many Shares of Southern Company, WEC Energy or Duke Energy Pay $1,000 a Month in Dividends?",
@@ -65024,7 +65047,8 @@
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42N2ZIZFFUV1ZzZUdBaWVONkt2VDc3eWx0STNfVE1yeWZuemFlMGxPSEVzTnBzRlg0TVRCbDVNYXFkUm9rcmQ2ZGZtRmpVWXBw?oc=5",
           "published_at_utc": "2026-12-22T21:00:00Z",
           "date": "2026-12-22",
-          "title_zh": "杜克能源(NYSE: DUK)股價、DUK股票新聞、DUK股價與更新 - kalkine.co.uk"
+          "title_zh": "杜克能源(NYSE: DUK)股價、DUK股票新聞、DUK股價與更新 - kalkine.co.uk",
+          "summary_zh": "Duke Energy Corporation (NYSE: DUK) 股價、DUK股票新聞、DUK股價與更新 kalkine.co.uk"
         },
         {
           "title": "Duke Energy gives more than $3.3 million across South Carolina in 2026 to fight hunger, prepare for storms and strengthen communities",
@@ -65127,7 +65151,8 @@
           "url": "https://finnhub.io/api/news?id=baabeff794fb40fd1d658ccbf057460509f25918cb45a9178a0461918e6755e6",
           "published_at_utc": "2026-12-12T16:07:20Z",
           "date": "2026-12-12",
-          "title_zh": "持有多少股Duke Energy、AEP或Xcel Energy才能每月領$1,000股息？"
+          "title_zh": "持有多少股Duke Energy、AEP或Xcel Energy才能每月領$1,000股息？",
+          "summary_zh": "重點整理：按當前股價，每月領 $1,000 股息需持有 Duke Energy 2,765 股（約 $350,700)）、American Electric Power 3,093 股（約 $374,800)）或 Xcel Energy 5,064 股（約 $382,400)）。Duke 殖利率較高，相較 Xcel 可省約 $31,600，但其股息佔盈餘比重最大，達 67% 的 2025 財年調整後 EPS。"
         }
       ],
       "news_provenance": {
@@ -66427,7 +66452,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:33:06Z",
+          "computed_at_utc": "2026-12-26T18:55:35Z",
           "volume_ratio": 0.6032,
           "oi_ratio": 0.906
         },
@@ -66534,8 +66559,8 @@
           "url": "https://finnhub.io/api/news?id=1934abbc79a3b21d38d78571d8642cefff2e32a46606bde91f2db51cf2e9195c",
           "published_at_utc": "2026-12-23T15:34:13Z",
           "date": "2026-12-23",
-          "summary_zh": "此前德州監管機構核准淨計量安排，允許 Vistra 從其 2.4 GW 科曼奇峰核電廠供應 1.2 GW 電力予 Amazon，隨後雙方發布此公告。",
-          "title_zh": "Vistra、Amazon 關注 960-MW X-energy SMR 在賓州部署"
+          "title_zh": "Vistra、Amazon 關注 960-MW X-energy SMR 在賓州部署",
+          "summary_zh": "此前德州監管機構核准淨計量安排，允許 Vistra 從其 2.4 GW 科曼奇峰核電廠供應 1.2 GW 電力予 Amazon，隨後雙方發布此公告。"
         },
         {
           "title": "BMO Raises Its Vistra Target to $201. Is It Still Too Low?",
@@ -68060,7 +68085,7 @@
             "2027-01-08",
             "2027-01-15"
           ],
-          "computed_at_utc": "2026-12-26T18:33:06Z",
+          "computed_at_utc": "2026-12-26T18:55:36Z",
           "volume_ratio": 0.7969,
           "oi_ratio": 1.3325
         },
@@ -68165,8 +68190,8 @@
           "url": "https://finnhub.io/api/news?id=09b98dcac30f7e8b4fd3d1887e0af0f829b0a552babd5e2dcbc7e50e7040e03e",
           "published_at_utc": "2026-12-21T17:51:31Z",
           "date": "2026-12-21",
-          "summary_zh": "重點摘要：美銀將 Constellation Energy 目標價上調至 $371，從 $346 調高，於 Dec. 21，維持買進評等。",
-          "title_zh": "36%上漲空間？美銀認同並解析路徑"
+          "title_zh": "36%上漲空間？美銀認同並解析路徑",
+          "summary_zh": "重點摘要：美銀將 Constellation Energy 目標價上調至 $371，從 $346 調高，於 Dec. 21，維持買進評等。"
         },
         {
           "title": "Constellation Energy Is Up 21% in a Week While Vistra Is Only Up 11%: Which Is the Better Buy?",
@@ -69824,97 +69849,97 @@
   "ai_commentary_highlights": [],
   "ai_commentary": {
     "summary": "以下僅為輸入觀察的條件式解讀，不代表預測或已核實的新聞催化事件。",
-    "GOOG": "收盤 $289.20 高於短期均線但低於長期均線，短中期訊號分歧，RSI處中性，若跌破短期均線則轉弱。",
-    "BABA": "收盤 $85.29 低於短期與長期均線，價格結構偏弱，RSI處中性，若重回短期均線上方則改善。 BABA 相關報導：Yahoo（2026-12-14T04:16:50Z）「Alibaba, Tencent and ByteDance Are Pursuing SK Hynix Memory Deals Into 2035, per KeyBanc. China Isn’t Walking Away」。 報導摘要：「Key TakeawaysAlibaba, Tencent and ByteDance are pursuing memory supply deals with Samsung and SK hynix that run into 2035, according to KeyBanc. That cuts against Bernstein’s Dec.」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
-    "NFLX": "收盤 $65.59 同時高於短期與長期均線，價格結構偏強，RSI處中性，若回落短期均線則減弱。",
-    "TLT": "收盤 $79.67 低於短期與長期均線，價格結構偏弱，RSI處中性，若站上短期均線則轉強。",
-    "MSFT": "收盤 $466.63 高於短期均線但低於長期均線，短中期訊號分歧，RSI處中性，若跌破短期均線則轉弱。",
-    "AMZN": "收盤 $274.21 同時高於短期與長期均線，價格結構偏強，RSI處中性，若回落短期均線則減弱。 AMZN 相關報導：Yahoo（2026-12-26T15:20:02Z）「Amazon's Chip Business Is Becoming a Moat of Its Own」。 報導摘要：「This tech giant’s lower-cost hardware could keep its cloud customers loyal for years.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
-    "TSLA": "收盤 $393.52 同時高於短期與長期均線，價格結構偏強，RSI處中性，若回落短期均線則減弱。 TSLA 相關報導：Yahoo（2026-12-25T09:55:06Z）「Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?」。 報導摘要：「Key TakeawaysTesla delivered its first privately owned Cybercabs on Dec. 23, at $29,990 upfront plus $299 a month, and its purchase terms leave insurance to the owner.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
-    "SHEL": "收盤 $98.05 高於短期均線但低於長期均線，短中期訊號分歧，RSI處中性，若跌破短期均線則轉弱。",
-    "SBUX": "收盤 $106.66 同時高於短期與長期均線，價格結構偏強，RSI處中性，若回落短期均線則減弱。",
-    "COST": "收盤 $1051.81 低於短期均線但高於長期均線，短中期訊號分歧，RSI處中性，若重回短期均線則改善。 COST 相關報導：Yahoo（2026-12-21T13:37:02Z）「Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?」。 報導摘要：「Costco recently paid its shareholders a \"special\" dividend of $30 per share.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
-    "VOO": "VOO 收 $680.68 站上20日線但未破60日線，短中期訊號分歧，RSI 未達極端；跌回20日線轉弱，突破60日線轉強。",
-    "TSM": "TSM 收 $348.11 略高20日線卻低於60日線，短中期分歧，RSI 中性；失守20日線轉弱，重返60日線轉強。",
-    "SPYV": "SPYV 收 $63.52 同時站上20與60日線，結構偏強，RSI 中性；回落20日線恐減弱，持續上行則確認多頭。",
-    "NVDA": "NVDA 收 $141.83 高於20日線但低於60日線，短中期分歧，RSI 中性；跌破20日線轉弱，站上60日線轉強。",
-    "AMD": "AMD 收 $481.10 站上20日線仍低於60日線，短中期分歧，RSI 中性；失守20日線轉弱，突破60日線轉強。 AMD 相關報導：Yahoo（2026-12-24T12:18:25Z）「AMD Is Up 128% in 2026: Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysAMD stock is up 128% in 2026 on gigawatt-scale GPU deals with Meta and OpenAI, plus a record third quarter with data center sales up 97%. Those deals came with warrants for up to 320 million AMD shares.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
-    "ARCC": "ARCC 收 $18.29 略高20日線但未站穩60日線，短中期分歧，RSI 中性；跌回20日線轉弱，升破60日線轉強。",
-    "AAPL": "AAPL 收 $345.67 同時站上20與60日線，結構偏強，RSI 中性；回落20日線恐減弱，持續上行確認多頭。 AAPL 相關報導：Yahoo（2026-12-25T12:06:18Z）「Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race」。 報導摘要：「Key TakeawaysHugging Face CEO Clément Delangue said Apple told his company that 2026 was the first year AI really moved its sales, and he thinks Apple could become the kings of local AI. Apple cut capex 29% to about $9 billion in fiscal 2026 and spent nearly 10x that on buybacks, while Alphabet’s capex reached $91.」。 此為來源說法，尚未獨立核實。 這項投資說法的關鍵不是支出本身，而是後續能否轉成可核實的需求與回報；應對照公司披露。",
-    "ABNB": "ABNB 收 $184.62 站上20與60日線，結構偏強，RSI 中性；跌破20日線轉弱，繼續上揚確認多頭。",
-    "META": "META 收 $736.89 遠高20與60日線，結構明顯偏強，RSI 接近超買；回落20日線恐減弱，持續領先確認多頭。 META 相關報導：Yahoo（2026-12-24T13:27:56Z）「Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees ‘Little To No Impact’ On Meta, Apple」。 報導摘要：「The Amsterdam District Court ruled that Meta offered its smart glasses without sufficiently effective safeguards to protect others' privacy.」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
-    "INTC": "INTC 收 $57.07 低於20與60日線，結構偏弱，RSI 中性；重返20日線轉強，跌破60日線延續弱勢。",
-    "UNH": "收盤 $350.35 高於 短期均線 低於 長期均線 訊號 分歧 若 跌破 短期均線 則 轉弱 UNH 相關報導：Yahoo（2026-12-17T14:46:52Z）「UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?」。 報導摘要：「Key TakeawaysUnitedHealth CFO Wayne DeVeydt said the company is investing about $3. 6 billion in AI across 2026 and 2027 and expects about $8 billion of returns through 2028 and beyond.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
-    "AVGO": "收盤 $398.38 高於 短期均線 高於 長期均線 呈現 看多 訊號 若 回落 短期均線 則 重估 AVGO 相關報導：Yahoo（2026-12-25T16:21:06Z）「Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysBroadcom stock is up 32% in the past month. It bounced off its Nov.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
-    "SPCX": "收盤 $155.15 高於 短期均線 高於 長期均線 呈現 看多 訊號 若 回落 短期均線 則 重估",
-    "EWT": "收盤 $75.45 低於 短期均線 低於 長期均線 呈現 看空 訊號 若 重返 短期均線 則 轉強",
-    "ISRG": "收盤 $438.28 高於 短期均線 高於 長期均線 呈現 看多 訊號 若 回落 短期均線 則 重估 ISRG 相關報導：Yahoo（2026-12-21T13:06:00Z）「ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?」。 報導摘要：「Intuitive Surgical is investing in AI, visualization and Ion programs to expand its robotic surgery ecosystem. Adoption and regulatory progress will shape its revenue potential.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
-    "MRVL": "收盤 $160.61 高於 短期均線 低於 長期均線 訊號 分歧 若 跌破 短期均線 則 轉弱 MRVL 相關報導：Yahoo（2026-12-22T18:03:30Z）「Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock」。 報導摘要：「One export-control vote hit a semiconductor fund far harder than the broad market, and your other funds may be quietly repeating the same bet. Here is how to spot hidden chip overlap before the next policy headline lands.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
-    "OKLO": "收盤 $20.72 高於 短期均線 低於 長期均線 訊號 分歧 若 跌破 短期均線 則 轉弱 OKLO 相關報導：Yahoo（2026-12-23T22:32:01Z）「Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.」。 報導摘要：「The next-gen nuclear reactor maker still has a lot to prove.」。 此為來源說法，尚未獨立核實。 這是監管進程風險，報導本身不等於裁決；後續應核對主管機關決定及公司應對，再評估業務影響。",
-    "MU": "收盤 $760.19 高於 短期均線 低於 長期均線 訊號 分歧 若 跌破 短期均線 則 轉弱 MU 相關報導：Yahoo（2026-12-26T08:20:02Z）「Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity.」。 報導摘要：「The market and Micron's management team have a different outlook.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
-    "SOXL": "收盤 $38.77 高於 短期均線 低於 長期均線 訊號 分歧 若 跌破 短期均線 則 轉弱",
-    "SNDK": "收盤 $87.46 低於 短期均線 低於 長期均線 呈現 看空 訊號 若 重返 短期均線 則 轉強 SNDK 相關報導：Yahoo（2026-12-24T12:40:11Z）「SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect」。 報導摘要：「SanDisk stock has nearly tripled this year, yet a single week of NAND pricing worries knocked it back. A hidden layer of multiyear customer agreements may decide whether the next leg higher is realistic or wishful.」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
-    "QQQ": "收盤 $680.84 站上20日線未破60日線，短中期分歧，RSI中性，跌回20日線則轉弱。",
-    "SKHY": "收盤 $124.43 低於雙均線，結構偏弱，RSI中性，若重返20日線上方或改善結構。",
-    "NET": "收盤 $396.92 高於雙均線，結構偏強，RSI未極端，若回落20日線則動能減緩。 NET 相關報導：Yahoo（2026-12-22T14:37:27Z）「Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?」。 報導摘要：「Cloudflare just notched its best run in years, powered by an $8.6 billion AI deal and a warning from Microsoft's CEO. The bigger risk may not be the stock at all, but how much of your portfolio it quietly became.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
-    "QCOM": "收盤 $164.86 站上20日線未破60日線，短中期分歧，RSI中性，若跌破20日線轉弱。 QCOM 相關報導：Yahoo（2026-12-18T11:07:43Z）「Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued」。 報導摘要：「Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
-    "ORCL": "收盤 $120.04 站上20日線未破60日線，短中期分歧，RSI中性，若回落20日線動能減弱。",
-    "IREN": "收盤 $13.74 僅站上20日線，遠低60日線，短中期分歧，RSI中性，失守20日線則轉弱。 IREN 相關報導：Yahoo（2026-12-22T17:48:35Z）「IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is “Hurting Itself”」。 報導摘要：「Key TakeawaysIREN fell 10% today after the House sent President Trump a chip bill that would license remote GPU rentals to users in China and other restricted markets. IREN’s biggest renters are Microsoft and Nvidia, so this looks like a selloff by association.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
-    "ANT": "收盤 $157.05 明顯高於20日線，結構偏強，RSI未極端，若回落20日線動能減緩。 ANT 相關報導：Yahoo（2026-12-26T09:16:50Z）「Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?」。 報導摘要：「Key TakeawaysAnthropic (ANT) reached a market capitalization of approximately $2. 15 trillion on Dec.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
-    "PLTR": "收盤 $208.16 高於雙均線，結構偏強，RSI接近超買未極端，若回落20日線動能減緩。 PLTR 相關報導：Yahoo（2026-12-24T19:45:15Z）「Palantir Stock Hinges On Contracts, Not Sales Growth」。 報導摘要：「The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commercial revenue grew 148% from a year earlier and passed its U.S. government revenue for the first time. Yet the value of new U.S. commercial contracts signed in that quarter grew only 11%. We think what could push the stock meaningfully higher from here is Palantir turning its new AI deals into longer,」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
-    "XOM": "收盤 $160.16 站上20日線未破60日線，短中期分歧，RSI中性，若跌回20日線轉弱。",
-    "CVX": "收盤 $209.73 站上20日線未破60日線，短中期分歧，RSI中性，若跌回20日線轉弱。",
-    "NEE": "收盤 $83.95 站上雙均線，動能指標未極端，多頭訊號待確認，若跌破短均線則轉弱。 NEE 相關報導：Yahoo（2026-12-24T20:17:37Z）「NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal」。 報導摘要：「NextEra Energy (NYSE:NEE) agreed to retain a 30% equity interest in XPLR Infrastructure after a US$1.04b take-private deal. An Ares Management fund will lead the acquisition of the remaining XPLR Infrastructure stake under the transaction terms. The deal reshapes ownership and partnership roles for XPLR Infrastructure within NextEra Energy's wider infrastructure investment portfolio. The decision to keep a 30% XPLR Infrastructure stake following the Ares led US$1.04b take private warrants...」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
-    "DUK": "收盤 $129.14 站上雙均線，動能指標未極端，多頭訊號待確認，若跌破短均線則轉弱。",
-    "VST": "收盤 $148.74 站上雙均線，動能指標未極端，多頭訊號待確認，若跌破短均線則轉弱。 VST 相關報導：Yahoo（2026-12-24T12:17:27Z）「Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysVistra stock is up 14% in the past week, and about half of it came on Dec. 21, when Amazon signed a 20-year contract for its Beaver Valley nuclear plant’s power.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
-    "CEG": "收盤 $280.655 站上雙均線，動能指標未極端，多頭訊號待確認，若跌破短均線則轉弱。 CEG 相關報導：Yahoo（2026-12-23T16:21:21Z）「Constellation Energy Just Gained 15% in a Week: Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysConstellation Energy stock is up 15% in the past week as AI and power stocks bounced back together, and a rival kept pace. The company had no financial news of its own.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。"
+    "GOOG": "收盤 $289.20 站上20日線但未破60日線，短中期訊號分歧，RSI中性。若跌回20日線則轉弱，站上60日線才確立多頭。",
+    "BABA": "收盤 $85.29 守不住20日線亦遠離60日線，結構偏弱，RSI未超賣。需收復20日線始見企稳，否則延續下行壓力。 BABA 相關報導：Yahoo（2026-12-14T04:16:50Z）「Alibaba, Tencent and ByteDance Are Pursuing SK Hynix Memory Deals Into 2035, per KeyBanc. China Isn’t Walking Away」。 報導摘要：「Key TakeawaysAlibaba, Tencent and ByteDance are pursuing memory supply deals with Samsung and SK hynix that run into 2035, according to KeyBanc. That cuts against Bernstein’s Dec.」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
+    "NFLX": "收盤 $65.59 雙均線向上排列，結構偏強，RSI偏高未極端。失守則削弱多頭格局。",
+    "TLT": "收盤 $79.67 跌破雙均線，結構偏弱，RSI中性偏低。重返20日線上方可緩和，否則仍受60日線壓制。",
+    "MSFT": "收盤 $466.63 站上20日線但遠離60日線，短中期分歧，RSI中性。上破60日線始轉強。",
+    "AMZN": "收盤 $274.21 雙均線多頭排列，結構偏強，RSI偏高未極端。守住20日線維持上軌，跌破則需重估強勢度。 AMZN 相關報導：Yahoo（2026-12-26T15:20:02Z）「Amazon's Chip Business Is Becoming a Moat of Its Own」。 報導摘要：「This tech giant’s lower-cost hardware could keep its cloud customers loyal for years.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
+    "TSLA": "收盤 $393.52 價格凌駕雙均線，結構偏強，RSI中性偏高。失守則短線動能減弱。 TSLA 相關報導：Yahoo（2026-12-25T09:55:06Z）「Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?」。 報導摘要：「Key TakeawaysTesla delivered its first privately owned Cybercabs on Dec. 23, at $29,990 upfront plus $299 a month, and its purchase terms leave insurance to the owner.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
+    "SHEL": "收盤 $98.05 站上20日線但受制60日線，短中期分歧，RSI中性。向上突破60日線確立趨勢，回落20日線則偏弱。",
+    "SBUX": "收盤 $106.66 溫和站上雙均線，結構偏強，RSI中性。跌破則動能減退。",
+    "COST": "收盤 $1051.81 失守20日線但守住60日線，短中期分歧，RSI中性。重拾20日線上行機會較大，跌破60日線則轉弱。 COST 相關報導：Yahoo（2026-12-21T13:37:02Z）「Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?」。 報導摘要：「Costco recently paid its shareholders a \"special\" dividend of $30 per share.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
+    "VOO": "收盤 $680.68 站上20日均線未破60日均線，短線偏強中線承壓，跌破20日線或重返60日線將改變判讀。",
+    "TSM": "收盤 $348.11 略高於20日均線但低於60日均線，短線中性中線疲軟，若跌破20日線或站上60日線將轉向。",
+    "SPYV": "收盤 $63.52 同時高於20日與60日均線，結構偏強，若回落跌破20日線則削弱多頭訊號。",
+    "NVDA": "收盤 $141.83 站上20日均線未及60日均線，短線偏強中線受阻，跌破20日線或突破60日線將改變判讀。",
+    "AMD": "收盤 $481.10 高於20日均線低於60日均線，短線向上中線承壓，若失守20日線或收復60日線將轉折。 AMD 相關報導：Yahoo（2026-12-24T12:18:25Z）「AMD Is Up 128% in 2026: Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysAMD stock is up 128% in 2026 on gigawatt-scale GPU deals with Meta and OpenAI, plus a record third quarter with data center sales up 97%. Those deals came with warrants for up to 320 million AMD shares.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
+    "ARCC": "收盤 $18.29 略高於20日均線但未破60日均線，短線偏多中線仍弱，跌破20日線或重返60日線將改變訊號。",
+    "AAPL": "收盤 $345.67 同步站上20日與60日均線，結構偏強，若回落跌破20日線則多頭動能減弱。 AAPL 相關報導：Yahoo（2026-12-25T12:06:18Z）「Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race」。 報導摘要：「Key TakeawaysHugging Face CEO Clément Delangue said Apple told his company that 2026 was the first year AI really moved its sales, and he thinks Apple could become the kings of local AI. Apple cut capex 29% to about $9 billion in fiscal 2026 and spent nearly 10x that on buybacks, while Alphabet’s capex reached $91.」。 此為來源說法，尚未獨立核實。 這項投資說法的關鍵不是支出本身，而是後續能否轉成可核實的需求與回報；應對照公司披露。",
+    "ABNB": "收盤 $184.62 同時高於20日與60日均線，價格結構強勢，跌破20日線將削弱上升趨勢。",
+    "META": "收盤 $736.89 大幅高於20日與60日均線，強勢明顯，若回落跌破20日線或動能轉弱將改變判讀。 META 相關報導：Yahoo（2026-12-24T13:27:56Z）「Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees ‘Little To No Impact’ On Meta, Apple」。 報導摘要：「The Amsterdam District Court ruled that Meta offered its smart glasses without sufficiently effective safeguards to protect others' privacy.」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
+    "INTC": "收盤 $57.07 低於20日與60日均線，結構偏弱，若重返20日線或突破60日線將轉為中性。",
+    "UNH": "收盤 $350.35 站上 20 日線但低於 60 日線，短中期訊號分歧，RSI 中性；若跌破 20 日線則轉弱。 UNH 相關報導：Yahoo（2026-12-17T14:46:52Z）「UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?」。 報導摘要：「Key TakeawaysUnitedHealth CFO Wayne DeVeydt said the company is investing about $3. 6 billion in AI across 2026 and 2027 and expects about $8 billion of returns through 2028 and beyond.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
+    "AVGO": "收盤 $398.38 同時站上雙均線，價格結構偏強，RSI 尚未極端； AVGO 相關報導：Yahoo（2026-12-25T16:21:06Z）「Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysBroadcom stock is up 32% in the past month. It bounced off its Nov.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
+    "SPCX": "收盤 $155.15 雙均線上方，結構偏強，RSI 中性偏暖；觀察能否守住 20 日線支撐。",
+    "EWT": "收盤 $75.45 雙均線下方，結構偏弱，RSI 中性；需重回 20 日線才能改善觀感。",
+    "ISRG": "收盤 $438.28 站穩雙均線，結構偏強，RSI 尚未極端；回落 20 日線將驗證支撐。 ISRG 相關報導：Yahoo（2026-12-21T13:06:00Z）「ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?」。 報導摘要：「Intuitive Surgical is investing in AI, visualization and Ion programs to expand its robotic surgery ecosystem. Adoption and regulatory progress will shape its revenue potential.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
+    "MRVL": "收盤 $160.61 站上 20 日線但低於 60 日線，訊號分歧，RSI 中性；跌破短均線恐轉弱。 MRVL 相關報導：Yahoo（2026-12-22T18:03:30Z）「Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock」。 報導摘要：「One export-control vote hit a semiconductor fund far harder than the broad market, and your other funds may be quietly repeating the same bet. Here is how to spot hidden chip overlap before the next policy headline lands.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
+    "OKLO": "收盤 $20.72 輕微站上 20 日線，仍低於 60 日線，訊號分歧，RSI 中性；守住短均線為關鍵。 OKLO 相關報導：Yahoo（2026-12-23T22:32:01Z）「Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.」。 報導摘要：「The next-gen nuclear reactor maker still has a lot to prove.」。 此為來源說法，尚未獨立核實。 這是監管進程風險，報導本身不等於裁決；後續應核對主管機關決定及公司應對，再評估業務影響。",
+    "MU": "收盤 $760.19 站上 20 日線但未破 60 日線，短中期分歧，RSI 中性；跌回短均線需重估。 MU 相關報導：Yahoo（2026-12-26T08:20:02Z）「Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity.」。 報導摘要：「The market and Micron's management team have a different outlook.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
+    "SOXL": "收盤 $38.77 僅在 20 日線上方，遠低於 60 日線，訊號分歧，RSI 中性；能否守住短均線待觀察。",
+    "SNDK": "收盤 $87.46 雙均線下方，結構偏弱，RSI 中性；需收復 20 日線才能扭轉弱勢格局。 SNDK 相關報導：Yahoo（2026-12-24T12:40:11Z）「SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect」。 報導摘要：「SanDisk stock has nearly tripled this year, yet a single week of NAND pricing worries knocked it back. A hidden layer of multiyear customer agreements may decide whether the next leg higher is realistic or wishful.」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
+    "QQQ": "收盤 $680.84，短線站上20日均線但未破60日均線，呈中性訊號，若跌破20日均線則轉弱。",
+    "SKHY": "收盤 $124.43，價格低於20日與60日均線，看跌訊號明顯，若重返20日均線則訊號轉中性。",
+    "NET": "收盤 $396.92，價格同時高於20日及60日均線，看漲訊號強，若回落至20日均線則需重估。 NET 相關報導：Yahoo（2026-12-22T14:37:27Z）「Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?」。 報導摘要：「Cloudflare just notched its best run in years, powered by an $8.6 billion AI deal and a warning from Microsoft's CEO. The bigger risk may not be the stock at all, but how much of your portfolio it quietly became.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
+    "QCOM": "收盤 $164.86，短線高於20日均線但低於60日均線，中性訊號，跌破20日均線將轉弱。 QCOM 相關報導：Yahoo（2026-12-18T11:07:43Z）「Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued」。 報導摘要：「Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
+    "ORCL": "收盤 $120.04，短線站上20日均線卻未破60日均線，中性訊號，若跌破20日均線則看跌。",
+    "IREN": "收盤 $13.74，僅略高於20日均線但遠低於60日均線，中性偏弱，跌破20日均線將確認下行。 IREN 相關報導：Yahoo（2026-12-22T17:48:35Z）「IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is “Hurting Itself”」。 報導摘要：「Key TakeawaysIREN fell 10% today after the House sent President Trump a chip bill that would license remote GPU rentals to users in China and other restricted markets. IREN’s biggest renters are Microsoft and Nvidia, so this looks like a selloff by association.」。 此為來源說法，尚未獨立核實。 這屬產品或研發進度；技術突破不等於已實現營收，需追蹤商業部署與客戶採用。",
+    "ANT": "收盤 $157.05，價格明顯高於20日均線，看漲訊號，若回落至20日均線則訊號減弱。 ANT 相關報導：Yahoo（2026-12-26T09:16:50Z）「Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?」。 報導摘要：「Key TakeawaysAnthropic (ANT) reached a market capitalization of approximately $2. 15 trillion on Dec.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
+    "PLTR": "收盤 $208.16，同時高於20日及60日均線，看漲訊號強烈，若跌破20日均線則需重新評估。 PLTR 相關報導：Yahoo（2026-12-24T19:45:15Z）「Palantir Stock Hinges On Contracts, Not Sales Growth」。 報導摘要：「The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commercial revenue grew 148% from a year earlier and passed its U.S. government revenue for the first time. Yet the value of new U.S. commercial contracts signed in that quarter grew only 11%. We think what could push the stock meaningfully higher from here is Palantir turning its new AI deals into longer,」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
+    "XOM": "收盤 $160.16，短線高於20日均線但低於60日均線，中性訊號，跌破20日均線將轉看跌。",
+    "CVX": "收盤 $209.73，短線站上20日均線未破60日均線，中性訊號，若跌破20日均線則偏弱。",
+    "NEE": "收盤 $83.95 站上雙均線多頭結構，RSI 中性；跌破 20 日線轉中性。 NEE 相關報導：Yahoo（2026-12-24T20:17:37Z）「NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal」。 報導摘要：「NextEra Energy (NYSE:NEE) agreed to retain a 30% equity interest in XPLR Infrastructure after a US$1.04b take-private deal. An Ares Management fund will lead the acquisition of the remaining XPLR Infrastructure stake under the transaction terms. The deal reshapes ownership and partnership roles for XPLR Infrastructure within NextEra Energy's wider infrastructure investment portfolio. The decision to keep a 30% XPLR Infrastructure stake following the Ares led US$1.04b take private warrants...」。 此為來源說法，尚未獨立核實。 若合作或訂單如報導所述，下一步要看交付、收入認列及成本，而非直接推算股價。",
+    "DUK": "收盤 $129.14 超雙均線多頭，RSI 正常；失守 20 日線轉弱。",
+    "VST": "收盤 $148.74 高於雙均線強勢，RSI 偏高；破 20 日線轉中性。 VST 相關報導：Yahoo（2026-12-24T12:17:27Z）「Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysVistra stock is up 14% in the past week, and about half of it came on Dec. 21, when Amazon signed a 20-year contract for its Beaver Valley nuclear plant’s power.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。",
+    "CEG": "收盤 $280.655 大幅高於雙均線，RSI 中高；跌破 20 日線重估。 CEG 相關報導：Yahoo（2026-12-23T16:21:21Z）「Constellation Energy Just Gained 15% in a Week: Take Profits, or Buy More?」。 報導摘要：「Key TakeawaysConstellation Energy stock is up 15% in the past week as AI and power stocks bounced back together, and a rival kept pace. The company had no financial news of its own.」。 此為來源說法，尚未獨立核實。 這項說法關乎業績或展望，需對照正式財報與指引；單則報導不足以證明後續獲利趨勢。"
   },
   "ai_commentary_en": {
     "summary": "Conditional readings of supplied ticker observations follow; they do not establish forecasts or verified news catalysts.",
-    "GOOG": "GOOG at $289.20 shows mixed signals, above 20‑day but below 60‑day; a fall below 20‑day would shift view.",
-    "BABA": "BABA at $85.29 signals weakness, below both averages; a rebound above the 20‑day would improve the reading. BABA reported context: Yahoo (2026-12-14T04:16:50Z), “Alibaba, Tencent and ByteDance Are Pursuing SK Hynix Memory Deals Into 2035, per KeyBanc. China Isn’t Walking Away”. Publisher summary: “Key TakeawaysAlibaba, Tencent and ByteDance are pursuing memory supply deals with Samsung and SK hynix that run into 2035, according to KeyBanc. That cuts against Bernstein’s Dec.”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
-    "NFLX": "NFLX at $65.59 shows firm structure, above both averages; a drop below 20‑day would weaken signal.",
-    "TLT": "TLT at $79.67 indicates weakness, below both averages; a recovery above the 20‑day would alter the outlook.",
-    "MSFT": "MSFT at $466.63 shows mixed signals, above 20‑day but below 60‑day; a fall below 20‑day would change reading.",
-    "AMZN": "AMZN at $274.21 reflects firm structure, above both averages; a decline below the 20‑day would weaken signal. AMZN reported context: Yahoo (2026-12-26T15:20:02Z), “Amazon's Chip Business Is Becoming a Moat of Its Own”. Publisher summary: “This tech giant’s lower-cost hardware could keep its cloud customers loyal for years.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
-    "TSLA": "TSLA at $393.52 shows firm structure, above both averages; a drop below the 20‑day would undermine the reading. TSLA reported context: Yahoo (2026-12-25T09:55:06Z), “Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?”. Publisher summary: “Key TakeawaysTesla delivered its first privately owned Cybercabs on Dec. 23, at $29,990 upfront plus $299 a month, and its purchase terms leave insurance to the owner.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
-    "SHEL": "SHEL at $98.05 gives mixed signals, above 20‑day but below 60‑day; a fall below 20‑day changes view.",
-    "SBUX": "SBUX at $106.66 indicates firm structure, above both averages; a break below the 20‑day would shift the signal.",
-    "COST": "COST at $1051.81 shows mixed signals, below 20‑day but above 60‑day; a reclaim of 20‑day would improve outlook. COST reported context: Yahoo (2026-12-21T13:37:02Z), “Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?”. Publisher summary: “Costco recently paid its shareholders a \"special\" dividend of $30 per share.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
-    "VOO": "$680.68 indicates mixed signals, above short-term but below medium-term average; a break lower would change the assessment.",
-    "TSM": "$348.11 reflects mixed signals, above short-term yet below medium-term average; a break lower would alter the reading.",
-    "SPYV": "$63.52 shows firm structure above both averages; a fall below the short-term average would undermine the positive reading.",
-    "NVDA": "$141.83 shows mixed signals, above short-term yet below medium-term average; a break lower would change the assessment.",
-    "AMD": "$481.10 indicates mixed signals, above short-term but below medium-term average; a break lower would alter the reading. AMD reported context: Yahoo (2026-12-24T12:18:25Z), “AMD Is Up 128% in 2026: Take Profits, or Buy More?”. Publisher summary: “Key TakeawaysAMD stock is up 128% in 2026 on gigawatt-scale GPU deals with Meta and OpenAI, plus a record third quarter with data center sales up 97%. Those deals came with warrants for up to 320 million AMD shares.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
-    "ARCC": "$18.29 reflects mixed signals, above short-term but below medium-term average; a break lower would change the assessment.",
-    "AAPL": "$345.67 shows firm structure above both averages; a fall below the short-term average would undermine the positive reading. AAPL reported context: Yahoo (2026-12-25T12:06:18Z), “Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race”. Publisher summary: “Key TakeawaysHugging Face CEO Clément Delangue said Apple told his company that 2026 was the first year AI really moved its sales, and he thinks Apple could become the kings of local AI. Apple cut capex 29% to about $9 billion in fiscal 2026 and spent nearly 10x that on buybacks, while Alphabet’s capex reached $91.”. This publisher account is not independently verified. The investment claim hinges on whether spending turns into verifiable demand and returns; compare it with company disclosures.",
-    "ABNB": "$184.62 displays firm structure above both averages; a decline beneath the short-term average would weaken the bullish signal.",
-    "META": "$736.89 shows firm structure above both averages; a drop below the short-term average would challenge the positive tone. META reported context: Yahoo (2026-12-24T13:27:56Z), “Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees ‘Little To No Impact’ On Meta, Apple”. Publisher summary: “The Amsterdam District Court ruled that Meta offered its smart glasses without sufficiently effective safeguards to protect others' privacy.”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
-    "INTC": "$57.07 reflects weak structure below both averages; a recovery above the short-term average would improve the technical picture.",
-    "UNH": "UNH at $350.35 shows mixed signals, above 20-day but below 60-day; a break below 20-day would weaken the reading. UNH reported context: Yahoo (2026-12-17T14:46:52Z), “UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?”. Publisher summary: “Key TakeawaysUnitedHealth CFO Wayne DeVeydt said the company is investing about $3. 6 billion in AI across 2026 and 2027 and expects about $8 billion of returns through 2028 and beyond.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
-    "AVGO": "AVGO at $398.38 shows firm structure, above both averages; a drop below 20-day would challenge the bullish signal. AVGO reported context: Yahoo (2026-12-25T16:21:06Z), “Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?”. Publisher summary: “Key TakeawaysBroadcom stock is up 32% in the past month. It bounced off its Nov.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
-    "SPCX": "SPCX at $155.15 shows firm structure, above both averages; a drop below 20-day would challenge the bullish signal.",
-    "EWT": "EWT at $75.45 shows weak structure, below both averages; a regain of 20-day would shift the bearish signal.",
-    "ISRG": "ISRG at $438.28 shows firm structure, above both averages; a drop below 20-day would challenge the bullish signal. ISRG reported context: Yahoo (2026-12-21T13:06:00Z), “ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?”. Publisher summary: “Intuitive Surgical is investing in AI, visualization and Ion programs to expand its robotic surgery ecosystem. Adoption and regulatory progress will shape its revenue potential.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
-    "MRVL": "MRVL at $160.61 shows mixed signals, above 20-day but below 60-day; a break below 20-day would weaken the reading. MRVL reported context: Yahoo (2026-12-22T18:03:30Z), “Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock”. Publisher summary: “One export-control vote hit a semiconductor fund far harder than the broad market, and your other funds may be quietly repeating the same bet. Here is how to spot hidden chip overlap before the next policy headline lands.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
-    "OKLO": "OKLO at $20.72 shows mixed signals, above 20-day but below 60-day; a break below 20-day would weaken the reading. OKLO reported context: Yahoo (2026-12-23T22:32:01Z), “Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.”. Publisher summary: “The next-gen nuclear reactor maker still has a lot to prove.”. This publisher account is not independently verified. This concerns regulatory process risk, not a final ruling; check the regulator's decision and the company's response before assessing business effects.",
-    "MU": "MU at $760.19 shows mixed signals, above 20-day but below 60-day; a break below 20-day would weaken the reading. MU reported context: Yahoo (2026-12-26T08:20:02Z), “Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity.”. Publisher summary: “The market and Micron's management team have a different outlook.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
-    "SOXL": "SOXL at $38.77 shows mixed signals, above 20-day but below 60-day; a break below 20-day would weaken the reading.",
-    "SNDK": "SNDK at $87.46 shows weak structure, below both averages; a regain of 20-day would shift the bearish signal. SNDK reported context: Yahoo (2026-12-24T12:40:11Z), “SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect”. Publisher summary: “SanDisk stock has nearly tripled this year, yet a single week of NAND pricing worries knocked it back. A hidden layer of multiyear customer agreements may decide whether the next leg higher is realistic or wishful.”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
-    "QQQ": "QQQ at $680.84 shows mixed signals above 20-day but below 60-day; a drop under 20-day weakens the reading.",
-    "SKHY": "SKHY at $124.43 shows weak structure below both averages; a recovery above 20-day would shift the reading.",
-    "NET": "NET at $396.92 shows firm structure above both averages; a drop under the 20-day would weaken the reading. NET reported context: Yahoo (2026-12-22T14:37:27Z), “Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?”. Publisher summary: “Cloudflare just notched its best run in years, powered by an $8.6 billion AI deal and a warning from Microsoft's CEO. The bigger risk may not be the stock at all, but how much of your portfolio it quietly became.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
-    "QCOM": "QCOM at $164.86 shows mixed signals above 20-day but below 60-day; a drop under 20-day weakens the reading. QCOM reported context: Yahoo (2026-12-18T11:07:43Z), “Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued”. Publisher summary: “Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
-    "ORCL": "ORCL at $120.04 shows mixed signals above 20-day but below 60-day; a drop under 20-day weakens the reading.",
-    "IREN": "IREN at $13.74 shows mixed signals above 20-day but below 60-day; a drop under 20-day weakens the reading. IREN reported context: Yahoo (2026-12-22T17:48:35Z), “IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is “Hurting Itself””. Publisher summary: “Key TakeawaysIREN fell 10% today after the House sent President Trump a chip bill that would license remote GPU rentals to users in China and other restricted markets. IREN’s biggest renters are Microsoft and Nvidia, so this looks like a selloff by association.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
-    "ANT": "ANT at $157.05 shows firm structure above the 20-day; a drop under that average would weaken the reading. ANT reported context: Yahoo (2026-12-26T09:16:50Z), “Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?”. Publisher summary: “Key TakeawaysAnthropic (ANT) reached a market capitalization of approximately $2. 15 trillion on Dec.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
-    "PLTR": "PLTR at $208.16 shows firm structure above both averages; a drop under the 20-day would weaken the reading. PLTR reported context: Yahoo (2026-12-24T19:45:15Z), “Palantir Stock Hinges On Contracts, Not Sales Growth”. Publisher summary: “The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commercial revenue grew 148% from a year earlier and passed its U.S. government revenue for the first time. Yet the value of new U.S. commercial contracts signed in that quarter grew only 11%. We think what could push the stock meaningfully higher from here is Palantir turning its new AI deals into longer,”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
-    "XOM": "XOM at $160.16 shows mixed signals above 20-day but below 60-day; a drop under 20-day weakens the reading.",
-    "CVX": "CVX at $209.73 shows mixed signals above 20-day but below 60-day; a drop under 20-day weakens the reading.",
-    "NEE": "NEE at $83.95 above both averages, RSI neutral; a close below 20-day average would weaken signal. NEE reported context: Yahoo (2026-12-24T20:17:37Z), “NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal”. Publisher summary: “NextEra Energy (NYSE:NEE) agreed to retain a 30% equity interest in XPLR Infrastructure after a US$1.04b take-private deal. An Ares Management fund will lead the acquisition of the remaining XPLR Infrastructure stake under the transaction terms. The deal reshapes ownership and partnership roles for XPLR Infrastructure within NextEra Energy's wider infrastructure investment portfolio. The decision to keep a 30% XPLR Infrastructure stake following the Ares led US$1.04b take private warrants...”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
-    "DUK": "DUK at $129.14 above both averages, RSI neutral; a close below 20-day average would weaken signal.",
-    "VST": "VST at $148.74 above both averages, RSI neutral; a close below 20-day average would weaken signal. VST reported context: Yahoo (2026-12-24T12:17:27Z), “Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More?”. Publisher summary: “Key TakeawaysVistra stock is up 14% in the past week, and about half of it came on Dec. 21, when Amazon signed a 20-year contract for its Beaver Valley nuclear plant’s power.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
-    "CEG": "CEG at $280.655 above both averages, RSI neutral; a close below 20-day average would weaken signal. CEG reported context: Yahoo (2026-12-23T16:21:21Z), “Constellation Energy Just Gained 15% in a Week: Take Profits, or Buy More?”. Publisher summary: “Key TakeawaysConstellation Energy stock is up 15% in the past week as AI and power stocks bounced back together, and a rival kept pace. The company had no financial news of its own.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend."
+    "GOOG": "GOOG at $289.20 presents mixed signals, above short-term but below medium-term average; a drop below 20-day weakens reading.",
+    "BABA": "BABA at $85.29 reflects weak structure below both averages; regaining the 20-day would shift the signal. BABA reported context: Yahoo (2026-12-14T04:16:50Z), “Alibaba, Tencent and ByteDance Are Pursuing SK Hynix Memory Deals Into 2035, per KeyBanc. China Isn’t Walking Away”. Publisher summary: “Key TakeawaysAlibaba, Tencent and ByteDance are pursuing memory supply deals with Samsung and SK hynix that run into 2035, according to KeyBanc. That cuts against Bernstein’s Dec.”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
+    "NFLX": "NFLX at $65.59 shows firm structure above both averages; a fall below the 20-day would weaken the signal.",
+    "TLT": "TLT at $79.67 indicates weak structure below both averages; reclaiming the 20-day would alter the reading.",
+    "MSFT": "MSFT at $466.63 presents mixed signals, above short-term but below medium-term average; a drop below 20-day weakens reading.",
+    "AMZN": "AMZN at $274.21 shows firm structure above both averages; a fall below the 20-day would weaken the signal. AMZN reported context: Yahoo (2026-12-26T15:20:02Z), “Amazon's Chip Business Is Becoming a Moat of Its Own”. Publisher summary: “This tech giant’s lower-cost hardware could keep its cloud customers loyal for years.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
+    "TSLA": "TSLA at $393.52 shows firm structure above both averages; a fall below the 20-day would weaken the signal. TSLA reported context: Yahoo (2026-12-25T09:55:06Z), “Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?”. Publisher summary: “Key TakeawaysTesla delivered its first privately owned Cybercabs on Dec. 23, at $29,990 upfront plus $299 a month, and its purchase terms leave insurance to the owner.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
+    "SHEL": "SHEL at $98.05 presents mixed signals, above short-term but below medium-term average; a drop below 20-day weakens reading.",
+    "SBUX": "SBUX at $106.66 shows firm structure above both averages; a fall below the 20-day would weaken the signal.",
+    "COST": "COST at $1051.81 presents mixed signals, below short-term but above medium-term average; regaining 20-day would shift reading. COST reported context: Yahoo (2026-12-21T13:37:02Z), “Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?”. Publisher summary: “Costco recently paid its shareholders a \"special\" dividend of $30 per share.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
+    "VOO": "At $680.68, mixed structure: above 20-day, below 60-day average; a close under the 20-day would change the assessment.",
+    "TSM": "At $348.11, above 20-day but below 60-day average indicates mixed signals; a close under the 20-day would change the reading.",
+    "SPYV": "At $63.52, price above both averages shows firm structure; a fall beneath the 20-day would weaken the bullish reading.",
+    "NVDA": "At $141.83, mixed structure: above 20-day, below 60-day average; a close under the 20-day would change the reading.",
+    "AMD": "At $481.10, above 20-day but below 60-day average shows mixed signals; a break under the 20-day would change the assessment. AMD reported context: Yahoo (2026-12-24T12:18:25Z), “AMD Is Up 128% in 2026: Take Profits, or Buy More?”. Publisher summary: “Key TakeawaysAMD stock is up 128% in 2026 on gigawatt-scale GPU deals with Meta and OpenAI, plus a record third quarter with data center sales up 97%. Those deals came with warrants for up to 320 million AMD shares.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
+    "ARCC": "At $18.29, mixed structure: above 20-day, below 60-day average; a close beneath the 20-day would change the view.",
+    "AAPL": "At $345.67, firm structure with price above both averages; a decline back under the 20-day would challenge the bullish signal. AAPL reported context: Yahoo (2026-12-25T12:06:18Z), “Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race”. Publisher summary: “Key TakeawaysHugging Face CEO Clément Delangue said Apple told his company that 2026 was the first year AI really moved its sales, and he thinks Apple could become the kings of local AI. Apple cut capex 29% to about $9 billion in fiscal 2026 and spent nearly 10x that on buybacks, while Alphabet’s capex reached $91.”. This publisher account is not independently verified. The investment claim hinges on whether spending turns into verifiable demand and returns; compare it with company disclosures.",
+    "ABNB": "At $184.62, price above both averages confirms firm structure; a drop beneath the 20-day average would weaken the bullish reading.",
+    "META": "At $736.89, price above both averages shows firm structure; a close under the 20-day would weaken the bullish reading. META reported context: Yahoo (2026-12-24T13:27:56Z), “Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees ‘Little To No Impact’ On Meta, Apple”. Publisher summary: “The Amsterdam District Court ruled that Meta offered its smart glasses without sufficiently effective safeguards to protect others' privacy.”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
+    "INTC": "At $57.07, weak structure with price below both averages; a recovery above the 20-day average would alter the bearish reading.",
+    "UNH": "UNH at $350.35 shows mixed signals: above 20-day, below 60-day, RSI neutral. A break under 20-day changes the reading. UNH reported context: Yahoo (2026-12-17T14:46:52Z), “UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?”. Publisher summary: “Key TakeawaysUnitedHealth CFO Wayne DeVeydt said the company is investing about $3. 6 billion in AI across 2026 and 2027 and expects about $8 billion of returns through 2028 and beyond.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
+    "AVGO": "AVGO at $398.38 shows firm structure above both averages, RSI neutral. A break below 20-day weakens the reading. AVGO reported context: Yahoo (2026-12-25T16:21:06Z), “Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?”. Publisher summary: “Key TakeawaysBroadcom stock is up 32% in the past month. It bounced off its Nov.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
+    "SPCX": "SPCX at $155.15 shows firm structure above both averages, RSI neutral. Falling below 20-day weakens the reading.",
+    "EWT": "EWT at $75.45 shows weak structure below both averages, RSI neutral. Reclaiming 20-day changes the reading.",
+    "ISRG": "ISRG at $438.28 shows firm structure above both averages, RSI neutral. Falling under 20-day weakens the reading. ISRG reported context: Yahoo (2026-12-21T13:06:00Z), “ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?”. Publisher summary: “Intuitive Surgical is investing in AI, visualization and Ion programs to expand its robotic surgery ecosystem. Adoption and regulatory progress will shape its revenue potential.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
+    "MRVL": "MRVL at $160.61 shows mixed signals: above 20-day, below 60-day, RSI neutral. Falling below 20-day alters the reading. MRVL reported context: Yahoo (2026-12-22T18:03:30Z), “Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock”. Publisher summary: “One export-control vote hit a semiconductor fund far harder than the broad market, and your other funds may be quietly repeating the same bet. Here is how to spot hidden chip overlap before the next policy headline lands.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
+    "OKLO": "OKLO at $20.72 shows mixed signals: above 20-day, below 60-day, RSI neutral. Falling below 20-day changes the view. OKLO reported context: Yahoo (2026-12-23T22:32:01Z), “Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.”. Publisher summary: “The next-gen nuclear reactor maker still has a lot to prove.”. This publisher account is not independently verified. This concerns regulatory process risk, not a final ruling; check the regulator's decision and the company's response before assessing business effects.",
+    "MU": "MU at $760.19 shows mixed signals: above 20-day, below 60-day, RSI neutral. Falling below 20-day alters the view. MU reported context: Yahoo (2026-12-26T08:20:02Z), “Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity.”. Publisher summary: “The market and Micron's management team have a different outlook.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
+    "SOXL": "SOXL at $38.77 shows mixed signals: above 20-day, below 60-day, RSI neutral. Falling below 20-day shifts the view.",
+    "SNDK": "SNDK at $87.46 shows weak structure below both averages, RSI neutral. A move above 20-day changes the reading. SNDK reported context: Yahoo (2026-12-24T12:40:11Z), “SanDisk Faces NAND Price Doubts—Here’s What 2027 Contracts Protect”. Publisher summary: “SanDisk stock has nearly tripled this year, yet a single week of NAND pricing worries knocked it back. A hidden layer of multiyear customer agreements may decide whether the next leg higher is realistic or wishful.”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
+    "QQQ": "QQQ at $680.84 neutral signal, above near-term average but below medium-term average; a break below near-term average weakens.",
+    "SKHY": "SKHY at $124.43 bearish signal, below both near-term and medium-term averages; a regain of near-term average would improve.",
+    "NET": "NET at $396.92 bullish signal, above both near-term and medium-term averages; a drop below near-term average would weaken. NET reported context: Yahoo (2026-12-22T14:37:27Z), “Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?”. Publisher summary: “Cloudflare just notched its best run in years, powered by an $8.6 billion AI deal and a warning from Microsoft's CEO. The bigger risk may not be the stock at all, but how much of your portfolio it quietly became.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
+    "QCOM": "QCOM at $164.86 neutral signal, above near-term average but below medium-term average; a break below near-term average weakens. QCOM reported context: Yahoo (2026-12-18T11:07:43Z), “Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued”. Publisher summary: “Qualcomm confirmed on Friday that it is implementing global workforce reductions, following an October report by Reuters, as the semiconductor manufacturer faces lower demand for smartphone chips and consumer electronics. The company disclosed the workforce reductions in a regulatory filing with the London Stock Exchange relating to its acquisition of British semiconductor company Alphawave, which was completed last year.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
+    "ORCL": "ORCL at $120.04 neutral signal, above near-term average but below medium-term average; a break below near-term average weakens.",
+    "IREN": "IREN at $13.74 neutral signal, above near-term average but below medium-term average; a break below near-term average weakens. IREN reported context: Yahoo (2026-12-22T17:48:35Z), “IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is “Hurting Itself””. Publisher summary: “Key TakeawaysIREN fell 10% today after the House sent President Trump a chip bill that would license remote GPU rentals to users in China and other restricted markets. IREN’s biggest renters are Microsoft and Nvidia, so this looks like a selloff by association.”. This publisher account is not independently verified. This is product or research progress, not realized revenue; watch for commercial deployment and customer adoption.",
+    "ANT": "ANT at $157.05 bullish signal, above near-term average; a break below near-term average would weaken. ANT reported context: Yahoo (2026-12-26T09:16:50Z), “Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?”. Publisher summary: “Key TakeawaysAnthropic (ANT) reached a market capitalization of approximately $2. 15 trillion on Dec.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
+    "PLTR": "PLTR at $208.16 bullish signal, above both near-term and medium-term averages; a drop below near-term average would weaken. PLTR reported context: Yahoo (2026-12-24T19:45:15Z), “Palantir Stock Hinges On Contracts, Not Sales Growth”. Publisher summary: “The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commercial revenue grew 148% from a year earlier and passed its U.S. government revenue for the first time. Yet the value of new U.S. commercial contracts signed in that quarter grew only 11%. We think what could push the stock meaningfully higher from here is Palantir turning its new AI deals into longer,”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
+    "XOM": "XOM at $160.16 neutral signal, above near-term average but below medium-term average; a break below near-term average weakens.",
+    "CVX": "CVX at $209.73 neutral signal, above near-term average but below medium-term average; a break below near-term average weakens.",
+    "NEE": "NEE at $83.95 signals bullish with price above both averages; a fall below the 20-day average would weaken. NEE reported context: Yahoo (2026-12-24T20:17:37Z), “NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal”. Publisher summary: “NextEra Energy (NYSE:NEE) agreed to retain a 30% equity interest in XPLR Infrastructure after a US$1.04b take-private deal. An Ares Management fund will lead the acquisition of the remaining XPLR Infrastructure stake under the transaction terms. The deal reshapes ownership and partnership roles for XPLR Infrastructure within NextEra Energy's wider infrastructure investment portfolio. The decision to keep a 30% XPLR Infrastructure stake following the Ares led US$1.04b take private warrants...”. This publisher account is not independently verified. If the reported deal or order holds, the next evidence is delivery, recognized revenue and cost—not an inferred price target.",
+    "DUK": "DUK at $129.14 signals bullish with price above both averages; a drop below the 20-day average would weaken.",
+    "VST": "VST at $148.74 signals bullish with price above both averages; a fall below the 20-day average would weaken. VST reported context: Yahoo (2026-12-24T12:17:27Z), “Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More?”. Publisher summary: “Key TakeawaysVistra stock is up 14% in the past week, and about half of it came on Dec. 21, when Amazon signed a 20-year contract for its Beaver Valley nuclear plant’s power.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend.",
+    "CEG": "CEG at $280.655 signals bullish with price above both averages; a drop below the 20-day average would weaken. CEG reported context: Yahoo (2026-12-23T16:21:21Z), “Constellation Energy Just Gained 15% in a Week: Take Profits, or Buy More?”. Publisher summary: “Key TakeawaysConstellation Energy stock is up 15% in the past week as AI and power stocks bounced back together, and a rival kept pace. The company had no financial news of its own.”. This publisher account is not independently verified. This claim concerns results or outlook; compare it with filed results and guidance before inferring a lasting earnings trend."
   },
   "weekly_verdict_movers": {
     "upgrades": [],
@@ -80062,7 +80087,7 @@
       }
     }
   },
-  "fetched_at": "2026-12-26T18:39:18Z",
+  "fetched_at": "2026-12-26T19:03:06Z",
   "report_one_liner": "今日 44 檔個股，市場環境風險偏好（SPY 站上 50MA + 漲家數佔比 84% > 55%）。",
   "report_two_liner": "今日 44 檔個股，市場環境風險偏好（SPY 站上 50MA + 漲家數佔比 84% > 55%）。",
   "report_one_liner_en": "Today's report: 44 tickers, market regime: risk-on (SPY above 50MA + advancers 84% > 55% + medium volatility = risk-on).",
@@ -80108,5 +80133,5 @@
     ],
     "truncated": false
   },
-  "data_hash": "413ab537e72866332ed9eb44097f28060b8ca77f7ad57e69f7c5a42350421f8f"
+  "data_hash": "af87fb9c7e72d055222c6e8e35c31fb1470b3c043dc8a579d1abe085ff26ba0b"
 }
