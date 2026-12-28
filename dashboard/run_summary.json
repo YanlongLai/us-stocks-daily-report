@@ -1,7 +1,7 @@
 {
-  "run_id": "b2cae4e0-63b6-44c1-8a90-5f297756b85f",
-  "started_at": "2026-12-28T19:10:26.365701+00:00",
-  "finished_at": "2026-12-28T19:25:54.782487+00:00",
+  "run_id": "4aea0277-492a-41f2-979b-a0b6fe9ff980",
+  "started_at": "2026-12-28T20:10:21.995488+00:00",
+  "finished_at": "2026-12-28T20:21:37.419608+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -112,7 +112,7 @@
   },
   "ai_commentary_count": 17,
   "ai_quality": {
-    "status": "degraded",
+    "status": "pass",
     "lazy_score": 2,
     "threshold": 60,
     "coverage": 1.0,
@@ -120,9 +120,9 @@
     "metrics": {
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.0,
-      "symbol_absent_rate": 1.0,
+      "symbol_absent_rate": 0.75,
       "wrong_ticker_rate": 0.0,
-      "cross_similarity_rate": 0.007,
+      "cross_similarity_rate": 0.025,
       "anchor_miss_rate": 0.0,
       "avg_retries": 0.0
     },
@@ -153,9 +153,9 @@
       "metrics": {
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.0,
-        "symbol_absent_rate": 1.0,
+        "symbol_absent_rate": 0.75,
         "wrong_ticker_rate": 0.0,
-        "cross_similarity_rate": 0.007,
+        "cross_similarity_rate": 0.025,
         "anchor_miss_rate": 0.0,
         "avg_retries": 0.0
       },
@@ -333,9 +333,9 @@
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 1.0,
+            "symbol_absent_rate": 0.75,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.007,
+            "cross_similarity_rate": 0.025,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -504,16 +504,16 @@
         },
         "en": {
           "status": "pass",
-          "lazy_score": 1,
+          "lazy_score": 0,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.227,
+            "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.008,
+            "cross_similarity_rate": 0.021,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -717,9 +717,9 @@
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 1.0,
+          "symbol_absent_rate": 0.75,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.007,
+          "cross_similarity_rate": 0.025,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -750,9 +750,9 @@
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 1.0,
+            "symbol_absent_rate": 0.75,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.007,
+            "cross_similarity_rate": 0.025,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -945,16 +945,16 @@
       },
       "en": {
         "status": "pass",
-        "lazy_score": 1,
+        "lazy_score": 0,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 0.227,
+          "symbol_absent_rate": 0.0,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.008,
+          "cross_similarity_rate": 0.021,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -978,16 +978,16 @@
         },
         "vip": {
           "status": "pass",
-          "lazy_score": 1,
+          "lazy_score": 0,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.227,
+            "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.008,
+            "cross_similarity_rate": 0.021,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -1194,10 +1194,10 @@
     "batch_status": "pass",
     "optional_news": {
       "contract": "US-NEWS-PLAN-v1",
-      "status": "degraded",
+      "status": "pass",
       "accepted": 17,
-      "attempted": 18,
-      "coverage": 0.9444444444444444,
+      "attempted": 17,
+      "coverage": 1.0,
       "tickers": {
         "GOOG": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1453,17 +1453,17 @@
         },
         "ANT": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "rejected",
+          "status": "accepted",
           "eligible": true,
           "enabled": true,
           "attempted": true
         },
         "PLTR": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "accepted",
-          "eligible": true,
+          "status": "not_used",
+          "eligible": false,
           "enabled": true,
-          "attempted": true
+          "attempted": false
         },
         "XOM": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1524,7 +1524,7 @@
     },
     "english_report": {
       "method": "source_bound_english_v1",
-      "status": "partial",
+      "status": "rendered",
       "ticker_count": 44,
       "assertion_accepted": 44,
       "news_accepted": 17,
@@ -1534,10 +1534,10 @@
   },
   "sources_status": {
     "translation": "not_used",
-    "english_report": "partial",
-    "ai_news": "partial",
+    "english_report": "ok",
+    "ai_news": "ok",
     "tradier": "ok",
-    "gemini": "partial"
+    "gemini": "ok"
   },
   "provider_cache": {
     "backend": "postgres",
@@ -1552,7 +1552,7 @@
     "read_errors": 0
   },
   "history_cache": {
-    "writes": 45,
+    "writes": 46,
     "write_failures": 0,
     "failure_reasons": {}
   },
@@ -1574,15 +1574,15 @@
     "contract": "run-timing-v1",
     "kind": "us",
     "tickers": 44,
-    "seconds": 927.1,
+    "seconds": 674.2,
     "steps": {
-      "fetch": 281.6,
-      "signals": 139.9,
-      "ai_commentary": 322.3,
+      "fetch": 44.0,
+      "signals": 150.8,
+      "ai_commentary": 348.3,
       "report": 1.5,
-      "news_translation": 181.8
+      "news_translation": 129.7
     },
-    "suggested_limit_minutes": null,
-    "samples": 4
+    "suggested_limit_minutes": 25,
+    "samples": 5
   }
 }
