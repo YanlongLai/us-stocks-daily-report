@@ -1,7 +1,7 @@
 {
-  "run_id": "cab3c4e2-e1b8-44ca-8d72-79daf1fb9227",
-  "started_at": "2026-12-28T16:10:26.068372+00:00",
-  "finished_at": "2026-12-28T16:24:53.668832+00:00",
+  "run_id": "34016d09-3752-4d5d-bcad-8c53dfb7b0f0",
+  "started_at": "2026-12-28T17:13:26.329370+00:00",
+  "finished_at": "2026-12-28T17:33:19.823603+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -110,7 +110,7 @@
     "delay_applied_seconds": 0,
     "duration_seconds": 0.0
   },
-  "ai_commentary_count": 16,
+  "ai_commentary_count": 15,
   "ai_quality": {
     "status": "degraded",
     "lazy_score": 2,
@@ -122,7 +122,7 @@
       "self_ref_miss_rate": 0.0,
       "symbol_absent_rate": 1.0,
       "wrong_ticker_rate": 0.0,
-      "cross_similarity_rate": 0.008,
+      "cross_similarity_rate": 0.006,
       "anchor_miss_rate": 0.0,
       "avg_retries": 0.0
     },
@@ -155,7 +155,7 @@
         "self_ref_miss_rate": 0.0,
         "symbol_absent_rate": 1.0,
         "wrong_ticker_rate": 0.0,
-        "cross_similarity_rate": 0.008,
+        "cross_similarity_rate": 0.006,
         "anchor_miss_rate": 0.0,
         "avg_retries": 0.0
       },
@@ -335,7 +335,7 @@
             "self_ref_miss_rate": 0.0,
             "symbol_absent_rate": 1.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.008,
+            "cross_similarity_rate": 0.006,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -513,7 +513,7 @@
             "self_ref_miss_rate": 0.0,
             "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.011,
+            "cross_similarity_rate": 0.01,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -719,7 +719,7 @@
           "self_ref_miss_rate": 0.0,
           "symbol_absent_rate": 1.0,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.008,
+          "cross_similarity_rate": 0.006,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -752,7 +752,7 @@
             "self_ref_miss_rate": 0.0,
             "symbol_absent_rate": 1.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.008,
+            "cross_similarity_rate": 0.006,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -954,7 +954,7 @@
           "self_ref_miss_rate": 0.0,
           "symbol_absent_rate": 0.0,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.011,
+          "cross_similarity_rate": 0.01,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -987,7 +987,7 @@
             "self_ref_miss_rate": 0.0,
             "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.011,
+            "cross_similarity_rate": 0.01,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -1195,9 +1195,9 @@
     "optional_news": {
       "contract": "US-NEWS-PLAN-v1",
       "status": "degraded",
-      "accepted": 16,
-      "attempted": 17,
-      "coverage": 0.9411764705882353,
+      "accepted": 15,
+      "attempted": 16,
+      "coverage": 0.9375,
       "tickers": {
         "GOOG": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1292,10 +1292,10 @@
         },
         "NVDA": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "accepted",
-          "eligible": true,
+          "status": "not_used",
+          "eligible": false,
           "enabled": true,
-          "attempted": true
+          "attempted": false
         },
         "AMD": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1334,10 +1334,10 @@
         },
         "INTC": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false
+          "attempted": true
         },
         "UNH": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1432,10 +1432,10 @@
         },
         "QCOM": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "accepted",
-          "eligible": true,
+          "status": "not_used",
+          "eligible": false,
           "enabled": true,
-          "attempted": true
+          "attempted": false
         },
         "ORCL": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1527,7 +1527,7 @@
       "status": "partial",
       "ticker_count": 44,
       "assertion_accepted": 44,
-      "news_accepted": 16,
+      "news_accepted": 15,
       "template_lines": {},
       "market_reading": "template"
     }
@@ -1544,15 +1544,15 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 132,
-    "misses": 0,
-    "writes": 0,
+    "hits": 44,
+    "misses": 88,
+    "writes": 88,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
   },
   "history_cache": {
-    "writes": 46,
+    "writes": 45,
     "write_failures": 0,
     "failure_reasons": {}
   },
@@ -1574,15 +1574,15 @@
     "contract": "run-timing-v1",
     "kind": "us",
     "tickers": 44,
-    "seconds": 866.7,
+    "seconds": 1192.7,
     "steps": {
-      "fetch": 32.3,
-      "signals": 105.0,
-      "ai_commentary": 336.4,
-      "report": 1.5,
-      "news_translation": 391.5
+      "fetch": 217.6,
+      "signals": 110.3,
+      "ai_commentary": 383.0,
+      "report": 1.6,
+      "news_translation": 480.1
     },
     "suggested_limit_minutes": null,
-    "samples": 1
+    "samples": 2
   }
 }
