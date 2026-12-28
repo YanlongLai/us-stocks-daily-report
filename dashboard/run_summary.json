@@ -1,7 +1,7 @@
 {
-  "run_id": "4aea0277-492a-41f2-979b-a0b6fe9ff980",
-  "started_at": "2026-12-28T20:10:21.995488+00:00",
-  "finished_at": "2026-12-28T20:21:37.419608+00:00",
+  "run_id": "5dc13733-72ed-48b8-997d-8d8bbe5a1c09",
+  "started_at": "2026-12-28T21:44:44.883561+00:00",
+  "finished_at": "2026-12-28T21:54:53.488247+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -110,19 +110,19 @@
     "delay_applied_seconds": 0,
     "duration_seconds": 0.0
   },
-  "ai_commentary_count": 17,
+  "ai_commentary_count": 18,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 2,
+    "lazy_score": 3,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.0,
-      "symbol_absent_rate": 0.75,
+      "symbol_absent_rate": 0.568,
       "wrong_ticker_rate": 0.0,
-      "cross_similarity_rate": 0.025,
+      "cross_similarity_rate": 0.006,
       "anchor_miss_rate": 0.0,
       "avg_retries": 0.0
     },
@@ -146,16 +146,16 @@
     },
     "vip": {
       "status": "pass",
-      "lazy_score": 2,
+      "lazy_score": 3,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.0,
-        "symbol_absent_rate": 0.75,
+        "symbol_absent_rate": 0.568,
         "wrong_ticker_rate": 0.0,
-        "cross_similarity_rate": 0.025,
+        "cross_similarity_rate": 0.006,
         "anchor_miss_rate": 0.0,
         "avg_retries": 0.0
       },
@@ -326,16 +326,16 @@
       "languages": {
         "zh": {
           "status": "pass",
-          "lazy_score": 2,
+          "lazy_score": 3,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.75,
+            "symbol_absent_rate": 0.568,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.025,
+            "cross_similarity_rate": 0.006,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -504,7 +504,7 @@
         },
         "en": {
           "status": "pass",
-          "lazy_score": 0,
+          "lazy_score": 3,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
@@ -513,7 +513,7 @@
             "self_ref_miss_rate": 0.0,
             "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.021,
+            "cross_similarity_rate": 0.024,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -710,16 +710,16 @@
     "languages": {
       "zh": {
         "status": "pass",
-        "lazy_score": 2,
+        "lazy_score": 3,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 0.75,
+          "symbol_absent_rate": 0.568,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.025,
+          "cross_similarity_rate": 0.006,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -743,16 +743,16 @@
         },
         "vip": {
           "status": "pass",
-          "lazy_score": 2,
+          "lazy_score": 3,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.75,
+            "symbol_absent_rate": 0.568,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.025,
+            "cross_similarity_rate": 0.006,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -945,7 +945,7 @@
       },
       "en": {
         "status": "pass",
-        "lazy_score": 0,
+        "lazy_score": 3,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
@@ -954,7 +954,7 @@
           "self_ref_miss_rate": 0.0,
           "symbol_absent_rate": 0.0,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.021,
+          "cross_similarity_rate": 0.024,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -978,7 +978,7 @@
         },
         "vip": {
           "status": "pass",
-          "lazy_score": 0,
+          "lazy_score": 3,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
@@ -987,7 +987,7 @@
             "self_ref_miss_rate": 0.0,
             "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.021,
+            "cross_similarity_rate": 0.024,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -1195,8 +1195,8 @@
     "optional_news": {
       "contract": "US-NEWS-PLAN-v1",
       "status": "pass",
-      "accepted": 17,
-      "attempted": 17,
+      "accepted": 18,
+      "attempted": 18,
       "coverage": 1.0,
       "tickers": {
         "GOOG": {
@@ -1236,10 +1236,10 @@
         },
         "AMZN": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "accepted",
-          "eligible": true,
+          "status": "not_used",
+          "eligible": false,
           "enabled": true,
-          "attempted": true
+          "attempted": false
         },
         "TSLA": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1292,10 +1292,10 @@
         },
         "NVDA": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false
+          "attempted": true
         },
         "AMD": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1376,10 +1376,10 @@
         },
         "MRVL": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false
+          "attempted": true
         },
         "OKLO": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1432,10 +1432,10 @@
         },
         "QCOM": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false
+          "attempted": true
         },
         "ORCL": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1453,10 +1453,10 @@
         },
         "ANT": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "accepted",
-          "eligible": true,
+          "status": "not_used",
+          "eligible": false,
           "enabled": true,
-          "attempted": true
+          "attempted": false
         },
         "PLTR": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1527,7 +1527,7 @@
       "status": "rendered",
       "ticker_count": 44,
       "assertion_accepted": 44,
-      "news_accepted": 17,
+      "news_accepted": 18,
       "template_lines": {},
       "market_reading": "template"
     }
@@ -1552,7 +1552,7 @@
     "read_errors": 0
   },
   "history_cache": {
-    "writes": 46,
+    "writes": 45,
     "write_failures": 0,
     "failure_reasons": {}
   },
@@ -1572,17 +1572,17 @@
   "data_repo_committed": true,
   "run_timing": {
     "contract": "run-timing-v1",
-    "kind": "us",
+    "kind": "us-close",
     "tickers": 44,
-    "seconds": 674.2,
+    "seconds": 608.5,
     "steps": {
-      "fetch": 44.0,
-      "signals": 150.8,
-      "ai_commentary": 348.3,
-      "report": 1.5,
-      "news_translation": 129.7
+      "fetch": 240.9,
+      "signals": 62.3,
+      "ai_commentary": 183.4,
+      "report": 1.6,
+      "news_translation": 120.3
     },
-    "suggested_limit_minutes": 25,
-    "samples": 5
+    "suggested_limit_minutes": null,
+    "samples": 3
   }
 }
