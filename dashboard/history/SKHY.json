@@ -1,4 +1,4 @@
-{"schema_version":"price-history-v1","market":"us","symbol":"SKHY","as_of":"2026-12-29","bar_count":120,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":120},"bars":[
+{"schema_version":"price-history-v1","market":"us","symbol":"SKHY","as_of":"2026-12-30","bar_count":121,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":121},"bars":[
 ["2026-07-10",170.0,177.0,166.19,168.01,107674661,null,null,null],
 ["2026-07-13",152.62,162.28,151.3,152.35,57284314,null,null,null],
 ["2026-07-14",168.11,194.8,165.5,193.92,72647673,null,null,null],
@@ -118,5 +118,6 @@
 ["2026-12-23",123.4,128.05,122.7,127.49,8784413,127.96,140.5,null],
 ["2026-12-24",125.58,127.6,123.4,124.43,6930196,128.62,139.51,null],
 ["2026-12-28",119.5,122.32,118.47,121.48,15744100,128.72,138.31,null],
-["2026-12-29",120.79,121.88,116.46,117.32,17444383,128.21,137.01,null]
-],"content_hash":"081ca5a81d313d8418f261e52783353c40ce3206715d67f9e79cc6606c9b412d"}
+["2026-12-29",120.79,121.88,116.46,117.32,17734074,128.21,137.01,null],
+["2026-12-30",118.95,119.56,117.68,118.32,3919710,127.43,135.73,null]
+],"content_hash":"6bdcb1c1cf9c28b9d64713e68483fcc28cea0ff60f7ae3f931d84ab27545c90c"}
