@@ -2,7 +2,7 @@
   "contract_version": "prod-ai-batch-v1",
   "market": "us-stocks",
   "report_date": "2026-12-30",
-  "generated_at_utc": "2026-12-30T16:15:13Z",
+  "generated_at_utc": "2026-12-30T17:17:46Z",
   "tickers": [
     "GOOG",
     "BABA",
@@ -61,7 +61,7 @@
   "batch_count": 5,
   "batch_workers": 2,
   "expected_request_count": 20,
-  "request_count": 24,
+  "request_count": 23,
   "complete": true,
   "requests": [
     {
@@ -95,34 +95,7 @@
         "COST"
       ],
       "prompt": "",
-      "prompt_sha256": "594048e9974889676c20a9c3452a2a7aec3468856d9092dd5638bcf08fceb65c"
-    },
-    {
-      "batch_id": "us-stocks-2026-12-30-b001",
-      "batch_index": 1,
-      "batch_size": 10,
-      "language": "zh",
-      "stage": "assertion_plan",
-      "tickers": [
-        "GOOG",
-        "BABA",
-        "NFLX",
-        "TLT",
-        "MSFT",
-        "AMZN",
-        "TSLA",
-        "SHEL",
-        "SBUX",
-        "COST"
-      ],
-      "requested_tickers": [
-        "GOOG",
-        "BABA",
-        "NFLX",
-        "TLT"
-      ],
-      "prompt": "",
-      "prompt_sha256": "8e56b7694ae2f71a80956ce9372dcde247329ad37ac0ec36ab4c470d0a5f1599"
+      "prompt_sha256": "8a5cb1fb6fdcdb5123d3a81121a76f2fb90f8b571816a3e241bbeb5b42cf4121"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b001",
@@ -155,7 +128,7 @@
         "COST"
       ],
       "prompt": "",
-      "prompt_sha256": "0f40fcd5008d7f238f3ff20903bd9e981d70592afa8a0362ca1f19ccf0994aad"
+      "prompt_sha256": "b7c5152363c7b0ff51142680ee814e7a2283fd4c79985fde35548afaddfff1d1"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b001",
@@ -188,7 +161,7 @@
         "COST"
       ],
       "prompt": "",
-      "prompt_sha256": "642f713f82647cfa276c0d96f61ccc52b9a3fedd9f321b32cafd7cd5d5ba025c"
+      "prompt_sha256": "bf75c4cad6250466c8a3626cde12ef2bd5c5ff46cd95322cec71a4d4b0527061"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b001",
@@ -215,7 +188,7 @@
         "TLT"
       ],
       "prompt": "",
-      "prompt_sha256": "647ebff4b76e4c0b4e254f848e15f308424e87cb5f8468c55d83c04a650f6112"
+      "prompt_sha256": "3e67fc2df6aac0266600934b0c9ceeea8879015ab319007279a04594abf0651a"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b001",
@@ -248,7 +221,7 @@
         "COST"
       ],
       "prompt": "",
-      "prompt_sha256": "753d895bd325983c8f5dce30c5d5748d47496f55f7809039565769bd82db634d"
+      "prompt_sha256": "1571f7e30949b412f824cb87fe184e3d611ca230dbc022202b5b499b0a090cd3"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b002",
@@ -281,34 +254,7 @@
         "INTC"
       ],
       "prompt": "",
-      "prompt_sha256": "afef9ace5607e469e53cfd05fea7fb53dbe4c1eb1a7c9774b09411bd264751c6"
-    },
-    {
-      "batch_id": "us-stocks-2026-12-30-b002",
-      "batch_index": 2,
-      "batch_size": 10,
-      "language": "zh",
-      "stage": "assertion_plan",
-      "tickers": [
-        "VOO",
-        "TSM",
-        "SPYV",
-        "NVDA",
-        "AMD",
-        "ARCC",
-        "AAPL",
-        "ABNB",
-        "META",
-        "INTC"
-      ],
-      "requested_tickers": [
-        "VOO",
-        "TSM",
-        "SPYV",
-        "NVDA"
-      ],
-      "prompt": "",
-      "prompt_sha256": "38b96d2fa0258dff97a93259280b57be77477fd7f776980227bebae9914360a2"
+      "prompt_sha256": "6ccc22e66a960655552542682494e9c7d89abe3e055f2057ae91c20d0a9ba0a9"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b002",
@@ -341,7 +287,7 @@
         "INTC"
       ],
       "prompt": "",
-      "prompt_sha256": "d50bed98a32b27fa2840500750f4ad93367e1090c1855e8e0faa6b425205d043"
+      "prompt_sha256": "830792232177f806b348cec1c2e229be4483b8a8a4687c0c84ce807659a7ae32"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b002",
@@ -374,7 +320,7 @@
         "INTC"
       ],
       "prompt": "",
-      "prompt_sha256": "315e1d0a583fb7b3f437b5585cf4346a5912865e76fb2a2aded5a111254d1c1e"
+      "prompt_sha256": "002e5170aa993e7c796cdb0cf8190d930b02908f189c408772b0599f7ea06a17"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b002",
@@ -407,7 +353,7 @@
         "INTC"
       ],
       "prompt": "",
-      "prompt_sha256": "39d3bc9805a1b5fc83d1735675361e9d303bb83a6bb65206085cdc98cc2d466b"
+      "prompt_sha256": "ef8209375bc1955553202d5a35a2bc70c900f844bed6ea1e6b5389b5e975b623"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b003",
@@ -440,7 +386,7 @@
         "SNDK"
       ],
       "prompt": "",
-      "prompt_sha256": "97da4b962d2f7cc54fc4cada3a007e800dcceb2c0711a5d12ca1184b2774ccf6"
+      "prompt_sha256": "9492f3b19e851ecba70a5cb5587eaabf8f4e12e65c441fb351a0aa376383f00c"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b003",
@@ -466,7 +412,7 @@
         "SPCX"
       ],
       "prompt": "",
-      "prompt_sha256": "84e97845260df65123c007b9946c50240f26b83bb5e08c2d3044d71b7e3477cb"
+      "prompt_sha256": "fd32fdf64f1be9f294b367f65dcfe8fa34647cb352a5772cc9d07bbd42b2d40c"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b003",
@@ -499,7 +445,7 @@
         "SNDK"
       ],
       "prompt": "",
-      "prompt_sha256": "5002eeb07ebd1646b8eabd44258e61d714491adba553260fbe293232545389c1"
+      "prompt_sha256": "bbd033139af0adcb30dc5c616084d17276d3c66dd21d72cc150a24f7ef30ea33"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b003",
@@ -532,7 +478,33 @@
         "SNDK"
       ],
       "prompt": "",
-      "prompt_sha256": "8478674c52544a990d3e995573d950aa0fea18b9b6d4e2c1dfe8c1834ebd2cf2"
+      "prompt_sha256": "3ae71f0dcbdf22e99e823ce796e265b8761287f083202e511acd43ae1f456863"
+    },
+    {
+      "batch_id": "us-stocks-2026-12-30-b003",
+      "batch_index": 3,
+      "batch_size": 10,
+      "language": "en",
+      "stage": "assertion_plan",
+      "tickers": [
+        "UNH",
+        "AVGO",
+        "SPCX",
+        "EWT",
+        "ISRG",
+        "MRVL",
+        "OKLO",
+        "MU",
+        "SOXL",
+        "SNDK"
+      ],
+      "requested_tickers": [
+        "UNH",
+        "AVGO",
+        "SPCX"
+      ],
+      "prompt": "",
+      "prompt_sha256": "14e1c4d8851770f5323948bd2f87ffd08860cb5bfedd85d652d110c207e56b0a"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b003",
@@ -565,7 +537,7 @@
         "SNDK"
       ],
       "prompt": "",
-      "prompt_sha256": "cd91e1bc962bee8c29a1df709a96ee34631aadf94c7b0e4614d0ed92dc67a0d6"
+      "prompt_sha256": "e9b5ebb00b6c803343fbf36958e463091cc51672dbed7bcab0a8c345de74c026"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b004",
@@ -598,7 +570,7 @@
         "CVX"
       ],
       "prompt": "",
-      "prompt_sha256": "b9a8c02479c95a1420323d7b104dd245e6c2957285e0164b865040819a50f10f"
+      "prompt_sha256": "9b4cce7b77da2dd28add4d415b3b388a5bcca30ba65e1e205e355cebd2b8b283"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b004",
@@ -631,7 +603,7 @@
         "CVX"
       ],
       "prompt": "",
-      "prompt_sha256": "02f8c1c981bb98722324f0ba68240e37eccaaf03d3b08d26a7aa1a950a0f6cd5"
+      "prompt_sha256": "8fa229ef2653e7fcc397eac961141f041664ed50359d26ef9d06722b0b268723"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b004",
@@ -664,7 +636,7 @@
         "CVX"
       ],
       "prompt": "",
-      "prompt_sha256": "c28f3592e34449e853dcd7e5449672df00617e2e2c190d9ea2475211cba2e68f"
+      "prompt_sha256": "bed8695614f10c9a4c7252a8cd449e992afdac9c15d261cc136b32cf6eae0699"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b004",
@@ -697,7 +669,7 @@
         "CVX"
       ],
       "prompt": "",
-      "prompt_sha256": "5b16f24f66b625d5fbd87983d3028b47af8eece0d6ef14417d4cc64c1bef23d9"
+      "prompt_sha256": "b546c6b6dcb771a643f9dd708a6fc79390bb08a0b9cdeb9139d1b6ac436c3a21"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b005",
@@ -718,7 +690,7 @@
         "CEG"
       ],
       "prompt": "",
-      "prompt_sha256": "1f76b0cc5ba316124d231818352c839ba7b22b2131e7a9c18105dfd7c0f5a7c0"
+      "prompt_sha256": "ab8c67e824678838c566677173b86fe91219631b8aa976f52b5116cd2ad688bc"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b005",
@@ -739,7 +711,7 @@
         "CEG"
       ],
       "prompt": "",
-      "prompt_sha256": "818f3692558816bdc32be1a24c2ab6623033f6347d901fdf906f3f7019b87892"
+      "prompt_sha256": "5738222a0ba353b470b62acc0b2d81f2c84549a0257a89919a234745534569f2"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b005",
@@ -760,7 +732,7 @@
         "CEG"
       ],
       "prompt": "",
-      "prompt_sha256": "e29513feb4d3f5d45b4ab53b8dfa94377da0a593878464291f5fbdc807d3f81c"
+      "prompt_sha256": "c78e9bb4ffaddf9d983bb4fd589a8049e9f573e8381656b54f09ae08d0c55426"
     },
     {
       "batch_id": "us-stocks-2026-12-30-b005",
@@ -781,7 +753,7 @@
         "CEG"
       ],
       "prompt": "",
-      "prompt_sha256": "577c9cf0ccdc2d8efb25f9b14378e204dfa2a5fb1e05202ee53e5888bc7ce638"
+      "prompt_sha256": "2e8e7dd6180a1718b91fde05b09283b0079552124c46e37444eef518b495db9f"
     }
   ]
 }

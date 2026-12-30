@@ -1,7 +1,7 @@
 {
-  "run_id": "d6203228-0ba3-4018-8ba9-c30ea937b26c",
-  "started_at": "2026-12-30T16:10:23.752906+00:00",
-  "finished_at": "2026-12-30T16:18:15.106791+00:00",
+  "run_id": "b770d96a-a04b-4541-92d8-dda295fd16ff",
+  "started_at": "2026-12-30T17:10:25.809326+00:00",
+  "finished_at": "2026-12-30T17:21:54.177823+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -110,9 +110,9 @@
     "delay_applied_seconds": 0,
     "duration_seconds": 0.0
   },
-  "ai_commentary_count": 19,
+  "ai_commentary_count": 20,
   "ai_quality": {
-    "status": "degraded",
+    "status": "pass",
     "lazy_score": 3,
     "threshold": 60,
     "coverage": 1.0,
@@ -120,9 +120,9 @@
     "metrics": {
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.0,
-      "symbol_absent_rate": 0.682,
+      "symbol_absent_rate": 0.227,
       "wrong_ticker_rate": 0.0,
-      "cross_similarity_rate": 0.004,
+      "cross_similarity_rate": 0.013,
       "anchor_miss_rate": 0.0,
       "avg_retries": 0.0
     },
@@ -153,9 +153,9 @@
       "metrics": {
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.0,
-        "symbol_absent_rate": 0.682,
+        "symbol_absent_rate": 0.227,
         "wrong_ticker_rate": 0.0,
-        "cross_similarity_rate": 0.004,
+        "cross_similarity_rate": 0.013,
         "anchor_miss_rate": 0.0,
         "avg_retries": 0.0
       },
@@ -314,19 +314,19 @@
         "status": "stable",
         "sample_count": 45,
         "min_samples": 3,
-        "median_lazy_score": 2.0,
-        "p95_lazy_score": 4.0,
+        "median_lazy_score": 1.0,
+        "p95_lazy_score": 3.0,
         "median_coverage": 1.0,
         "previous_repeat_rate": 0.0,
         "compared_tickers": 44,
         "flags": []
       },
-      "quality_locale": "zh",
+      "quality_locale": "en",
       "aggregation": "worst-requested-language",
       "languages": {
         "zh": {
           "status": "pass",
-          "lazy_score": 3,
+          "lazy_score": 1,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
@@ -335,7 +335,7 @@
             "self_ref_miss_rate": 0.0,
             "symbol_absent_rate": 0.682,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.004,
+            "cross_similarity_rate": 0.033,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -504,16 +504,16 @@
         },
         "en": {
           "status": "pass",
-          "lazy_score": 1,
+          "lazy_score": 3,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.0,
+            "symbol_absent_rate": 0.227,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.019,
+            "cross_similarity_rate": 0.013,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -672,7 +672,7 @@
             "status": "stable",
             "sample_count": 45,
             "min_samples": 3,
-            "median_lazy_score": 2.0,
+            "median_lazy_score": 1.0,
             "p95_lazy_score": 3.0,
             "median_coverage": 1.0,
             "previous_repeat_rate": 0.0,
@@ -687,8 +687,8 @@
       "status": "stable",
       "sample_count": 45,
       "min_samples": 3,
-      "median_lazy_score": 2.0,
-      "p95_lazy_score": 4.0,
+      "median_lazy_score": 1.0,
+      "p95_lazy_score": 3.0,
       "median_coverage": 1.0,
       "previous_repeat_rate": 0.022,
       "compared_tickers": 45,
@@ -697,20 +697,20 @@
         "status": "stable",
         "sample_count": 45,
         "min_samples": 3,
-        "median_lazy_score": 2.0,
-        "p95_lazy_score": 4.0,
+        "median_lazy_score": 1.0,
+        "p95_lazy_score": 3.0,
         "median_coverage": 1.0,
         "previous_repeat_rate": 0.0,
         "compared_tickers": 44,
         "flags": []
       }
     },
-    "quality_locale": "zh",
+    "quality_locale": "en",
     "aggregation": "worst-requested-language",
     "languages": {
       "zh": {
         "status": "pass",
-        "lazy_score": 3,
+        "lazy_score": 1,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
@@ -719,7 +719,7 @@
           "self_ref_miss_rate": 0.0,
           "symbol_absent_rate": 0.682,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.004,
+          "cross_similarity_rate": 0.033,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -743,7 +743,7 @@
         },
         "vip": {
           "status": "pass",
-          "lazy_score": 3,
+          "lazy_score": 1,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
@@ -752,7 +752,7 @@
             "self_ref_miss_rate": 0.0,
             "symbol_absent_rate": 0.682,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.004,
+            "cross_similarity_rate": 0.033,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -945,16 +945,16 @@
       },
       "en": {
         "status": "pass",
-        "lazy_score": 1,
+        "lazy_score": 3,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 0.0,
+          "symbol_absent_rate": 0.227,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.019,
+          "cross_similarity_rate": 0.013,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -978,16 +978,16 @@
         },
         "vip": {
           "status": "pass",
-          "lazy_score": 1,
+          "lazy_score": 3,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.0,
+            "symbol_absent_rate": 0.227,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.019,
+            "cross_similarity_rate": 0.013,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -1146,7 +1146,7 @@
             "status": "stable",
             "sample_count": 45,
             "min_samples": 3,
-            "median_lazy_score": 2.0,
+            "median_lazy_score": 1.0,
             "p95_lazy_score": 3.0,
             "median_coverage": 1.0,
             "previous_repeat_rate": 0.0,
@@ -1159,7 +1159,7 @@
           "status": "stable",
           "sample_count": 45,
           "min_samples": 3,
-          "median_lazy_score": 2.0,
+          "median_lazy_score": 1.0,
           "p95_lazy_score": 3.0,
           "median_coverage": 1.0,
           "previous_repeat_rate": 0.022,
@@ -1169,7 +1169,7 @@
             "status": "stable",
             "sample_count": 45,
             "min_samples": 3,
-            "median_lazy_score": 2.0,
+            "median_lazy_score": 1.0,
             "p95_lazy_score": 3.0,
             "median_coverage": 1.0,
             "previous_repeat_rate": 0.0,
@@ -1194,24 +1194,24 @@
     "batch_status": "pass",
     "optional_news": {
       "contract": "US-NEWS-PLAN-v1",
-      "status": "degraded",
-      "accepted": 19,
+      "status": "pass",
+      "accepted": 20,
       "attempted": 20,
-      "coverage": 0.95,
+      "coverage": 1.0,
       "tickers": {
         "GOOG": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "rejected",
+          "status": "accepted",
           "eligible": true,
           "enabled": true,
           "attempted": true
         },
         "BABA": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "accepted",
-          "eligible": true,
+          "status": "not_used",
+          "eligible": false,
           "enabled": true,
-          "attempted": true
+          "attempted": false
         },
         "NFLX": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1243,10 +1243,10 @@
         },
         "TSLA": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "accepted",
-          "eligible": true,
+          "status": "not_used",
+          "eligible": false,
           "enabled": true,
-          "attempted": true
+          "attempted": false
         },
         "SHEL": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1327,10 +1327,10 @@
         },
         "META": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false
+          "attempted": true
         },
         "INTC": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1460,10 +1460,10 @@
         },
         "PLTR": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false
+          "attempted": true
         },
         "XOM": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1524,35 +1524,35 @@
     },
     "english_report": {
       "method": "source_bound_english_v1",
-      "status": "partial",
+      "status": "rendered",
       "ticker_count": 44,
       "assertion_accepted": 44,
-      "news_accepted": 19,
+      "news_accepted": 20,
       "template_lines": {},
       "market_reading": "template"
     }
   },
   "sources_status": {
     "translation": "not_used",
-    "english_report": "partial",
-    "ai_news": "partial",
+    "english_report": "ok",
+    "ai_news": "ok",
     "tradier": "ok",
-    "gemini": "partial"
+    "gemini": "ok"
   },
   "provider_cache": {
     "backend": "postgres",
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 132,
-    "misses": 0,
-    "writes": 0,
+    "hits": 60,
+    "misses": 72,
+    "writes": 72,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
   },
   "history_cache": {
-    "writes": 48,
+    "writes": 45,
     "write_failures": 0,
     "failure_reasons": {}
   },
@@ -1574,15 +1574,15 @@
     "contract": "run-timing-v1",
     "kind": "us",
     "tickers": 44,
-    "seconds": 468.8,
+    "seconds": 688.0,
     "steps": {
-      "fetch": 32.0,
-      "signals": 79.4,
-      "ai_commentary": 181.4,
-      "report": 1.5,
-      "news_translation": 174.4
+      "fetch": 199.6,
+      "signals": 69.5,
+      "ai_commentary": 175.2,
+      "report": 1.6,
+      "news_translation": 242.2
     },
     "suggested_limit_minutes": 25,
-    "samples": 13
+    "samples": 14
   }
 }
