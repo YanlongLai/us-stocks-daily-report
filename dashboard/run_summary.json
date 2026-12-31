@@ -1,7 +1,7 @@
 {
-  "run_id": "d135ed8e-20e6-4ff3-8e98-53f9f09a5347",
-  "started_at": "2026-12-31T18:18:06.849891+00:00",
-  "finished_at": "2026-12-31T18:26:44.835078+00:00",
+  "run_id": "ff6ae25a-2748-4ea9-8763-3466669cba6a",
+  "started_at": "2026-12-31T19:10:25.349582+00:00",
+  "finished_at": "2026-12-31T19:16:25.373730+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -120,9 +120,9 @@
     "metrics": {
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.0,
-      "symbol_absent_rate": 1.0,
+      "symbol_absent_rate": 0.773,
       "wrong_ticker_rate": 0.0,
-      "cross_similarity_rate": 0.033,
+      "cross_similarity_rate": 0.042,
       "anchor_miss_rate": 0.0,
       "avg_retries": 0.0
     },
@@ -153,9 +153,9 @@
       "metrics": {
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.0,
-        "symbol_absent_rate": 1.0,
+        "symbol_absent_rate": 0.773,
         "wrong_ticker_rate": 0.0,
-        "cross_similarity_rate": 0.033,
+        "cross_similarity_rate": 0.042,
         "anchor_miss_rate": 0.0,
         "avg_retries": 0.0
       },
@@ -333,9 +333,9 @@
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 1.0,
+            "symbol_absent_rate": 0.773,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.033,
+            "cross_similarity_rate": 0.042,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -513,7 +513,7 @@
             "self_ref_miss_rate": 0.0,
             "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.024,
+            "cross_similarity_rate": 0.0,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -717,9 +717,9 @@
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 1.0,
+          "symbol_absent_rate": 0.773,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.033,
+          "cross_similarity_rate": 0.042,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -750,9 +750,9 @@
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 1.0,
+            "symbol_absent_rate": 0.773,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.033,
+            "cross_similarity_rate": 0.042,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -954,7 +954,7 @@
           "self_ref_miss_rate": 0.0,
           "symbol_absent_rate": 0.0,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.024,
+          "cross_similarity_rate": 0.0,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -987,7 +987,7 @@
             "self_ref_miss_rate": 0.0,
             "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.024,
+            "cross_similarity_rate": 0.0,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -1544,24 +1544,15 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 44,
-    "misses": 88,
-    "writes": 88,
+    "hits": 132,
+    "misses": 0,
+    "writes": 0,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
   },
-  "providers_degraded": {
-    "article:finnhub.io": {
-      "reason": "HTTP 429",
-      "http_status": 429,
-      "skipped": {
-        "page": 749
-      }
-    }
-  },
   "history_cache": {
-    "writes": 125,
+    "writes": 45,
     "write_failures": 0,
     "failure_reasons": {}
   },
@@ -1583,13 +1574,13 @@
     "contract": "run-timing-v1",
     "kind": "us",
     "tickers": 44,
-    "seconds": 517.2,
+    "seconds": 359.5,
     "steps": {
-      "fetch": 104.7,
+      "fetch": 18.0,
       "signals": 94.8,
-      "ai_commentary": 156.5,
+      "ai_commentary": 153.1,
       "report": 1.5,
-      "news_translation": 159.6
+      "news_translation": 92.1
     },
     "suggested_limit_minutes": 21,
     "samples": 20
