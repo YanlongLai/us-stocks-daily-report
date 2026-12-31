@@ -1,7 +1,7 @@
 {
-  "run_id": "73e23bee-0917-4dbc-b4f4-368232e740a5",
-  "started_at": "2026-12-31T16:10:25.722704+00:00",
-  "finished_at": "2026-12-31T16:18:45.541007+00:00",
+  "run_id": "3101a82f-181c-4780-a36d-7a3a3228c421",
+  "started_at": "2026-12-31T17:10:26.657193+00:00",
+  "finished_at": "2026-12-31T17:19:11.048683+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -110,19 +110,19 @@
     "delay_applied_seconds": 0,
     "duration_seconds": 0.0
   },
-  "ai_commentary_count": 21,
+  "ai_commentary_count": 22,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 1,
+    "lazy_score": 2,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.0,
-      "symbol_absent_rate": 0.091,
+      "symbol_absent_rate": 0.773,
       "wrong_ticker_rate": 0.0,
-      "cross_similarity_rate": 0.026,
+      "cross_similarity_rate": 0.033,
       "anchor_miss_rate": 0.0,
       "avg_retries": 0.0
     },
@@ -146,16 +146,16 @@
     },
     "vip": {
       "status": "pass",
-      "lazy_score": 1,
+      "lazy_score": 2,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.0,
-        "symbol_absent_rate": 0.091,
+        "symbol_absent_rate": 0.773,
         "wrong_ticker_rate": 0.0,
-        "cross_similarity_rate": 0.026,
+        "cross_similarity_rate": 0.033,
         "anchor_miss_rate": 0.0,
         "avg_retries": 0.0
       },
@@ -314,28 +314,28 @@
         "status": "stable",
         "sample_count": 45,
         "min_samples": 3,
-        "median_lazy_score": 1.0,
-        "p95_lazy_score": 4.0,
+        "median_lazy_score": 2.0,
+        "p95_lazy_score": 3.0,
         "median_coverage": 1.0,
         "previous_repeat_rate": 0.0,
         "compared_tickers": 44,
         "flags": []
       },
-      "quality_locale": "en",
+      "quality_locale": "zh",
       "aggregation": "worst-requested-language",
       "languages": {
         "zh": {
           "status": "pass",
-          "lazy_score": 0,
+          "lazy_score": 2,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 1.0,
+            "symbol_absent_rate": 0.773,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.008,
+            "cross_similarity_rate": 0.033,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -511,9 +511,9 @@
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.091,
+            "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.026,
+            "cross_similarity_rate": 0.024,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -687,8 +687,8 @@
       "status": "stable",
       "sample_count": 45,
       "min_samples": 3,
-      "median_lazy_score": 1.0,
-      "p95_lazy_score": 4.0,
+      "median_lazy_score": 2.0,
+      "p95_lazy_score": 3.0,
       "median_coverage": 1.0,
       "previous_repeat_rate": 0.022,
       "compared_tickers": 45,
@@ -697,29 +697,29 @@
         "status": "stable",
         "sample_count": 45,
         "min_samples": 3,
-        "median_lazy_score": 1.0,
-        "p95_lazy_score": 4.0,
+        "median_lazy_score": 2.0,
+        "p95_lazy_score": 3.0,
         "median_coverage": 1.0,
         "previous_repeat_rate": 0.0,
         "compared_tickers": 44,
         "flags": []
       }
     },
-    "quality_locale": "en",
+    "quality_locale": "zh",
     "aggregation": "worst-requested-language",
     "languages": {
       "zh": {
         "status": "pass",
-        "lazy_score": 0,
+        "lazy_score": 2,
         "threshold": 60,
         "coverage": 1.0,
         "min_coverage": 0.9,
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 1.0,
+          "symbol_absent_rate": 0.773,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.008,
+          "cross_similarity_rate": 0.033,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -743,16 +743,16 @@
         },
         "vip": {
           "status": "pass",
-          "lazy_score": 0,
+          "lazy_score": 2,
           "threshold": 60,
           "coverage": 1.0,
           "min_coverage": 1.0,
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 1.0,
+            "symbol_absent_rate": 0.773,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.008,
+            "cross_similarity_rate": 0.033,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -952,9 +952,9 @@
         "metrics": {
           "length_short_rate": 0.0,
           "self_ref_miss_rate": 0.0,
-          "symbol_absent_rate": 0.091,
+          "symbol_absent_rate": 0.0,
           "wrong_ticker_rate": 0.0,
-          "cross_similarity_rate": 0.026,
+          "cross_similarity_rate": 0.024,
           "anchor_miss_rate": 0.0,
           "avg_retries": 0.0
         },
@@ -985,9 +985,9 @@
           "metrics": {
             "length_short_rate": 0.0,
             "self_ref_miss_rate": 0.0,
-            "symbol_absent_rate": 0.091,
+            "symbol_absent_rate": 0.0,
             "wrong_ticker_rate": 0.0,
-            "cross_similarity_rate": 0.026,
+            "cross_similarity_rate": 0.024,
             "anchor_miss_rate": 0.0,
             "avg_retries": 0.0
           },
@@ -1195,8 +1195,8 @@
     "optional_news": {
       "contract": "US-NEWS-PLAN-v1",
       "status": "pass",
-      "accepted": 21,
-      "attempted": 21,
+      "accepted": 22,
+      "attempted": 22,
       "coverage": 1.0,
       "tickers": {
         "GOOG": {
@@ -1208,10 +1208,10 @@
         },
         "BABA": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false
+          "attempted": true
         },
         "NFLX": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1292,10 +1292,10 @@
         },
         "NVDA": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "not_used",
-          "eligible": false,
+          "status": "accepted",
+          "eligible": true,
           "enabled": true,
-          "attempted": false
+          "attempted": true
         },
         "AMD": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1327,10 +1327,10 @@
         },
         "META": {
           "contract": "US-NEWS-PLAN-v1",
-          "status": "accepted",
-          "eligible": true,
+          "status": "not_used",
+          "eligible": false,
           "enabled": true,
-          "attempted": true
+          "attempted": false
         },
         "INTC": {
           "contract": "US-NEWS-PLAN-v1",
@@ -1527,7 +1527,7 @@
       "status": "rendered",
       "ticker_count": 44,
       "assertion_accepted": 44,
-      "news_accepted": 21,
+      "news_accepted": 22,
       "template_lines": {},
       "market_reading": "template"
     }
@@ -1544,15 +1544,24 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 132,
-    "misses": 0,
-    "writes": 0,
+    "hits": 88,
+    "misses": 44,
+    "writes": 44,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
   },
+  "providers_degraded": {
+    "article:finnhub.io": {
+      "reason": "HTTP 429",
+      "http_status": 429,
+      "skipped": {
+        "page": 1366
+      }
+    }
+  },
   "history_cache": {
-    "writes": 45,
+    "writes": 89,
     "write_failures": 0,
     "failure_reasons": {}
   },
@@ -1574,15 +1583,15 @@
     "contract": "run-timing-v1",
     "kind": "us",
     "tickers": 44,
-    "seconds": 498.6,
+    "seconds": 523.7,
     "steps": {
-      "fetch": 18.3,
-      "signals": 75.3,
-      "ai_commentary": 144.2,
+      "fetch": 65.0,
+      "signals": 81.2,
+      "ai_commentary": 162.6,
       "report": 1.7,
-      "news_translation": 259.2
+      "news_translation": 213.3
     },
-    "suggested_limit_minutes": 25,
-    "samples": 19
+    "suggested_limit_minutes": 22,
+    "samples": 20
   }
 }
